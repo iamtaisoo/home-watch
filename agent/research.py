@@ -4,6 +4,7 @@ import os
 import time
 import urllib.error
 import urllib.request
+import threading
 from .core import atomic_json
 
 
@@ -80,10 +81,13 @@ class Researcher:
         self.max_requests = max_requests
         self.calls = 0
         self.usage = []
+        self.lock = threading.Lock()
 
     def ask(self, task, output_schema, name):
-        self.calls += 1
-        if self.calls > self.max_requests:
+        with self.lock:
+            self.calls += 1
+            call_index = self.calls
+        if call_index > self.max_requests:
             raise ResearchError('Per-run request ceiling reached')
         payload = {'model': self.model, 'store': False, 'instructions': RULES,
                    'reasoning': {'effort': self.reasoning_effort},
@@ -111,10 +115,12 @@ class Researcher:
             time.sleep(2 ** (attempt + 1))
         text, sources, searched = extract_evidence(response.get('output', []))
         usage = {'id': response.get('id'), 'model': self.model, 'usage': response.get('usage'),
-                 'request': self.calls, 'status': response.get('status')}
-        self.usage.append(usage)
-        atomic_json(self.state / 'usage.json', self.usage)
-        atomic_json(self.state / f'research-{self.calls:02d}.json',
+                 'request': call_index, 'status': response.get('status')}
+        with self.lock:
+            self.usage.append(usage)
+            self.usage.sort(key=lambda x: x['request'])
+            atomic_json(self.state / 'usage.json', self.usage)
+        atomic_json(self.state / f'research-{call_index:02d}.json',
                     {'output': response.get('output'), 'usage': usage})
         if response.get('status') != 'completed':
             raise ResearchError('Incomplete/refused research response; no observations applied')

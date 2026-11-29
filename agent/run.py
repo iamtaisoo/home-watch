@@ -10,6 +10,7 @@ import time
 import urllib.request
 import urllib.error
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
@@ -86,8 +87,8 @@ def brief(researcher, name, task, run_date):
     return {'stories': accepted, 'coverage': result.get('coverage', []) + rejected}
 
 
-def research_listings(researcher, records, batch, task, run_date, allow_new=False):
-    result, sources = researcher.ask(task, LISTING_SCHEMA, 'listing_research')
+def research_listings(researcher, records, batch, task, run_date, allow_new=False, fetched=None):
+    result, sources = fetched if fetched is not None else researcher.ask(task, LISTING_SCHEMA, 'listing_research')
     allowed = {x['address'] for x in batch}
     observations = result.get('observations', [])
     if not allow_new:
@@ -107,6 +108,16 @@ def research_listings(researcher, records, batch, task, run_date, allow_new=Fals
                     x.update(last_status_attempt_at=run_date, status_check_error='검색 결과 누락 · 이전 상태 유지')
             errors.append({'address': old['address'], 'reason': 'No observation returned'})
     return updated, changes, errors, result.get('coverage', [])
+
+
+def fetch_listing_jobs(researcher, jobs):
+    # Only network research is concurrent. Evidence application and files stay serial.
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        futures = {executor.submit(researcher.ask, task, LISTING_SCHEMA, 'listing_research'): (meta, task)
+                   for meta, task in jobs}
+        for future in as_completed(futures):
+            meta, task = futures[future]
+            yield meta, task, future
 
 
 def render_report(config, records, changes, errors, coverage, briefs, run_date, publication):
@@ -172,17 +183,20 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
     # Friday weekly and daily timers share this lock. Successful same-day statuses need no repeat billing.
     pending = [x for x in records if recheck_all or x.get('status_checked_at') != run_date or x.get('status_check_error')]
     batch_size = 3  # Leave room to actually open/check every address within the tool-call ceiling.
+    pending_ids = {x['id'] for x in pending}
+    for x in records:
+        if x['id'] in pending_ids:
+            x['status_check_error'] = '재확인 진행 중 · 이전 상태 유지'
+    status_jobs = []
     for offset in range(0, len(pending), batch_size):
         batch = pending[offset:offset + batch_size]
-        batch_ids = {x['id'] for x in batch}
-        for x in records:
-            if x['id'] in batch_ids:
-                x['status_check_error'] = '재확인 진행 중 · 이전 상태 유지'
         tracked = [{'address': x['address'], 'region': x['region'],
                     'sources': list(dict.fromkeys([x.get('status_source_url') or x.get('verification_url') or x['url'], *x.get('status_attempt_urls', [])]))[:5]} for x in batch]
         task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Open a source for EVERY address; do not spend calls on beds, price or other details in this status-only task. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
+        status_jobs.append((batch, task))
+    for completed, (batch, task, future) in enumerate(fetch_listing_jobs(researcher, status_jobs), 1):
         try:
-            records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date)
+            records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date, fetched=future.result())
             changes.extend(delta); errors.extend(problems); coverage.extend(checked)
         except Exception as e:
             reason = str(e) if type(e).__name__ == 'ResearchError' else type(e).__name__
@@ -191,17 +205,22 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
                 if x['id'] in {b['id'] for b in batch}:
                     x.update(last_status_attempt_at=run_date, status_check_error='출처 조회 실패 · 이전 상태 유지')
         atomic_json(config['listings_path'], records)
-        record.update(status_batches_completed=offset // batch_size + 1, status_batches_total=(len(pending) + batch_size - 1) // batch_size)
+        record.update(status_batches_completed=completed, status_batches_total=len(status_jobs))
         atomic_json(marker, record)
     if mode == 'weekly':
+        market_jobs = []
         for market in config['markets']:
             task = f'Today {run_date}. Search NEW active listings in {market}. Compare exact criteria. Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion exceptions distinctly.\nCriteria: ' + json.dumps(criteria, ensure_ascii=False)
+            market_jobs.append((market, task))
+        for completed, (market, task, future) in enumerate(fetch_listing_jobs(researcher, market_jobs), 1):
             try:
-                records, delta, problems, checked = research_listings(researcher, records, [], task, run_date, allow_new=True)
+                records, delta, problems, checked = research_listings(researcher, records, [], task, run_date, allow_new=True, fetched=future.result())
                 changes.extend(delta); errors.extend(problems); coverage.extend(checked)
             except Exception as e:
                 errors.append({'reason': f'New-listing search incomplete in {market}: {type(e).__name__}'})
             atomic_json(config['listings_path'], records)
+            record.update(markets_completed=completed, markets_total=len(market_jobs))
+            atomic_json(marker, record)
         if config.get('portfolio_targets'):
             try:
                 from .portfolio import research as portfolio_research
