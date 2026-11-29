@@ -1,0 +1,10 @@
+[Unit]
+Description=Home Watch Friday research and combined email
+
+[Timer]
+OnCalendar=Fri *-*-* 09:00:00 America/Vancouver
+Persistent=true
+Unit=home-watch@weekly.service
+
+[Install]
+WantedBy=timers.target

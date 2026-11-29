@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {recommendation,compareRecommended} from '../lib/recommendation.ts';
+const base={id:'a',address:'1 Test St, San Jose, CA 95124',region:'bay',status:'active',price_usd:1800000,beds:4,baths:3,area:2200,lot:8000,garage:2,specs_text:'',line:['🏫 Test Elem 9 → Test MS 9 → Test HS 10','⛳ Golf Club — 6분 운전'],details:'',adu_tag:[],ranking_inputs:{flip:false,major_road:false}};
+assert.equal(recommendation(base).failures,0);
+assert.equal(recommendation({...base,price_usd:2100000}).bad.includes('지역 예산 초과'),true);
+assert.ok(compareRecommended(base,{...base,id:'pending',status:'pending'})<0);
+assert.ok(compareRecommended(base,{...base,id:'small',beds:3,area:1500,baths:2})<0);
+assert.equal(recommendation({...base,beds:null}).good.includes('침실'),false);
+assert.ok(recommendation({...base,beds:null}).missing.includes('침실 미확인'));
+assert.equal(recommendation({...base,beds:3,baths:2,area:1500}).tier,1);
+assert.equal(recommendation({...base,beds:3,baths:2,area:1500,price_usd:2200000}).tier,2);
+const mf={...base,region:'mf',beds:9,line:['🏠 유닛 구성: 2bd ×1 + 1bd ×4 — 3베드 유닛이 없어 자가 거주 기준 미달','🏫 A Elementary 9 → B MS 8 → C HS 10','🧺 세탁: 공용 세탁시설']};
+assert.ok(recommendation(mf).bad.some(t=>t.startsWith('오너 유닛 침실')));
+const school= recommendation({...base,region:'sea',line:['🏫 Mercer Island schools 9/9/10']});assert.equal(school.bad.filter(t=>t.includes('평점')).length,0);assert.equal(school.good.filter(t=>t.includes('평점')).length,2);
+const x=[{...base,id:'z'},base,{...base,id:'p',status:'pending'}];assert.deepEqual([...x].sort(compareRecommended).map(t=>t.id),[...x.reverse()].sort(compareRecommended).map(t=>t.id));
+console.log('Recommendation criteria, unknowns, exceptions, status and stable ordering checks passed');
+// Academic priority dominates purchase price; price decides within equal school/fit groups.
+assert.ok(compareRecommended({...base,id:'school',price_usd:1900000},{...base,id:'cheap',price_usd:1600000,line:['🏫 A Elem 9 → B MS 8 → C HS 9']})<0);
+assert.ok(compareRecommended({...base,id:'cheaper',price_usd:1700000},{...base,id:'dearer',price_usd:1900000})<0);
+const k8=recommendation({...base,region:'mf',line:['🏫 Easterbrook Discovery K-8 10 (초·중) → Prospect HS 8']});assert.ok(k8.bad.some(t=>t.startsWith('고등 평점')));

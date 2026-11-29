@@ -1,0 +1,26 @@
+[Unit]
+Description=Home Watch %i research agent
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=homewatch
+Group=homewatch
+WorkingDirectory=/opt/home-watch
+EnvironmentFile=/etc/home-watch/agent.env
+Environment=HOME_WATCH_CONFIG=/etc/home-watch/config.json
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -w 7200 /var/lib/personal-agents/shared.lock /usr/bin/python3 -m agent.run %i
+TimeoutStartSec=4h
+MemoryMax=550M
+CPUQuota=100%
+Nice=10
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/home-watch /var/lib/personal-agents /opt/home-watch-publish
+StandardOutput=journal
+StandardError=journal

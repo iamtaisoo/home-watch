@@ -1,0 +1,10 @@
+[Unit]
+Description=Home Watch daily status (Friday is covered by the weekly job)
+
+[Timer]
+OnCalendar=Mon..Thu,Sat,Sun *-*-* 09:00:00 America/Vancouver
+Persistent=true
+Unit=home-watch@daily.service
+
+[Install]
+WantedBy=timers.target

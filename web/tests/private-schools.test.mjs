@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {distanceKm,nearbyPrivateSchools,privateSchoolHighlights} from '../lib/private-schools.ts';
+assert.equal(distanceKm({lat:47,lng:-122},{lat:47,lng:-122}),0);
+assert.ok(Math.abs(distanceKm({lat:0,lng:0},{lat:0,lng:1})-111.195)<.01);
+const house={address:'5537 163rd Ct NE, Redmond, WA 98052',region:'sea',coordinates:{lat:47.66,lng:-122.12}};
+const sea=nearbyPrivateSchools(house);assert.ok(sea.length>0);assert.ok(sea.every(s=>s.region==='sea'&&s.ranking_year===2027&&s.rank_scope&&s.niche_grade));
+assert.ok(sea.every((s,i)=>i===0||sea[i-1].distance_km<=s.distance_km));
+assert.equal(privateSchoolHighlights(sea).length,2);
+assert.ok(nearbyPrivateSchools({...house,coordinates:undefined}).every(s=>s.distance_km===null));
+assert.ok(nearbyPrivateSchools({...house,region:'mf'}).every(s=>s.region==='sea'));
+assert.ok(nearbyPrivateSchools({address:'1 St, San Jose, CA 95124',region:'mf'}).every(s=>s.region==='bay'));
+assert.ok(sea.every(s=>new URL(s.route_url).searchParams.get('origin')===house.address));
+console.log('School distance units, region routing, unknown coordinates, rank scope and route links passed');

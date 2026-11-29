@@ -1,0 +1,16 @@
+.env*
+!.env.example
+.private/
+state/
+reports/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.vinext/
+.wrangler/
+*.tsbuildinfo
+.DS_Store
+
+**/node_modules

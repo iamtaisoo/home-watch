@@ -1,0 +1,228 @@
+"""Run: python3 -m agent.run daily|weekly|doctor|test-email."""
+import argparse
+import fcntl
+import json
+import os
+import subprocess
+import sys
+from collections import Counter
+from datetime import date, timedelta
+from pathlib import Path
+from .core import apply_observations, atomic_json, grounded, public_feed, today
+from .mail import send_report
+from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
+
+
+def load(path):
+    return json.loads(Path(path).read_text())
+
+
+def doctor(config):
+    problems = []
+    for key in ['OPENAI_API_KEY', 'GMAIL_ADDRESS', 'GMAIL_APP_PASSWORD']:
+        if not os.environ.get(key):
+            problems.append(key + ' missing')
+    for key in ['state_dir', 'listings_path', 'criteria_path', 'public_repository']:
+        if not config.get(key):
+            problems.append(key + ' missing')
+    if not config.get('recipients'):
+        problems.append('recipients missing')
+    if config.get('timezone') != 'America/Vancouver':
+        problems.append('timezone must be America/Vancouver')
+    print(json.dumps({'ready': not problems, 'problems': problems}, ensure_ascii=False))
+    return not problems
+
+
+def publish(config, records, run_date, coverage):
+    repo = Path(config['public_repository'])
+    relative = 'data/feed.json'
+    atomic_json(repo / relative, public_feed(records, run_date, coverage))
+    subprocess.run(['git', '-C', str(repo), 'add', '--', relative], check=True)
+    diff = subprocess.run(['git', '-C', str(repo), 'diff', '--cached', '--quiet', '--', relative])
+    if diff.returncode == 1:
+        subprocess.run(['git', '-C', str(repo), 'commit', '-m', f'Update public listing evidence {run_date}', '--', relative], check=True)
+    elif diff.returncode != 0:
+        raise RuntimeError('Unable to inspect publication diff')
+    subprocess.run(['git', '-C', str(repo), 'push', 'origin', 'HEAD:main'], check=True)
+
+
+def brief(researcher, name, task, run_date):
+    result, sources = researcher.ask(task, BRIEF_SCHEMA, name)
+    accepted = []
+    rejected = []
+    for story in result.get('stories', []):
+        try:
+            age = (date.fromisoformat(run_date) - date.fromisoformat(story['published_date'])).days
+        except (ValueError, KeyError):
+            age = -1
+        if grounded(story.get('url', ''), story.get('evidence', ''), sources) and 0 <= age <= 30:
+            accepted.append(story)
+        else:
+            rejected.append('미확인 날짜·출처의 항목을 제외했습니다.')
+    # Never send unsupported free-form model summary as verified facts.
+    return {'stories': accepted, 'coverage': result.get('coverage', []) + rejected}
+
+
+def research_listings(researcher, records, batch, task, run_date, allow_new=False):
+    result, sources = researcher.ask(task, LISTING_SCHEMA, 'listing_research')
+    allowed = {x['address'] for x in batch}
+    observations = result.get('observations', [])
+    if not allow_new:
+        # Core also normalizes and matches the full address; requested IDs cannot be invented.
+        from .core import normalized_address
+        wanted = {normalized_address(a) for a in allowed}
+        observations = [o for o in observations if normalized_address(o.get('address', '')) in wanted]
+    updated, changes, errors = apply_observations(records, observations, sources, run_date,
+                                                allow_new=allow_new, price_updates=allow_new)
+    seen = {x.get('address') for x in observations}
+    from .core import normalized_address
+    seen_normalized = {normalized_address(a) for a in seen if a}
+    for old in batch:
+        if normalized_address(old['address']) not in seen_normalized:
+            for x in updated:
+                if x['id'] == old['id']:
+                    x.update(last_status_attempt_at=run_date, status_check_error='검색 결과 누락 · 이전 상태 유지')
+            errors.append({'address': old['address'], 'reason': 'No observation returned'})
+    return updated, changes, errors, result.get('coverage', [])
+
+
+def render_report(config, records, changes, errors, coverage, briefs, run_date, publication):
+    counts = Counter(x['status'] for x in records)
+    checked = sum(x.get('status_checked_at') == run_date for x in records)
+    lines = [f'Home Watch · {run_date}', '',
+             f'판매 상태: 판매 중 {counts["active"]} · 계약 진행 {counts["pending"]} · 판매 완료 {counts["sold"]} · 판매 중단 {counts["off_market"]}',
+             f'오늘 확인일 갱신 {checked}/{len(records)}건. 나머지는 이전 확인일을 유지합니다.',
+             f'상세 매물: {config["site_url"]}', f'사이트 반영: {publication}', '', '이번 검색의 변경 사항']
+    if not changes:
+        lines.append('새롭게 확인된 변경 사항이 없습니다. 검색 실패는 매물 없음이나 판매 종료를 뜻하지 않습니다.')
+    for c in changes[:25]:
+        lines.append(f'- {c["address"]}: {c["kind"]} {c.get("before", "")} → {c.get("after", "")}')
+    lines += ['', '추천 기준: 학군을 먼저 보고 가격·실내·대지 비교를 적용합니다. 계약 진행·판매 완료·판매 중단은 추천 뒤쪽입니다.',
+              '최신 추천순·학군·사립학교·골프·수리/확장 정보는 상세 사이트를 참고하세요.',
+              '학교 배정, 공사 허가와 총공사비는 별도 확인이 필요합니다. 공개 자료는 실제 시장 상태보다 늦을 수 있습니다.']
+    for title, section in briefs:
+        lines += ['', title]
+        lines.extend(section.get('notes', []))
+        if not section.get('stories'):
+            lines.append('이번 실행에서 새롭게 검증된 항목이 없습니다.')
+        for story in section.get('stories', []):
+            lines += [f'- {story["title"]} ({story["published_date"]}; 단계: {story["stage"]})',
+                      story['summary'], story['url']]
+        lines.extend('확인 범위: ' + c for c in section.get('coverage', [])[:8])
+    lines += ['', '검색 범위·제한'] + ['- ' + c for c in coverage[:25]]
+    lines.extend('- ' + e['reason'] for e in errors[:10])
+    return '\n'.join(lines) + '\n'
+
+
+def run(config, mode):
+    state = Path(config['state_dir'])
+    state.mkdir(parents=True, exist_ok=True)
+    run_date = today()
+    if mode == 'test-email':
+        return send_report(state, config['recipients'], 'Home Watch · AWS 이메일 연결 확인',
+                           'AWS 공용 에이전트 서버의 개인 Gmail 발송 연결 확인입니다.\n' + config['site_url'],
+                           'aws-setup-test-' + run_date)
+    lock = open(state / 'run.lock', 'a+')
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        raise RuntimeError('Another Home Watch run is active') from None
+    marker = state / 'runs' / f'{run_date}-{mode}.json'
+    if marker.exists() and load(marker).get('phase') == 'complete':
+        return load(marker)
+    record = {'date': run_date, 'mode': mode, 'phase': 'running'}
+    atomic_json(marker, record)
+    researcher = Researcher(state / 'research' / f'{run_date}-{mode}', config.get('max_requests_per_run', 48))
+    records = load(config['listings_path'])
+    criteria = load(config['criteria_path'])
+    changes, errors, coverage, briefs = [], [], [], []
+    # Friday weekly and daily timers share this lock. Successful same-day statuses need no repeat billing.
+    pending = [x for x in records if x.get('status_checked_at') != run_date]
+    for offset in range(0, len(pending), 6):
+        batch = pending[offset:offset + 6]
+        tracked = [{'address': x['address'], 'region': x['region'],
+                    'sources': [x.get('status_source_url') or x.get('verification_url') or x['url']]} for x in batch]
+        task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
+        try:
+            records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date)
+            changes.extend(delta); errors.extend(problems); coverage.extend(checked)
+        except Exception as e:
+            reason = str(e) if type(e).__name__ == 'ResearchError' else type(e).__name__
+            errors.append({'reason': f'Status batch failed: {reason}'})
+            for x in records:
+                if x['id'] in {b['id'] for b in batch}:
+                    x.update(last_status_attempt_at=run_date, status_check_error='출처 조회 실패 · 이전 상태 유지')
+        atomic_json(config['listings_path'], records)
+    if mode == 'weekly':
+        for market in config['markets']:
+            task = f'Today {run_date}. Search NEW active listings in {market}. Compare exact criteria. Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion exceptions distinctly.\nCriteria: ' + json.dumps(criteria, ensure_ascii=False)
+            try:
+                records, delta, problems, checked = research_listings(researcher, records, [], task, run_date, allow_new=True)
+                changes.extend(delta); errors.extend(problems); coverage.extend(checked)
+            except Exception as e:
+                errors.append({'reason': f'New-listing search incomplete in {market}: {type(e).__name__}'})
+            atomic_json(config['listings_path'], records)
+        if config.get('portfolio_targets'):
+            try:
+                from .portfolio import research as portfolio_research
+                briefs.append(('국내 보유 부동산 · 실거래·매매 호가·뉴스', portfolio_research(researcher, config['portfolio_targets'], config.get('portfolio_instructions', ''), run_date)))
+            except Exception as e:
+                briefs.append(('국내 보유 부동산', {'stories': [], 'coverage': ['조회 실패: ' + type(e).__name__]}))
+        for item in config.get('private_briefs', []):
+            task = f'Today {run_date}. Research past 7 days, expand to 30 and explicitly label older material. Korean summaries. No ownership claims, unit identifiers or private parcel addresses.\n' + item['instructions']
+            try:
+                briefs.append((item['title'], brief(researcher, item['id'], task, run_date)))
+            except Exception as e:
+                briefs.append((item['title'], {'stories': [], 'coverage': ['조회 실패: ' + type(e).__name__]}))
+    publication = '미반영'
+    try:
+        if not any(x.get('status_checked_at') == run_date for x in records):
+            raise RuntimeError('No successful current checks; refusing a fictitious refreshed feed')
+        publish(config, records, run_date, coverage)
+        publication = '공개 피드 게시 완료'
+        # Anonymous readback verifies public feed and the real live recommendation API.
+        import urllib.request
+        with urllib.request.urlopen(config['feed_readback_url'], timeout=45) as stream:
+            feed = json.load(stream)
+        if feed.get('as_of') != run_date:
+            raise RuntimeError('Published feed readback date mismatch')
+        with urllib.request.urlopen(config['site_url'].rstrip('/') + '/api/listings', timeout=45) as stream:
+            live = json.load(stream)
+        expected = {x['id']: x for x in records}
+        actual = {x['id']: x for x in live['listings']}
+        if any(actual.get(k, {}).get('status_checked_at') != v.get('status_checked_at') or
+               actual.get(k, {}).get('status') != v.get('status') for k, v in expected.items()):
+            raise RuntimeError('Live site readback mismatch')
+        publication = '사이트·공개 피드 반영 확인 완료'
+    except Exception as e:
+        errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__})
+        publication += ' · 사이트 반영 검증 미완료'
+    report = render_report(config, records, changes, errors, coverage, briefs, run_date, publication)
+    report_path = state / 'reports' / f'{run_date}-{mode}.txt'
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(report)
+    if mode == 'weekly':
+        record['delivery'] = send_report(state, config['recipients'], f'Home Watch · 주간 통합 리포트 {run_date}',
+                                         report, 'weekly-' + run_date)
+    record.update(phase='complete', changes=changes, errors=errors, coverage=coverage,
+                  publication=publication, checked=sum(x.get('status_checked_at') == run_date for x in records),
+                  total=len(records), report=str(report_path))
+    atomic_json(marker, record)
+    return record
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('mode', choices=['daily', 'weekly', 'doctor', 'test-email'])
+    parser.add_argument('--config', default=os.environ.get('HOME_WATCH_CONFIG', '/etc/home-watch/config.json'))
+    args = parser.parse_args()
+    config = load(args.config)
+    if args.mode == 'doctor':
+        return 0 if doctor(config) else 2
+    result = run(config, args.mode)
+    print(json.dumps({k: result.get(k) for k in ['phase', 'checked', 'total', 'publication', 'state']}, ensure_ascii=False))
+    return 1 if result.get('errors') else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
