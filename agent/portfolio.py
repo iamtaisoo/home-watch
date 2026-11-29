@@ -65,8 +65,10 @@ def summarize(result, sources, assets, as_of):
 
 def research(researcher, targets, instructions, as_of):
     import json
-    task = f'Today {as_of}. Korean private portfolio research. No owner identity, exact building/unit or private parcel identifiers in outputs. Research only public comparables. Targets:\n' + json.dumps(targets, ensure_ascii=False) + '\n' + instructions + '''
-Return at most 5 recent trades and 10 current sale asking ads per target. Each must have a retrieved
+    output, stories, coverage, seen_news = [], [], [], set()
+    for target in targets:
+        task = f'Today {as_of}. Korean private portfolio research. No owner identity, exact building/unit or private parcel identifiers in outputs. Research only this ONE target and public comparables:\n' + json.dumps([target], ensure_ascii=False) + '\n' + instructions + '''
+Return at most 3 recent trades and 5 current sale asking ads for this target. Each must have a retrieved
 source_url and short literal evidence. Prefer MOLIT original sale records; label republisher-only
 observations. Exclude cancelled transactions. Never invent physical_id: use one only if the source
 establishes a deduplicated physical property. Do not treat ad count as unique physical property count.
@@ -74,11 +76,19 @@ Exact B/C type comparisons require retrieved floorplan/type mapping evidence. No
 platform estimates or mixed types. Return empty arrays and explicit limitations when data is inaccessible.
 Hannam land area is not exclusive floor area. Detached house comparables must not mix apartments,
 villas, bare land, commercial buildings or rights premiums. No total asset valuation or parcel uplift.
-News: last 7 days, extend to 30; actual publication dates and proposal/approval/construction stages.'''
-    result, sources = researcher.ask(task, PORTFOLIO_SCHEMA, 'private_portfolio')
-    output = summarize(result, sources, targets, as_of)
-    stories = []
-    for story in result.get('news', {}).get('stories', []):
-        if eligible_age(story.get('published_date'), as_of, 30) and grounded(story.get('url', ''), story.get('evidence', ''), sources):
-            stories.append(story)
-    return {'notes': output, 'stories': stories, 'coverage': result.get('coverage', [])}
+News: at most 2 stories, last 7 days, extend to 30; actual publication dates and proposal/approval/construction stages.'''
+        try:
+            result, sources = researcher.ask(task, PORTFOLIO_SCHEMA, 'private_portfolio')
+        except Exception as error:
+            # One inaccessible asset must not discard the other assets' evidence.
+            output += [target['label'], '조사 응답 실패 · 가격을 추정하지 않습니다.']
+            coverage.append(target['label'] + ': ' + type(error).__name__)
+            continue
+        output.extend(summarize(result, sources, [target], as_of))
+        coverage.extend(result.get('coverage', []))
+        for story in result.get('news', {}).get('stories', []):
+            if (story.get('url') not in seen_news and eligible_age(story.get('published_date'), as_of, 30)
+                    and grounded(story.get('url', ''), story.get('evidence', ''), sources)):
+                stories.append(story)
+                seen_news.add(story['url'])
+    return {'notes': output, 'stories': stories, 'coverage': coverage}
