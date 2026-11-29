@@ -36,6 +36,7 @@ def doctor(config):
 def publish(config, records, run_date, coverage):
     repo = Path(config['public_repository'])
     relative = 'data/feed.json'
+    subprocess.run(['git', '-C', str(repo), 'pull', '--ff-only', 'origin', 'main'], check=True)
     atomic_json(repo / relative, public_feed(records, run_date, coverage))
     subprocess.run(['git', '-C', str(repo), 'add', '--', relative], check=True)
     diff = subprocess.run(['git', '-C', str(repo), 'diff', '--cached', '--quiet', '--', relative])
@@ -174,6 +175,7 @@ def run(config, mode):
                 briefs.append((item['title'], brief(researcher, item['id'], task, run_date)))
             except Exception as e:
                 briefs.append((item['title'], {'stories': [], 'coverage': ['조회 실패: ' + type(e).__name__]}))
+    ranked = []
     publication = '미반영'
     try:
         if not any(x.get('status_checked_at') == run_date for x in records):
@@ -182,11 +184,13 @@ def run(config, mode):
         publication = '공개 피드 게시 완료'
         # Anonymous readback verifies public feed and the real live recommendation API.
         import urllib.request
-        with urllib.request.urlopen(config['feed_readback_url'], timeout=45) as stream:
+        revision = subprocess.check_output(['git', '-C', config['public_repository'], 'rev-parse', 'HEAD'], text=True).strip()
+        feed_url = config['feed_readback_url'].replace('/main/', '/' + revision + '/')
+        with urllib.request.urlopen(feed_url, timeout=45) as stream:
             feed = json.load(stream)
         if feed.get('as_of') != run_date:
             raise RuntimeError('Published feed readback date mismatch')
-        with urllib.request.urlopen(config['site_url'].rstrip('/') + '/api/listings', timeout=45) as stream:
+        with urllib.request.urlopen(config['site_url'].rstrip('/') + '/api/listings?feed_revision=' + revision, timeout=45) as stream:
             live = json.load(stream)
         expected = {x['id']: x for x in records}
         actual = {x['id']: x for x in live['listings']}
@@ -194,10 +198,16 @@ def run(config, mode):
                actual.get(k, {}).get('status') != v.get('status') for k, v in expected.items()):
             raise RuntimeError('Live site readback mismatch')
         publication = '사이트·공개 피드 반영 확인 완료'
+        ranked = [x for x in live['listings'] if x.get('status') == 'active'][:5]
     except Exception as e:
         errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__})
         publication += ' · 사이트 반영 검증 미완료'
     report = render_report(config, records, changes, errors, coverage, briefs, run_date, publication)
+    if ranked:
+        report += '\n현재 추천 우선 후보 (학군·가격 기준 · 완전한 조건 충족 확정 아님)\n'
+        for candidate in ranked:
+            rank = candidate.get('recommendation', {})
+            report += '- ' + candidate['address'] + ' · ' + str(rank.get('label', '확인 필요')) + '\n' + candidate.get('url', '') + '\n'
     report_path = state / 'reports' / f'{run_date}-{mode}.txt'
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(report)

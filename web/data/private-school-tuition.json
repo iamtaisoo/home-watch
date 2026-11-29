@@ -1,0 +1,326 @@
+{
+  "waprep": {
+    "academic_year": "2027-2028",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://waprep.org/tuition-and-fees-copy/",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "학교는 3학년부터 운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 28000,
+      "note": ""
+    },
+    "note": "Local Student 통학 학비. 교재·시설·교통·식비·기숙비 등 별도. 다른 학교와 학년도가 다릅니다."
+  },
+  "overlake": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.overlake.org/admissions/affording-overlake",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 51156,
+      "note": ""
+    },
+    "note": "재정보조 전 기본 학비. 추가 비용은 공식 안내 확인."
+  },
+  "eps": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.eastsideprep.org/prospective-families/tuition-financial-aid/tuition-other-costs/",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 50300,
+      "note": ""
+    },
+    "note": "노트북·교재·학년별 체험학습·식사·일부 교통 등 별도."
+  },
+  "lakeside-upper": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.lakesideschool.org/admissions/tuition-and-financial-aid",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "Grade 7은 별도 Middle School 캠퍼스 참조"
+    },
+    "note": "현재 항목은 Upper School 캠퍼스입니다."
+  },
+  "lakeside-middle": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.lakesideschool.org/admissions/tuition-and-financial-aid",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 52000,
+      "note": ""
+    },
+    "note": "점심 포함. 교재·통학버스 등 별도."
+  },
+  "bearcreek": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.tbcs.org/admissions/tuition-and-fees",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "available",
+      "annual_usd": 32120,
+      "note": ""
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 38830,
+      "note": ""
+    },
+    "note": "가족당 연 시설비 $2,000, Grade 1 활동비 $250·Grade 7 활동비 $450 등 별도. 할인·재정보조 전."
+  },
+  "shoreline": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.shorelinechristian.org/admissions/tuition/",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "available",
+      "annual_usd": 16240,
+      "note": ""
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 18575,
+      "note": ""
+    },
+    "note": "공식 페이지 연결 학비표의 Full Tuition. 가구 심사에 따른 변동 학비·형제 할인 별도. 신청·등록·시설비 별도."
+  },
+  "eastsidecath": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.eastsidecatholic.org/admissions/tuition-financial-aid",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 33750,
+      "note": ""
+    },
+    "note": "신입 등록비 $500·6–8학년 학년비 $100·기기 구입 등 별도. 재정보조 전."
+  },
+  "castilleja": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.castilleja.org/admission/tuition-and-affordability",
+    "basis": "annual_tuition_and_fees",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 67750,
+      "note": ""
+    },
+    "note": "공식 표기는 Tuition & Fees 합계. 재정보조 전."
+  },
+  "menlo": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.menloschool.org/admissions/affording-menlo/",
+    "basis": "annual_tuition_and_fees",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 67792,
+      "note": ""
+    },
+    "note": "공식 표기는 Tuition & Fees 합계. 교재·노트북 등 별도."
+  },
+  "harker-upper": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.harker.org/admission/tuition-financial-aid",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "Grade 1은 Lower School 캠퍼스 참조"
+    },
+    "grade7": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "Grade 7은 Middle School 캠퍼스 참조"
+    },
+    "note": "현재 항목은 9–12학년 Upper School 캠퍼스입니다."
+  },
+  "harker-middle": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.harker.org/admission/tuition-financial-aid",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "Grade 1은 Lower School 캠퍼스 참조"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 61450,
+      "note": ""
+    },
+    "note": "점심·대부분의 학교 활동 포함. 교재·노트북·일부 선택 활동 별도."
+  },
+  "harker-lower": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.harker.org/admission/tuition-financial-aid",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "available",
+      "annual_usd": 51550,
+      "note": ""
+    },
+    "grade7": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "Grade 7은 Middle School 캠퍼스 참조"
+    },
+    "note": "점심·방과 전후 돌봄 등 포함. 일부 선택 활동 별도."
+  },
+  "priory": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.prioryca.org/admissions/tuition--fees",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "해당 학년 미운영"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 67200,
+      "note": ""
+    },
+    "note": "Day Student 통학 학비·점심 포함. 활동비·교재·6–7학년 야외교육 등 별도. 기숙비 제외."
+  },
+  "sacredheart": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.shschools.org/admission/tuition-and-affordability",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "available",
+      "annual_usd": 44256,
+      "note": ""
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 59565,
+      "note": ""
+    },
+    "note": "K–5와 6–12 공식 학비. 재정보조 전·추가 비용은 학교 확인."
+  },
+  "notredame": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.ndsj.org/admissions/tuition",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "9–12학년 고등학교"
+    },
+    "grade7": {
+      "status": "not_offered",
+      "annual_usd": null,
+      "note": "9–12학년 고등학교"
+    },
+    "note": "고등학교 학비를 Grade 1·7에 대신 표시하지 않습니다."
+  },
+  "kings": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.tka.org/admissions/tuition",
+    "basis": "annual_tuition",
+    "grade1": {
+      "status": "available",
+      "annual_usd": 18950,
+      "note": ""
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 27500,
+      "note": ""
+    },
+    "note": "각각 First Child 기준. 추가 자녀 학비는 Grade 1–2 $16,950·Grade 6–8 $25,500. 보증금 $1,000은 학비에 충당되어 중복 합산하지 않습니다."
+  },
+  "valley": {
+    "academic_year": "2026-2027",
+    "currency": "USD",
+    "checked_at": "2026-11-29",
+    "source_url": "https://www.vcs.net/admissions/tuition-information",
+    "basis": "annual_tuition_with_deposit",
+    "grade1": {
+      "status": "other_campus",
+      "annual_usd": 23650,
+      "note": "초등학교는 별도 캠퍼스 · 표시 거리와 다름"
+    },
+    "grade7": {
+      "status": "available",
+      "annual_usd": 32930,
+      "note": ""
+    },
+    "note": "공식 Total Tuition + Deposit 기준: Grade 1 $23,150+$500, Grade 7 $31,430+$1,500. 예치금을 또 더하지 않습니다. 국제학생 요율 제외."
+  }
+}
