@@ -214,6 +214,16 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
                 briefs.append((item['title'], brief(researcher, item['id'], task, run_date)))
             except Exception as e:
                 briefs.append((item['title'], {'stories': [], 'coverage': ['조회 실패: ' + type(e).__name__]}))
+    # An explicitly configured manual combined report can include preceding status
+    # checks without re-running them or treating intermediate failures as final.
+    status_changes, status_coverage = [], []
+    for path in config.get('status_context_runs', []):
+        context = load(path)
+        if context.get('date') == run_date and context.get('phase') == 'complete':
+            status_changes.extend(context.get('changes', []))
+            status_coverage.extend(context.get('coverage', []))
+    changes = status_changes + changes
+    coverage = status_coverage + coverage
     ranked = []
     publication = '미반영'
     try:
