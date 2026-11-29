@@ -69,7 +69,7 @@ alone does not verify prices; price changes need independent price_evidence. Ret
 
 
 class Researcher:
-    def __init__(self, state, max_requests=48):
+    def __init__(self, state, max_requests=64):
         self.key = os.environ.get('OPENAI_API_KEY', '')
         if not self.key:
             raise ResearchError('OPENAI_API_KEY is not configured')

@@ -176,7 +176,7 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
     record = {'date': run_date, 'mode': mode, 'phase': 'running', 'run_id': run_id,
               'started_at': datetime.now(timezone.utc).isoformat(), 'recheck_all': recheck_all}
     atomic_json(marker, record)
-    researcher = Researcher(state / 'research' / run_key, config.get('max_requests_per_run', 48))
+    researcher = Researcher(state / 'research' / run_key, config.get('max_requests_per_run', 64))
     records = load(config['listings_path'])
     criteria = load(config['criteria_path'])
     changes, errors, coverage, briefs = [], [], [], []

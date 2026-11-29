@@ -7,7 +7,7 @@
   "feed_readback_url": "https://raw.githubusercontent.com/YOUR_ACCOUNT/YOUR_REPOSITORY/main/data/feed.json",
   "site_url": "https://YOUR_PUBLIC_SITE",
   "recipients": [],
-  "max_requests_per_run": 48,
+  "max_requests_per_run": 64,
   "markets": ["Seattle Eastside single-family", "South Bay single-family", "Seattle/South Bay owner-occupied multifamily"],
   "portfolio_targets": [],
   "private_briefs": []
