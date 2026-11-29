@@ -240,17 +240,30 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
                        (f' HTTP {e.code}' if isinstance(e, urllib.error.HTTPError) else '')})
         publication += ' · 사이트 반영 검증 미완료'
     report = render_report(config, records, changes, errors, coverage, briefs, run_date, publication)
+    summary_report = report
     if ranked:
         report += '\n현재 추천 우선 후보 (학군·가격 기준 · 완전한 조건 충족 확정 아님)\n'
         for candidate in ranked:
             rank = candidate.get('recommendation', {})
-            report += '- ' + candidate['address'] + ' · ' + str(rank.get('label', '확인 필요')) + '\n' + candidate.get('url', '') + '\n'
+            price = candidate.get('price_usd')
+            price_text = f'${price:,.0f}' if isinstance(price, (int, float)) else '가격 미확인'
+            report += '- ' + candidate['address'] + ' · ' + price_text + ' · ' + str(rank.get('label', '확인 필요')) + '\n'
+            report += '침실 ' + str(candidate.get('beds') or '미확인') + ' · 욕실 ' + str(candidate.get('baths') or '미확인') + ' · 실내 ' + str(candidate.get('area') or '미확인') + ' sqft\n'
+            report += '\n'.join(x for x in candidate.get('line', []) if x.startswith(('🏫', '⛳'))) + '\n'
+            report += candidate.get('url', '') + '\n'
     report_path = state / 'reports' / (run_key + '.txt')
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(report)
     if mode == 'weekly':
+        from .email_view import render_email
+        html_body, inline_images = render_email(config, summary_report, ranked, run_date)
+        html_path = report_path.with_suffix('.html')
+        html_path.write_text(html_body)
+        record.update(html_report=str(html_path), recommended_ids=[x['id'] for x in ranked],
+                      inline_photo_count=len(inline_images))
         record['delivery'] = send_report(state, config['recipients'], f'Home Watch · 주간 통합 리포트 {run_date}',
-                                         report, 'weekly-' + run_date + ('-' + run_id if run_id else ''))
+                                         report, 'weekly-' + run_date + ('-' + run_id if run_id else ''),
+                                         html_body=html_body, inline_images=inline_images)
     record.update(phase='complete', changes=changes, errors=errors, coverage=coverage,
                   publication=publication, checked=sum(x.get('status_checked_at') == run_date and not x.get('status_check_error') for x in records),
                   total=len(records), report=str(report_path))

@@ -11,6 +11,10 @@ agents; no GPU or locally hosted LLM is required. There are no GitHub Actions sc
 - Friday 09:00 America/Vancouver: discovers listings against explicit school,
   budget, space and investment-review criteria, records price changes, and emails
   the configured recipients a Korean report with the detail-site link.
+- Weekly emails include up to three currently verified active candidates in the
+  live dashboard's school-first ranking. HTML cards show price, space, school/golf
+  context and source links, with bounded inline JPEG/PNG photos when available.
+  Plain text is retained, and missing/blocked photos never prevent the report.
 - Optional private sections: Korean property transactions/asking samples/news and
   regional development news. These are never included in the public feed.
 - Research has bounded requests, explicit source citations and failure coverage.
@@ -39,6 +43,9 @@ cp config/runtime.example.json /YOUR/PRIVATE/config.json
 python3 -m agent.run doctor --config /YOUR/PRIVATE/config.json
 python3 -m agent.run daily --config /YOUR/PRIVATE/config.json
 python3 -m agent.run weekly --config /YOUR/PRIVATE/config.json
+# Only for an explicitly requested extra run. Reusing its ID does not resend.
+python3 -m agent.run daily --run-id manual-review-1 --recheck-all --config /YOUR/PRIVATE/config.json
+python3 -m agent.run weekly --run-id manual-review-1 --config /YOUR/PRIVATE/config.json
 ```
 
 Use a Gmail app password, never your normal account password. API and search usage
@@ -94,6 +101,10 @@ Private run receipts contain coverage, changes, usage and delivery state. They m
 not be placed in a public web root or committed. A successful SMTP response proves
 provider acceptance, not arrival in a recipient's inbox. No-match, inaccessible and
 conflicting data are separate outcomes; no missing result is treated as sold.
+Inline photos are fetched only from the configured dashboard's own `/images/`
+path, without following redirects, and are limited to three files of 2 MiB each.
+Image files and generated private HTML reports are not committed. Email clients
+can still hide images according to their own settings.
 
 ## License
 

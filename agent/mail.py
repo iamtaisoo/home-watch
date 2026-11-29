@@ -9,7 +9,7 @@ from email.utils import formatdate
 from .core import atomic_json
 
 
-def send_report(state, recipients, subject, body, report_key, dry_run=False):
+def send_report(state, recipients, subject, body, report_key, dry_run=False, html_body=None, inline_images=None):
     if not recipients or any('\n' in x or '\r' in x or '@' not in x for x in recipients):
         raise ValueError('Explicit valid recipients are required')
     identity = os.environ.get('GMAIL_ADDRESS', '')
@@ -31,10 +31,19 @@ def send_report(state, recipients, subject, body, report_key, dry_run=False):
     digest = hashlib.sha256(report_key.encode()).hexdigest()[:24]
     msg['Message-ID'] = f'<home-watch-{digest}@{identity.split("@")[1]}>'
     msg.set_content(body)
+    if html_body:
+        msg.add_alternative(html_body, subtype='html')
+        related = msg.get_payload()[-1]
+        for item in (inline_images or [])[:3]:
+            if item.get('subtype') not in {'jpeg', 'png'} or len(item['content']) > 2 * 1024 * 1024:
+                raise ValueError('Invalid inline listing photo')
+            related.add_related(item['content'], maintype='image', subtype=item['subtype'],
+                                cid='<'+item['cid']+'>', filename=item['cid']+'.'+item['subtype'], disposition='inline')
     if dry_run:
         return {'state': 'dry_run', 'message_id': msg['Message-ID']}
     record = {'state': 'sending_or_ambiguous', 'message_id': msg['Message-ID'],
-              'subject': subject, 'recipients': recipients}
+              'subject': subject, 'recipients': recipients,
+              'html': bool(html_body), 'inline_photo_count': len((inline_images or [])[:3]) if html_body else 0}
     with smtplib.SMTP_SSL('smtp.gmail.com', 465, context=ssl.create_default_context(), timeout=45) as smtp:
         smtp.login(identity, password)
         # Save before DATA. If process/network fails afterward, never silently resend.
