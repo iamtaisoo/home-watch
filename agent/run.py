@@ -142,7 +142,7 @@ def run(config, mode):
     for offset in range(0, len(pending), 6):
         batch = pending[offset:offset + 6]
         tracked = [{'address': x['address'], 'region': x['region'],
-                    'sources': [x.get('status_source_url') or x.get('verification_url') or x['url']]} for x in batch]
+                    'sources': list(dict.fromkeys([x.get('status_source_url') or x.get('verification_url') or x['url'], *x.get('status_attempt_urls', [])]))[:5]} for x in batch]
         task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
         try:
             records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date)
