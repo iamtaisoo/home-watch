@@ -170,16 +170,17 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
     criteria = load(config['criteria_path'])
     changes, errors, coverage, briefs = [], [], [], []
     # Friday weekly and daily timers share this lock. Successful same-day statuses need no repeat billing.
-    pending = [x for x in records if recheck_all or x.get('status_checked_at') != run_date]
-    for offset in range(0, len(pending), 6):
-        batch = pending[offset:offset + 6]
+    pending = [x for x in records if recheck_all or x.get('status_checked_at') != run_date or x.get('status_check_error')]
+    batch_size = 3  # Leave room to actually open/check every address within the tool-call ceiling.
+    for offset in range(0, len(pending), batch_size):
+        batch = pending[offset:offset + batch_size]
         batch_ids = {x['id'] for x in batch}
         for x in records:
             if x['id'] in batch_ids:
                 x['status_check_error'] = '재확인 진행 중 · 이전 상태 유지'
         tracked = [{'address': x['address'], 'region': x['region'],
                     'sources': list(dict.fromkeys([x.get('status_source_url') or x.get('verification_url') or x['url'], *x.get('status_attempt_urls', [])]))[:5]} for x in batch]
-        task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
+        task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Open a source for EVERY address; do not spend calls on beds, price or other details in this status-only task. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
         try:
             records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date)
             changes.extend(delta); errors.extend(problems); coverage.extend(checked)
@@ -190,7 +191,7 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
                 if x['id'] in {b['id'] for b in batch}:
                     x.update(last_status_attempt_at=run_date, status_check_error='출처 조회 실패 · 이전 상태 유지')
         atomic_json(config['listings_path'], records)
-        record.update(status_batches_completed=offset // 6 + 1, status_batches_total=(len(pending) + 5) // 6)
+        record.update(status_batches_completed=offset // batch_size + 1, status_batches_total=(len(pending) + batch_size - 1) // batch_size)
         atomic_json(marker, record)
     if mode == 'weekly':
         for market in config['markets']:

@@ -4,10 +4,22 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from agent.research import Researcher, ResearchError, BRIEF_SCHEMA
+from agent.research import Researcher, ResearchError, BRIEF_SCHEMA, extract_evidence
 
 
 class ResearchUsageTests(unittest.TestCase):
+    def test_open_and_find_urls_are_evidence_but_failed_or_model_only_urls_are_not(self):
+        output = [
+            {'type':'web_search_call','status':'completed','action':{'type':'open_page','url':'https://broker.example/one'}},
+            {'type':'web_search_call','status':'completed','action':{'type':'find_in_page','url':'https://broker.example/two'}},
+            {'type':'web_search_call','status':'failed','action':{'type':'open_page','url':'https://failed.example'}},
+            {'type':'message','content':[{'type':'output_text','text':'{"source_url":"https://invented.example"}'}]}]
+        text, sources, searched = extract_evidence(output)
+        self.assertEqual(sources, {'https://broker.example/one','https://broker.example/two'})
+        self.assertTrue(searched)
+        self.assertIn('invented.example', text)
+        self.assertNotIn('https://invented.example', sources)
+
     def test_incomplete_paid_response_is_recorded_without_applying_it(self):
         response = {'id': 'incomplete-test', 'status': 'incomplete', 'output': [],
                     'usage': {'input_tokens': 100, 'output_tokens': 200}}

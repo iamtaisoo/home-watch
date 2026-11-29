@@ -11,6 +11,27 @@ class ResearchError(RuntimeError):
     pass
 
 
+def extract_evidence(output):
+    """Collect executed search/open/find URLs, never URLs invented in model JSON."""
+    sources, texts, searched = set(), [], False
+    for item in output:
+        if item.get('type') == 'web_search_call' and item.get('status') == 'completed':
+            searched = True
+            action = item.get('action', {})
+            if action.get('type') in {'open_page', 'find_in_page'} and action.get('url'):
+                sources.add(action['url'])
+            for source in action.get('sources', []):
+                if source.get('url'):
+                    sources.add(source['url'])
+        for content in item.get('content', []):
+            if content.get('type') == 'output_text':
+                texts.append(content['text'])
+            for annotation in content.get('annotations', []):
+                if annotation.get('type') == 'url_citation':
+                    sources.add(annotation['url'])
+    return ''.join(texts), sources, searched
+
+
 def schema(properties):
     return {'type': 'object', 'properties': properties, 'required': list(properties), 'additionalProperties': False}
 
@@ -67,7 +88,7 @@ class Researcher:
         payload = {'model': self.model, 'store': False, 'instructions': RULES,
                    'reasoning': {'effort': self.reasoning_effort},
                    'input': task, 'tools': [{'type': 'web_search'}],
-                   'tool_choice': 'required', 'max_tool_calls': 4, 'max_output_tokens': 7000,
+                   'tool_choice': 'required', 'max_tool_calls': 8, 'max_output_tokens': 7000,
                    'include': ['web_search_call.action.sources'],
                    'text': {'format': {'type': 'json_schema', 'name': name,
                                        'strict': True, 'schema': output_schema}}}
@@ -88,21 +109,7 @@ class Researcher:
                 if attempt == 2:
                     raise ResearchError('OpenAI network request failed') from None
             time.sleep(2 ** (attempt + 1))
-        sources = set()
-        texts = []
-        searched = False
-        for item in response.get('output', []):
-            if item.get('type') == 'web_search_call':
-                searched = True
-                for source in item.get('action', {}).get('sources', []):
-                    if source.get('url'):
-                        sources.add(source['url'])
-            for content in item.get('content', []):
-                if content.get('type') == 'output_text':
-                    texts.append(content['text'])
-                for annotation in content.get('annotations', []):
-                    if annotation.get('type') == 'url_citation':
-                        sources.add(annotation['url'])
+        text, sources, searched = extract_evidence(response.get('output', []))
         usage = {'id': response.get('id'), 'model': self.model, 'usage': response.get('usage'),
                  'request': self.calls, 'status': response.get('status')}
         self.usage.append(usage)
@@ -114,6 +121,6 @@ class Researcher:
         if not searched:
             raise ResearchError('No web search evidence returned')
         try:
-            return json.loads(''.join(texts)), sources
+            return json.loads(text), sources
         except (ValueError, KeyError):
             raise ResearchError('Invalid structured research output') from None
