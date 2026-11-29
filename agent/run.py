@@ -144,11 +144,15 @@ def run(config, mode):
         return send_report(state, config['recipients'], 'Home Watch · AWS 이메일 연결 확인',
                            'AWS 공용 에이전트 서버의 개인 Gmail 발송 연결 확인입니다.\n' + config['site_url'],
                            'aws-setup-test-' + run_date)
-    lock = open(state / 'run.lock', 'a+')
-    try:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    except BlockingIOError:
-        raise RuntimeError('Another Home Watch run is active') from None
+    with open(state / 'run.lock', 'a+') as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            raise RuntimeError('Another Home Watch run is active') from None
+        return run_locked(config, mode, state, run_date)
+
+
+def run_locked(config, mode, state, run_date):
     marker = state / 'runs' / f'{run_date}-{mode}.json'
     if marker.exists() and load(marker).get('phase') == 'complete':
         return load(marker)
