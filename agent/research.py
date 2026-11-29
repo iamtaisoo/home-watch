@@ -52,6 +52,9 @@ class Researcher:
         if not self.key:
             raise ResearchError('OPENAI_API_KEY is not configured')
         self.model = os.environ.get('OPENAI_MODEL', 'gpt-5-mini')
+        self.reasoning_effort = os.environ.get('OPENAI_REASONING_EFFORT', 'low')
+        if self.reasoning_effort not in {'low', 'medium', 'high'}:
+            raise ResearchError('Invalid configured reasoning effort')
         self.state = state
         self.max_requests = max_requests
         self.calls = 0
@@ -62,6 +65,7 @@ class Researcher:
         if self.calls > self.max_requests:
             raise ResearchError('Per-run request ceiling reached')
         payload = {'model': self.model, 'store': False, 'instructions': RULES,
+                   'reasoning': {'effort': self.reasoning_effort},
                    'input': task, 'tools': [{'type': 'web_search'}],
                    'tool_choice': 'required', 'max_tool_calls': 4, 'max_output_tokens': 7000,
                    'include': ['web_search_call.action.sources'],

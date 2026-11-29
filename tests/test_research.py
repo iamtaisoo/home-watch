@@ -13,7 +13,7 @@ class ResearchUsageTests(unittest.TestCase):
                     'usage': {'input_tokens': 100, 'output_tokens': 200}}
         with tempfile.TemporaryDirectory() as directory, \
              patch.dict('os.environ', {'OPENAI_API_KEY': 'unit-test-placeholder'}), \
-             patch('agent.research.urllib.request.urlopen', return_value=io.BytesIO(json.dumps(response).encode())):
+             patch('agent.research.urllib.request.urlopen', return_value=io.BytesIO(json.dumps(response).encode())) as opened:
             researcher = Researcher(Path(directory))
             with self.assertRaises(ResearchError):
                 researcher.ask('test', BRIEF_SCHEMA, 'test')
@@ -21,6 +21,7 @@ class ResearchUsageTests(unittest.TestCase):
             self.assertEqual(usage[0]['status'], 'incomplete')
             self.assertEqual(usage[0]['usage']['output_tokens'], 200)
             self.assertNotIn('unit-test-placeholder', (Path(directory) / 'research-01.json').read_text())
+            self.assertEqual(json.loads(opened.call_args.args[0].data)['reasoning']['effort'], 'low')
 
 
 if __name__ == '__main__':
