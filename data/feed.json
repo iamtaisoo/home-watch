@@ -118,7 +118,7 @@
       "status": "unknown",
       "price_text": "11월 22일 투어 당시 $1,570,000 · Zestimate $1,501,100",
       "last_status_attempt_at": "2026-11-29",
-      "status_check_error": "소스 간 현재 상태 불일치로 결론 불가. NWMLS/리스트(메인뷰·Windermere)에는 'ACTIVE 39 Days' 및 가격 $1,570,000으로 게재되어 있고, Zillow도 'Active' 및 $1,570,000을 표시합니다. 반면 Redfin은 'OFF MARKET' 및 'SOLD MAY 28, 2026'로 기록합니다. 충돌이 있어 상태를 'unknown'으로 표기합니다. 검사일: 2026-11-29."
+      "status_check_error": "Redfin과 Zillow 모두 현재 'Off market'으로 표기합니다. 제공된 중개사(WicklundRE) 페이지는 리디렉션되어 도달 불가했습니다."
     },
     {
       "id": "zillow:49113601",
@@ -892,8 +892,8 @@
     }
   ],
   "coverage": [
-    "https://www.zillow.com/homedetails/5807-142nd-Pl-SE-Bellevue-WA-98006/48814976_zpid/",
     "https://www.redfin.com/WA/Bellevue/5807-142nd-Pl-SE-98006/home/240177",
+    "https://www.zillow.com/homedetails/5807-142nd-Pl-SE-Bellevue-WA-98006/48814976_zpid/",
     "https://www.wicklundre.com/listing/nwmls-2585172/5807-142nd-Pl-SE-Bellevue-WA-98006"
   ]
 }
