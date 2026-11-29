@@ -84,8 +84,6 @@ class Researcher:
                 if attempt == 2:
                     raise ResearchError('OpenAI network request failed') from None
             time.sleep(2 ** (attempt + 1))
-        if response.get('status') != 'completed':
-            raise ResearchError('Incomplete/refused research response; no observations applied')
         sources = set()
         texts = []
         searched = False
@@ -101,14 +99,16 @@ class Researcher:
                 for annotation in content.get('annotations', []):
                     if annotation.get('type') == 'url_citation':
                         sources.add(annotation['url'])
-        if not searched:
-            raise ResearchError('No web search evidence returned')
         usage = {'id': response.get('id'), 'model': self.model, 'usage': response.get('usage'),
-                 'request': self.calls}
+                 'request': self.calls, 'status': response.get('status')}
         self.usage.append(usage)
         atomic_json(self.state / 'usage.json', self.usage)
         atomic_json(self.state / f'research-{self.calls:02d}.json',
                     {'output': response.get('output'), 'usage': usage})
+        if response.get('status') != 'completed':
+            raise ResearchError('Incomplete/refused research response; no observations applied')
+        if not searched:
+            raise ResearchError('No web search evidence returned')
         try:
             return json.loads(''.join(texts)), sources
         except (ValueError, KeyError):
