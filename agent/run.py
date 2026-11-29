@@ -5,6 +5,9 @@ import json
 import os
 import subprocess
 import sys
+import time
+import urllib.request
+import urllib.error
 from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
@@ -15,6 +18,24 @@ from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
 
 def load(path):
     return json.loads(Path(path).read_text())
+
+
+def read_public_json(url):
+    """Allow bounded propagation delay after a new immutable GitHub commit."""
+    for attempt in range(4):
+        try:
+            request = urllib.request.Request(url, headers={
+                'User-Agent': 'HomeWatch/1.0 (+https://github.com/iamtaisoo/home-watch)',
+                'Accept': 'application/json'})
+            with urllib.request.urlopen(request, timeout=45) as stream:
+                return json.load(stream)
+        except urllib.error.HTTPError as error:
+            if attempt == 3 or error.code not in (404, 429, 500, 502, 503, 504):
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 3:
+                raise
+        time.sleep(2 ** attempt)
 
 
 def doctor(config):
@@ -183,15 +204,12 @@ def run(config, mode):
         publish(config, records, run_date, coverage)
         publication = '공개 피드 게시 완료'
         # Anonymous readback verifies public feed and the real live recommendation API.
-        import urllib.request
         revision = subprocess.check_output(['git', '-C', config['public_repository'], 'rev-parse', 'HEAD'], text=True).strip()
         feed_url = config['feed_readback_url'].replace('/main/', '/' + revision + '/')
-        with urllib.request.urlopen(feed_url, timeout=45) as stream:
-            feed = json.load(stream)
+        feed = read_public_json(feed_url)
         if feed.get('as_of') != run_date:
             raise RuntimeError('Published feed readback date mismatch')
-        with urllib.request.urlopen(config['site_url'].rstrip('/') + '/api/listings?feed_revision=' + revision, timeout=45) as stream:
-            live = json.load(stream)
+        live = read_public_json(config['site_url'].rstrip('/') + '/api/listings?feed_revision=' + revision)
         expected = {x['id']: x for x in records}
         actual = {x['id']: x for x in live['listings']}
         if any(actual.get(k, {}).get('status_checked_at') != v.get('status_checked_at') or
@@ -200,7 +218,8 @@ def run(config, mode):
         publication = '사이트·공개 피드 반영 확인 완료'
         ranked = [x for x in live['listings'] if x.get('status') == 'active'][:5]
     except Exception as e:
-        errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__})
+        errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__ +
+                       (f' HTTP {e.code}' if isinstance(e, urllib.error.HTTPError) else '')})
         publication += ' · 사이트 반영 검증 미완료'
     report = render_report(config, records, changes, errors, coverage, briefs, run_date, publication)
     if ranked:

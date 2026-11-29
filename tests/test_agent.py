@@ -2,10 +2,13 @@ import copy
 import json
 import tempfile
 import unittest
+import io
+import urllib.error
 from pathlib import Path
 from unittest.mock import patch
 from agent.core import apply_observations, atomic_json, public_feed, public_url
 from agent.mail import send_report
+from agent.run import read_public_json
 
 URL = 'https://broker.example/property/1'
 ROW = {'id': 'one', 'address': '10 Main St, Seattle, WA 98103', 'region': 'sea',
@@ -22,6 +25,21 @@ def observation(**values):
 
 
 class AgentTests(unittest.TestCase):
+    def test_public_readback_has_user_agent_and_retries_propagation(self):
+        missing = urllib.error.HTTPError('https://example.com', 404, 'Not yet', {}, None)
+        with patch('agent.run.urllib.request.urlopen', side_effect=[missing, io.BytesIO(b'{"ok":true}')]) as opened, patch('agent.run.time.sleep') as sleep:
+            self.assertEqual(read_public_json('https://example.com'), {'ok': True})
+            self.assertIn('HomeWatch', opened.call_args.args[0].get_header('User-agent'))
+            sleep.assert_called_once_with(1)
+
+    def test_public_readback_does_not_retry_access_denied(self):
+        denied = urllib.error.HTTPError('https://example.com', 403, 'Denied', {}, None)
+        with patch('agent.run.urllib.request.urlopen', side_effect=denied) as opened, patch('agent.run.time.sleep') as sleep:
+            with self.assertRaises(urllib.error.HTTPError):
+                read_public_json('https://example.com')
+            opened.assert_called_once()
+            sleep.assert_not_called()
+
     def test_status_preserves_price_verification_and_original_details(self):
         before = copy.deepcopy(ROW)
         rows, changes, errors = apply_observations([before], [observation(price_usd=5)], {URL}, '2026-11-29')
