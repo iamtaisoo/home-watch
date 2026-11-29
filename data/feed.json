@@ -118,7 +118,7 @@
       "status": "unknown",
       "price_text": "11월 22일 투어 당시 $1,570,000 · Zestimate $1,501,100",
       "last_status_attempt_at": "2026-11-29",
-      "status_check_error": "Redfin과 Zillow 모두 현재 'Off market'으로 표기합니다. 제공된 중개사(WicklundRE) 페이지는 리디렉션되어 도달 불가했습니다."
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:49113601",
@@ -851,11 +851,13 @@
       "address": "5211 Phinney Ave N, Seattle, WA 98103",
       "price_usd": 1750000,
       "status": "active",
-      "price_text": "$1,750,000 판매 중",
+      "price_text": "$1,750,000",
       "status_checked_at": "2026-11-29",
-      "status_source_url": "https://www.redfin.com/WA/Seattle/5211-Phinney-Ave-N-98103/home/2083542",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-29"
+      "status_source_url": "https://koutlas.com/listings/active-listings?page=17",
+      "status_evidence": "Owner-occupants can live in the remodeled 3 bd/2 ba, 2,510 SF main residence",
+      "last_status_attempt_at": "2026-11-29",
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://koutlas.com/listings/active-listings?page=17"
     },
     {
       "id": "6d7ec5b4f2eee948679c",
@@ -889,11 +891,522 @@
       "status_source_url": "https://www.redfin.com/WA/Seattle/4218-Pasadena-Pl-NE-98105/home/311495",
       "status_evidence": "Active",
       "last_status_attempt_at": "2026-11-29"
+    },
+    {
+      "id": "address:fcccc91cb2ebed3d",
+      "address": "3920 Park Blvd, Palo Alto, CA 94306",
+      "region": "bay",
+      "url": "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md",
+      "price_usd": null,
+      "price_text": "가격 미확인",
+      "specs_text": "beds: 4 · baths: 3 · area: 1700 · lot: 6400",
+      "details": "3920 Park Blvd, Palo Alto, CA 94306 beds: 4 · baths: 3 · area: 1700 · lot: 6400",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [
+        "Near match — meets bed/bath count but living area is below required 2,000 sqft; not a 3-bed expansion case. (매물 설명 기반 · 인허가 미확인)"
+      ],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 1700,
+      "lot": 6400,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md",
+      "status_evidence": "4 Bd • 3 Ba • 1,700 sq ft • 6,400 sq ft lot.",
+      "last_status_attempt_at": "2026-11-29",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:c220e705b59d6327",
+      "address": "1500 E Campbell Ave, Campbell, CA",
+      "region": "bay",
+      "url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "price_usd": 2498000,
+      "price_text": "$2,498,000",
+      "specs_text": "beds: 4 · baths: 2.5 · area: 2608 · lot: 10454",
+      "details": "1500 E Campbell Ave, Campbell, CA beds: 4 · baths: 2.5 · area: 2608 · lot: 10454",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $2,498,000 · https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 2.5,
+      "area": 2608,
+      "lot": 10454,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "status_evidence": "House for sale $2,498,000 * 4 bed * 2.5 bath * 2,608 sqft * 0.24 acre lot",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 2498000,
+          "source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:750570840b82c5ed",
+      "address": "15 Colleen Way, Campbell, CA",
+      "region": "bay",
+      "url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "price_usd": 2598000,
+      "price_text": "$2,598,000",
+      "specs_text": "beds: 4 · baths: 3.5 · area: 2447 · lot: 7258",
+      "details": "15 Colleen Way, Campbell, CA beds: 4 · baths: 3.5 · area: 2447 · lot: 7258",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $2,598,000 · https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3.5,
+      "area": 2447,
+      "lot": 7258,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "status_evidence": "House for sale $2,598,000 * 4 bed * 3.5 bath * 2,447 sqft * 7,258 sqft lot",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 2598000,
+          "source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:08e0adfe655976b6",
+      "address": "1054 Steinway Ave, Campbell, CA",
+      "region": "bay",
+      "url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "price_usd": 2799000,
+      "price_text": "$2,799,000",
+      "specs_text": "beds: 4 · baths: 3 · area: 1885 · lot: 7349",
+      "details": "1054 Steinway Ave, Campbell, CA beds: 4 · baths: 3 · area: 1885 · lot: 7349",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $2,799,000 · https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 1885,
+      "lot": 7349,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "status_evidence": "House for sale $2,799,000 * 4 bed * 3 bath * 1,885 sqft * 7,349 sqft lot",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 2799000,
+          "source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:12dadb1d635699b5",
+      "address": "574 Harrison Ave, Campbell, CA",
+      "region": "bay",
+      "url": "https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3",
+      "price_usd": 1895000,
+      "price_text": "$1,895,000",
+      "specs_text": "beds: 4 · baths: 3.5 · area: 2017 · lot: 6721",
+      "details": "574 Harrison Ave, Campbell, CA beds: 4 · baths: 3.5 · area: 2017 · lot: 6721",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $1,895,000 · https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3.5,
+      "area": 2017,
+      "lot": 6721,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3",
+      "status_evidence": "House for sale $1,895,000 * 4 bed * 3.5 bath * 2,017 sqft * 6,721 sqft lot",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 1895000,
+          "source_url": "https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:08ccec4943fd63f1",
+      "address": "1044 Audrey Ave, Campbell, CA",
+      "region": "bay",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
+      "price_usd": 2795000,
+      "price_text": "$2,795,000",
+      "specs_text": "beds: 3 · baths: 3 · area: 1490 · lot: 12632",
+      "details": "1044 Audrey Ave, Campbell, CA beds: 3 · baths: 3 · area: 1490 · lot: 12632",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $2,795,000 · https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156"
+      ],
+      "cond": [
+        "3침실 → 4침실 확장 후보(대지 충분). 확장 가능성은 허가·구조검사·구역 확인 필요. (매물 설명 기반 · 인허가 미확인)"
+      ],
+      "adu_tag": [],
+      "beds": 3,
+      "baths": 3,
+      "area": 1490,
+      "lot": 12632,
+      "garage": 2,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
+      "status_evidence": "House for sale $2,795,000 * 3 bed * 3 bath * 1,490 sqft * 0.29 acre lot",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 2795000,
+          "source_url": "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:e96d32a4ffe079d4",
+      "address": "816 Pear Ave, Sunnyvale, CA 94087",
+      "region": "bay",
+      "url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
+      "price_usd": 2750000,
+      "price_text": "$2,750,000",
+      "specs_text": "beds: 3 · baths: 2 · area: 1922 · lot: 7000",
+      "details": "816 Pear Ave, Sunnyvale, CA 94087 beds: 3 · baths: 2 · area: 1922 · lot: 7000",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $2,750,000 · https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 3,
+      "baths": 2,
+      "area": 1922,
+      "lot": 7000,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
+      "status_evidence": "3 beds 2 baths 1,922 sqft 7,000 sqft lot $2,750,000",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 2750000,
+          "source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:6911371d099c9b50",
+      "address": "458 Pin Oak Dr, Sunnyvale, CA 94086",
+      "region": "bay",
+      "url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
+      "price_usd": 2381906,
+      "price_text": "$2,381,906",
+      "specs_text": "beds: 4 · baths: 2 · area: 1759 · lot: 8127",
+      "details": "458 Pin Oak Dr, Sunnyvale, CA 94086 beds: 4 · baths: 2 · area: 1759 · lot: 8127",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $2,381,906 · https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 2,
+      "area": 1759,
+      "lot": 8127,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
+      "status_evidence": "4 beds 2 baths 1,759 sqft 8,127 sqft lot $2,381,906",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 2381906,
+          "source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:3db324eca526c9a7",
+      "address": "12317 35th Ave NE, Seattle, WA 98125",
+      "region": "sea",
+      "url": "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780",
+      "price_usd": 1216800,
+      "price_text": "$1,216,800",
+      "specs_text": "beds: 9 · baths: 3 · area: 3380 · lot: 5258",
+      "details": "12317 35th Ave NE, Seattle, WA 98125 beds: 9 · baths: 3 · area: 3380 · lot: 5258",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-11-29 확인 호가 $1,216,800 · https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780"
+      ],
+      "cond": [
+        "Capital Improvements (2019–2026) listed. (매물 설명 기반 · 인허가 미확인)"
+      ],
+      "adu_tag": [],
+      "beds": 9,
+      "baths": 3,
+      "area": 3380,
+      "lot": 5258,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-11-29",
+      "status": "active",
+      "status_checked_at": "2026-11-29",
+      "status_source_url": "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780",
+      "status_evidence": "Each of the three identical 3-bed/1-bath units is 1,100 SF.",
+      "last_status_attempt_at": "2026-11-29",
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price_usd": 1216800,
+          "source_url": "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780"
+        }
+      ],
+      "price_checked_at": "2026-11-29",
+      "price_source_url": "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780",
+      "note": [],
+      "verdict": []
     }
   ],
   "coverage": [
-    "https://www.redfin.com/WA/Bellevue/5807-142nd-Pl-SE-98006/home/240177",
-    "https://www.zillow.com/homedetails/5807-142nd-Pl-SE-Bellevue-WA-98006/48814976_zpid/",
-    "https://www.wicklundre.com/listing/nwmls-2585172/5807-142nd-Pl-SE-Bellevue-WA-98006"
+    "redfin.com (retrieved)",
+    "zillow.com (retrieved)",
+    "wicklundre.com -> redirected to mainview (blocked / not retrieved)",
+    "https://www.zillow.com/homedetails/10503-158th-Ave-NE-Redmond-WA-98052/49020257_zpid/",
+    "https://www.zillow.com/homedetails/4517-166th-Pl-NE-Redmond-WA-98052/49030902_zpid/",
+    "https://www.zillow.com/homedetails/12521-237th-Way-NE-Redmond-WA-98053/61290957_zpid/",
+    "https://www.redfin.com/WA/Kirkland/7800-NE-144th-St-98034/home/276036",
+    "https://www.redfin.com/WA/Kirkland/8628-NE-139th-St-98034/home/279649",
+    "https://www.redfin.com/WA/Kirkland/12227-NE-137th-Pl-98034/home/453872",
+    "https://www.realtor.com/realestateandhomes-detail/6041-118th-Ave-SE_Bellevue_WA_98006_M24934-18802",
+    "https://www.realtor.com/realestateandhomes-search/Bellevue_WA/show-newest-listings",
+    "redfin.com",
+    "mlslistings.com",
+    "realtor.com",
+    "https://www.mlslistings.com/browse-listings/santa-clara-county/cupertino/?property_type=singlefamily&transaction_type=buy (MLSListings browse)",
+    "https://www.mlslistings.com/Property/ML82065128/10449-colby-ave-cupertino-ca-95014/17613348 (MLSListings property page)",
+    "https://www.redfin.com/city/4561/CA/Cupertino (Redfin Cupertino search)",
+    "https://cagoldenproperties.com/homes-for-sale/10454-Sterling-Boulevard-Cupertino-CA-95014-437420490 (broker page)",
+    "https://www.mlslistings.com/property/ml82041938/10200-empire-ave-cupertino-ca-95014/17613348 (MLS property reference)",
+    "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+    "https://www.redfin.com/city/2673/CA/Campbell/new-listings",
+    "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
+    "https://www.redfin.com/CA/Campbell/119-Calado-Ave-95008/home/1604450",
+    "https://www.zillow.com/campbell-ca/houses/",
+    "https://www.realtor.com/realestateandhomes-detail/157-Knightshaven-Way_San-Jose_CA_95111_M15164-45989 — \"$1,715,000 * 4 bed * 3 bath * 2,330 sqft * 9,100 sqft lot\"; \"Davis (Caroline) Intermediate ... 5 out of 10\"; 요약: 대지(9,100 sqft)·거주면적(2,330 sqft)·침실(4)은 기준 충족하나, 리스팅에 표시된 GreatSchools 중학교 평점 5/10, 고등학교 평점 8/10으로 사용자 요구(중·고 각 9 이상)를 충족하지 않음. (출처 페이지에서 발췌).",
+    "https://www.realtor.com/realestateandhomes-detail/4016-Freed-Ave_San-Jose_CA_95117_M18122-35925 — \"* 4 bed * 3 bath * 2,014 sqft * 7,052 sqft lot\"; \"Source Listing Status: Sold\"; 요약: 대지(7,052 sqft)·거주면적(2,014 sqft)·침실(4)은 기준을 근접 충족하나, 리스팅 상태가 'Sold/Off Market'으로 활성 매물 아님(비활성).",
+    "https://www.zillow.com/homedetails/7004-Heartland-Way-San-Jose-CA-95135/19797592_zpid/ — \"2962 sf home resides on a 10,000 sf lot with 5 bedroom, 3 full bathrooms\"; \"$2,111,700 4 bd 3 ba 2.1k sqft\"; 요약: 대지·면적·침실 요건은 충족하나 표기 가격이 $2,111,700로 San Jose 가격 상한 $2,000,000를 초과하여 예산 기준 불충족.",
+    "https://www.zillow.com/homedetails/1256-Hillsdale-Ave-San-Jose-CA-95118/19696835_zpid/ — \"5 bedrooms and 3 full bathrooms\"; 요약: 침실·욕실·면적(리스팅 기본 설명)으로는 적합 가능성 있으나, 해당 페이지 상 리스팅에서 GreatSchools의 중·고등학교 평점(각 9 이상) 표기가 확인되지 않아 '학교 평점 출처(리스트된 GreatSchools 점수)' 검증 불가 — 사용자의 'unknown_does_not_pass' 규칙에 따라 적합으로 간주할 수 없음.",
+    "https://www.redfin.com/CA/San-Jose/7509-Aaron-Pl-95139/home/1325290 — \"6,000 sq ft lot • 2 garage spots\"; 요약: 리스팅에 GreatSchools 정보가 제공되나 대지 크기 6,000 sqft로 최소 7,000 sqft 기준 미달(조건 불충족).",
+    "mlslistings.com",
+    "redfin.com",
+    "realtor.com",
+    "realtytrac.com",
+    "compass.com",
+    "coldwellbankerhomes.com",
+    "trulia.com",
+    "zillow.com",
+    "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780",
+    "https://koutlas.com/listings/active-listings?page=17",
+    "https://www.redfin.com/city/9148/WA/Kirkland/multi-family-homes-for-sale",
+    "https://www.loopnet.com/Listing/3807-Linden-Ave-N-Seattle-WA/38242533/",
+    "https://www.realtor.com/realestateandhomes-detail/701-S-Kenyon-St_Seattle_WA_98108_M28857-40643.html"
   ]
 }
