@@ -3,13 +3,14 @@ import argparse
 import fcntl
 import json
 import os
+import re
 import subprocess
 import sys
 import time
 import urllib.request
 import urllib.error
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
 from .mail import send_report
@@ -110,10 +111,10 @@ def research_listings(researcher, records, batch, task, run_date, allow_new=Fals
 
 def render_report(config, records, changes, errors, coverage, briefs, run_date, publication):
     counts = Counter(x['status'] for x in records)
-    checked = sum(x.get('status_checked_at') == run_date for x in records)
+    checked = sum(x.get('status_checked_at') == run_date and not x.get('status_check_error') for x in records)
     lines = [f'Home Watch · {run_date}', '',
              f'판매 상태: 판매 중 {counts["active"]} · 계약 진행 {counts["pending"]} · 판매 완료 {counts["sold"]} · 판매 중단 {counts["off_market"]}',
-             f'오늘 확인일 갱신 {checked}/{len(records)}건. 나머지는 이전 확인일을 유지합니다.',
+             f'오늘 상태 확인 성공 {checked}/{len(records)}건. 재확인 실패·충돌 항목은 이전 상태와 확인일을 유지합니다.',
              f'상세 매물: {config["site_url"]}', f'사이트 반영: {publication}', '', '이번 검색의 변경 사항']
     if not changes:
         lines.append('새롭게 확인된 변경 사항이 없습니다. 검색 실패는 매물 없음이나 판매 종료를 뜻하지 않습니다.')
@@ -136,7 +137,11 @@ def render_report(config, records, changes, errors, coverage, briefs, run_date, 
     return '\n'.join(lines) + '\n'
 
 
-def run(config, mode):
+def run(config, mode, run_id=None, recheck_all=False):
+    if run_id is not None and not re.fullmatch(r'[A-Za-z0-9_-]{1,64}', run_id):
+        raise ValueError('Invalid run ID')
+    if recheck_all and not run_id:
+        raise ValueError('A separate run ID is required to recheck completed work')
     state = Path(config['state_dir'])
     state.mkdir(parents=True, exist_ok=True)
     run_date = today()
@@ -149,23 +154,29 @@ def run(config, mode):
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise RuntimeError('Another Home Watch run is active') from None
-        return run_locked(config, mode, state, run_date)
+        return run_locked(config, mode, state, run_date, run_id, recheck_all)
 
 
-def run_locked(config, mode, state, run_date):
-    marker = state / 'runs' / f'{run_date}-{mode}.json'
+def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
+    run_key = f'{run_date}-{mode}' + ('-' + run_id if run_id else '')
+    marker = state / 'runs' / (run_key + '.json')
     if marker.exists() and load(marker).get('phase') == 'complete':
         return load(marker)
-    record = {'date': run_date, 'mode': mode, 'phase': 'running'}
+    record = {'date': run_date, 'mode': mode, 'phase': 'running', 'run_id': run_id,
+              'started_at': datetime.now(timezone.utc).isoformat(), 'recheck_all': recheck_all}
     atomic_json(marker, record)
-    researcher = Researcher(state / 'research' / f'{run_date}-{mode}', config.get('max_requests_per_run', 48))
+    researcher = Researcher(state / 'research' / run_key, config.get('max_requests_per_run', 48))
     records = load(config['listings_path'])
     criteria = load(config['criteria_path'])
     changes, errors, coverage, briefs = [], [], [], []
     # Friday weekly and daily timers share this lock. Successful same-day statuses need no repeat billing.
-    pending = [x for x in records if x.get('status_checked_at') != run_date]
+    pending = [x for x in records if recheck_all or x.get('status_checked_at') != run_date]
     for offset in range(0, len(pending), 6):
         batch = pending[offset:offset + 6]
+        batch_ids = {x['id'] for x in batch}
+        for x in records:
+            if x['id'] in batch_ids:
+                x['status_check_error'] = '재확인 진행 중 · 이전 상태 유지'
         tracked = [{'address': x['address'], 'region': x['region'],
                     'sources': list(dict.fromkeys([x.get('status_source_url') or x.get('verification_url') or x['url'], *x.get('status_attempt_urls', [])]))[:5]} for x in batch]
         task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
@@ -179,6 +190,8 @@ def run_locked(config, mode, state, run_date):
                 if x['id'] in {b['id'] for b in batch}:
                     x.update(last_status_attempt_at=run_date, status_check_error='출처 조회 실패 · 이전 상태 유지')
         atomic_json(config['listings_path'], records)
+        record.update(status_batches_completed=offset // 6 + 1, status_batches_total=(len(pending) + 5) // 6)
+        atomic_json(marker, record)
     if mode == 'weekly':
         for market in config['markets']:
             task = f'Today {run_date}. Search NEW active listings in {market}. Compare exact criteria. Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion exceptions distinctly.\nCriteria: ' + json.dumps(criteria, ensure_ascii=False)
@@ -220,7 +233,8 @@ def run_locked(config, mode, state, run_date):
                actual.get(k, {}).get('status') != v.get('status') for k, v in expected.items()):
             raise RuntimeError('Live site readback mismatch')
         publication = '사이트·공개 피드 반영 확인 완료'
-        ranked = [x for x in live['listings'] if x.get('status') == 'active'][:5]
+        valid_ids = {x['id'] for x in records if not x.get('status_check_error') and x.get('status_checked_at') == run_date}
+        ranked = [x for x in live['listings'] if x.get('status') == 'active' and x['id'] in valid_ids][:3]
     except Exception as e:
         errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__ +
                        (f' HTTP {e.code}' if isinstance(e, urllib.error.HTTPError) else '')})
@@ -231,14 +245,14 @@ def run_locked(config, mode, state, run_date):
         for candidate in ranked:
             rank = candidate.get('recommendation', {})
             report += '- ' + candidate['address'] + ' · ' + str(rank.get('label', '확인 필요')) + '\n' + candidate.get('url', '') + '\n'
-    report_path = state / 'reports' / f'{run_date}-{mode}.txt'
+    report_path = state / 'reports' / (run_key + '.txt')
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(report)
     if mode == 'weekly':
         record['delivery'] = send_report(state, config['recipients'], f'Home Watch · 주간 통합 리포트 {run_date}',
-                                         report, 'weekly-' + run_date)
+                                         report, 'weekly-' + run_date + ('-' + run_id if run_id else ''))
     record.update(phase='complete', changes=changes, errors=errors, coverage=coverage,
-                  publication=publication, checked=sum(x.get('status_checked_at') == run_date for x in records),
+                  publication=publication, checked=sum(x.get('status_checked_at') == run_date and not x.get('status_check_error') for x in records),
                   total=len(records), report=str(report_path))
     atomic_json(marker, record)
     return record
@@ -248,11 +262,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('mode', choices=['daily', 'weekly', 'doctor', 'test-email'])
     parser.add_argument('--config', default=os.environ.get('HOME_WATCH_CONFIG', '/etc/home-watch/config.json'))
+    parser.add_argument('--run-id', help='Explicit separate manual run; reruns with the same ID remain idempotent')
+    parser.add_argument('--recheck-all', action='store_true', help='Recheck even same-day statuses; requires --run-id')
     args = parser.parse_args()
     config = load(args.config)
     if args.mode == 'doctor':
         return 0 if doctor(config) else 2
-    result = run(config, args.mode)
+    result = run(config, args.mode, args.run_id, args.recheck_all)
     print(json.dumps({k: result.get(k) for k in ['phase', 'checked', 'total', 'publication', 'state']}, ensure_ascii=False))
     return 1 if result.get('errors') else 0
 
