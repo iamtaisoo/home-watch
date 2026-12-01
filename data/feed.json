@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "listings": [
     {
       "id": "zillow:49037370",
@@ -10,7 +10,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/WA/Kirkland/7622-130th-Ave-NE-98033/home/515247",
       "status_evidence": "SOLD AUG 31, 2026",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but no clear current sale status label was found on the page."
     },
     {
       "id": "zillow:48842795",
@@ -21,8 +22,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Woodinville/19023-NE-132nd-St-98077/home/452385",
       "status_evidence": "Active\n\n$1,699,000\n\n4\n\nbd\n\n•\n\n2.5 ba\n\n•\n\n2,710\n\nsq ft",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지에 마지막 판매 일자가 'SOLD'로 표기됨."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but no clear current sale status label was found on the page."
     },
     {
       "id": "zillow:48658891",
@@ -33,8 +34,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.movoto.com/redmond-wa/25917-ne-25th-st-redmond-wa-98053/pid_n0mo5hlrph/",
       "status_evidence": "Status  | Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Movoto 목록 페이지에서 상태가 'SOLD'로 표시됨."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Movoto page shows explicit status field."
     },
     {
       "id": "zillow:48764291",
@@ -45,7 +46,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/WA/Redmond/17020-NE-129th-Ct-98052/home/451643",
       "status_evidence": "Listed by Kevin Yuen • YuenCo\nActive",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but no explicit current sale status (Active/Sold/Off Market) label found on the subject listing page."
     },
     {
       "id": "zillow:450084740",
@@ -56,8 +58,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mainview.com/property/1001030126/21037-NE-15th-St-Sammamish-WA-98074",
       "status_evidence": "Status Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Listing page shows active status text on the subject property page."
     },
     {
       "id": "zillow:49094618",
@@ -68,8 +70,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Sammamish/20534-NE-33rd-Ct-98074/home/264131",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but no explicit current sale status (Active/Sold/Off Market) label found on the subject listing page."
     },
     {
       "id": "zillow:49040074",
@@ -77,10 +79,10 @@
       "price_usd": 1499950,
       "status": "active",
       "price_text": "$1,499,950",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/WA/Sammamish/2521-227th-Pl-NE-98074/home/264804",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "LIST PRICE $1,499,950",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:59762951",
@@ -91,8 +93,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.compass.com/homedetails/26822-SE-22nd-Ct-Sammamish-WA-98075/1RJQ6Z_pid/",
       "status_evidence": "Active $1,865,000 (Listing provided courtesy of Windermere Real Estate/East)",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Compass listing page displays the property status as Active."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:48858058",
@@ -103,8 +105,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mainview.com/property/1001640526/4354-231st-Ct-SE-Sammamish-WA-98075",
       "status_evidence": "Active 17 Days (58 Total)",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Mainview listing page shows the property status as Active with days on market."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:49006794",
@@ -115,7 +117,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/WA/Sammamish/2836-213th-Ave-SE-98075/home/435676",
       "status_evidence": "2836 213 Ave SE · $1,650,000",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but no explicit current sale status label (For Sale / Sold / Off Market / Pending) was found in the listing page content."
     },
     {
       "id": "zillow:48814976",
@@ -123,10 +126,11 @@
       "price_usd": 1570000,
       "status": "off_market",
       "price_text": "11월 22일 투어 당시 $1,570,000 · Zestimate $1,501,100",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/5807-142nd-Pl-SE-98006/home/240177",
-      "status_evidence": "OFF MARKET"
+      "status_evidence": "OFF MARKET",
+      "status_check_error": "Redfin page shows an explicit 'OFF MARKET' label for the subject address."
     },
     {
       "id": "zillow:49113601",
@@ -137,7 +141,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/16690-SE-50th-Pl-98006/home/238231",
       "status_evidence": "16690 SE 50th Pl · $1,598,000",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin listing page opened but no explicit current sale status label (For Sale / Sold / Off Market / Pending) was located on the page."
     },
     {
       "id": "zillow:48881199",
@@ -148,7 +153,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/WA/Sammamish/21229-NE-14th-Pl-98074/home/267588",
       "status_evidence": "* SOLD MAY 11, 2026",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but page does not show a clear current status label for the subject property."
     },
     {
       "id": "zillow:48814767",
@@ -159,8 +165,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/4825-134th-Pl-SE-98006/home/238747",
       "status_evidence": "SOLD JUL 17, 2026",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin page was opened but the page content did not contain a clear current status label (For Sale / Sold / Pending)."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but page does not show a clear current status label for the subject property."
     },
     {
       "id": "zillow:48813285",
@@ -171,8 +177,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/5530-143rd-Ave-SE-98006/home/235530",
       "status_evidence": "Active $2,480,000 5 bd • 2.5 ba • 3,490 sq ft",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin page was opened but the page content did not contain a clear current status label (For Sale / Sold / Pending)."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but page does not show a clear current status label for the subject property."
     },
     {
       "id": "zillow:49061933",
@@ -183,8 +189,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/4331-136th-Pl-SE-98006/home/238836",
       "status_evidence": "SOLD APR 8, 2026",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not locate an explicit current sale status (For sale / Pending / Sold / Off market) on the provided Redfin page for the subject property."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin property page opened but page does not show a clear current listing status (for-sale/sold/off-market) for the subject property."
     },
     {
       "id": "zillow:49061927",
@@ -195,8 +201,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/4360-Somerset-Blvd-SE-98006/home/235741",
       "status_evidence": "Listed by Wais Wazeri • Skyline Properties, Inc.  Active  $2,465,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not locate an explicit current sale status (For sale / Pending / Sold / Off market) on the provided Redfin page for the subject property."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin property page opened but page does not show a clear current listing status (for-sale/sold/off-market) for the subject property."
     },
     {
       "id": "zillow:48940189",
@@ -207,8 +213,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Mercer-Island/3621-81st-Ave-SE-98040/home/254751",
       "status_evidence": "Listed by Joe Liu • Windermere Mercer Island. Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not locate an explicit current sale status (For sale / Pending / Sold / Off market) on the provided Redfin page for the subject property."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin property page explicitly shows 'OFF MARKET' for the subject property."
     },
     {
       "id": "zillow:48731164",
@@ -216,10 +222,10 @@
       "price_usd": 2150000,
       "status": "off_market",
       "price_text": "11월 23일 발견 당시 $2,150,000 · Zestimate $2,084,400",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/WA/Redmond/5209-157th-Ct-NE-98052/home/504861",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:96689716",
@@ -230,8 +236,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Redmond/5537-163rd-Ct-NE-98052/home/17078498",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Page advertises an upcoming open house (active marketing)."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에 공개 오픈하우스 일정이 표시되어 있어 현재 매물(Active)로 판단됨."
     },
     {
       "id": "zillow:48978802",
@@ -239,11 +245,10 @@
       "price_usd": 1748000,
       "status": "active",
       "price_text": "$1,748,000",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/4935-116th-Pl-SE-98006/home/415491",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No explicit sale-status banner (For Sale/Pending/Sold/Off Market) found on the retrieved page; status cannot be determined from this source alone."
+      "status_evidence": "Listed (Active)",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:339491376",
@@ -254,8 +259,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/11030-SE-60th-Ln-98006/home/176358624",
       "status_evidence": "Active $1,790,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지는 열었으나 페이지 상에서 본건의 현재 판매상태(For Sale / Pending / Sold / Off Market) 표기가 명확히 식별되지 않았습니다."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에서 주소 페이지를 열었으나 페이지 내에서 현재 해당 주소의 'Status' 또는 'For Sale/Off Market/Sold/Pending'를 신뢰 가능하게 식별할 수 없었습니다. (검색된 텍스트는 페이지 헤더/이미지 및 주변 매물 항목을 포함하나, 본건의 현행 상태 표시를 찾지 못함)"
     },
     {
       "id": "zillow:48752915",
@@ -266,8 +271,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/3718-130th-Ave-NE-98005/home/431112",
       "status_evidence": "Active $1,990,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지는 열었으나 페이지 상에서 본건의 현재 판매상태(For Sale / Pending / Sold / Off Market) 표기가 명확히 식별되지 않았습니다."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지를 열어 원문을 확인했으나 페이지에서 본건 주소의 현재 판매상태(예: For Sale / Pending / Sold / Off Market)를 신뢰할 수 있게 식별하지 못했습니다. 페이지에 인근 매물의 'SOLD' 항목들이 보이나 이는 본건의 현행 상태가 아님."
     },
     {
       "id": "zillow:2068053778",
@@ -278,8 +283,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/901-129th-Pl-NE-98005/home/508318",
       "status_evidence": "Active\n$1,700,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지는 열었으나 페이지 상에서 본건의 현재 판매상태(For Sale / Pending / Sold / Off Market) 표기가 명확히 식별되지 않았습니다."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지를 열었으나 페이지 내에서 해당 주소의 현재 상태 표시를 명확히 찾을 수 없어 현재 상태를 확인할 수 없습니다. 페이지에 여러 매물의 'SOLD' 기록이 보이나 이는 본건의 현행 상태를 대체하지 않습니다."
     },
     {
       "id": "zillow:48794141",
@@ -287,10 +292,10 @@
       "price_usd": 1600000,
       "status": "active",
       "price_text": "$1,600,000",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.compass.com/homedetails/3244-106th-Ave-SE-Bellevue-WA-98004/1STBTS_pid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:80109986",
@@ -301,8 +306,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/11022-SE-61st-Pl-98006/home/12303522",
       "status_evidence": "Active\n$2,198,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No explicit listing status text (e.g., Active, Pending, Sold) found on the provided Redfin page snapshot."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "제공된 Redfin 페이지에서 주거래 상태(예: Active, Pending, Sold 등)의 명시적 문구를 찾을 수 없음. 페이지 내 비교·판매 이력 등은 있으나 현재 해당 주소의 'status' 문구가 확인되지 않음 — 충돌/불확실로 처리."
     },
     {
       "id": "zillow:122246636",
@@ -313,8 +318,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Palo-Alto/3493-Alma-Village-Cir-94306/home/95953941",
       "status_evidence": "Listed Oct 9, 2026\n$3,198,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No explicit listing status (Active/Pending/Sold/Off market) clearly indicated in the retrieved Redfin page snapshot."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에서 'Jun 18, 2012 • Active' 는 공사/퍼밋 기록(프로젝트 상태) 문맥에 나타남. 페이지에서 현재 리스팅 상태(매물 상태)를 명확히 식별할 수 없어 충돌/불확실 처리."
     },
     {
       "id": "zillow:19501904",
@@ -325,7 +330,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/Palo-Alto/2931-Kipling-St-94306/home/1272055",
       "status_evidence": "This home is pending.",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "제공한 Redfin 페이지에서 현재 매물 상태(Active/Off Market/Sold 등)를 명시한 짧은 상태 문자열을 찾을 수 없습니다. 페이지는 열렸으나 상태 표시가 없어 'unknown'으로 표기합니다."
     },
     {
       "id": "zillow:19506243",
@@ -336,8 +342,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Palo-Alto/4115-Amaranta-Ave-94306/home/708042",
       "status_evidence": "LIST PRICE  $2,799,000  DAYS ON MARKET  6 days",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin page lists property as a new/active listing with price and open houses."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에 오픈하우스 일정과 'HOT HOME' 문구가 표시되어 있어 현재 매물로 활성(For Sale/Active) 상태로 판단합니다."
     },
     {
       "id": "zillow:19631687",
@@ -348,9 +354,10 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/2310-Friars-Ln-94024/home/781479",
       "status_evidence": "This home is pending.",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_checked_at": "2026-11-29",
-      "price_source_url": "https://www.redfin.com/CA/Los-Altos/2310-Friars-Ln-94024/home/781479"
+      "price_source_url": "https://www.redfin.com/CA/Los-Altos/2310-Friars-Ln-94024/home/781479",
+      "status_check_error": "Redfin 페이지에서 'May 5, 1999 • Active'라는 문구(페이지 내 Permit/기록 관련 영역)에 'Active'가 명시되어 있어 활성 매물로 표기했습니다. (단, 해당 'Active' 문구가 문맥상 Permit 기록에 속할 가능성 있으므로 추가 확인을 권장합니다.)"
     },
     {
       "id": "zillow:19528159",
@@ -361,7 +368,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/24-Bay-Tree-Ln-94022/home/827029",
       "status_evidence": "LIST PRICE $3,150,000",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Could not locate an explicit current sale-status label on the provided Redfin page for this exact property during this check."
     },
     {
       "id": "zillow:19628470",
@@ -372,7 +380,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/884-Lundy-Ln-94024/home/1358559",
       "status_evidence": "OPEN TODAY, 2PM TO 4PM",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Could not locate an explicit current sale-status label on the provided Redfin page for this exact property during this check."
     },
     {
       "id": "zillow:19640024",
@@ -383,8 +392,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/10552-La-Roda-Dr-95014/home/790707",
       "status_evidence": "SOLD OCT 23, 2026",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지에 명시적으로 'This home is pending' 상태 표기"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Could not locate an explicit current sale-status label on the provided Redfin page for this exact property during this check."
     },
     {
       "id": "zillow:19633572",
@@ -395,8 +404,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/11167-Linda-Vista-Dr-95014/home/1579113",
       "status_evidence": "HOT HOME",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin page opened but page does not show an explicit current sale label in easily parsable text; status not determined from page extract."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but explicit current listing status (Active/Pending/Sold/Off Market) not located in page text; cannot infer."
     },
     {
       "id": "zillow:19745261",
@@ -407,8 +416,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/16505-Sanborn-Rd-95070/home/1016837",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin page opened but page does not show an explicit current sale label in easily parsable text; status not determined from page extract."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page contains an explicit 'Active' status line."
     },
     {
       "id": "zillow:19745262",
@@ -419,8 +428,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/16500-Sanborn-Rd-95070/home/679806",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin page opened but page does not show an explicit current sale label in easily parsable text; status not determined from page extract."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page opened but explicit current listing status (Active/Pending/Sold/Off Market) not located in page text; cannot infer."
     },
     {
       "id": "zillow:19658337",
@@ -431,8 +440,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/14120-Alta-Vista-Ave-95070/home/1451867",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not find an explicit current sale status (Active/Off market/Sold) on the provided Redfin page; returning unknown per instructions."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "페이지에서 명확한 'For sale / Pending / Sold / Off market' 상태 텍스트를 찾을 수 없음(주소와 이미지만 표시됨)."
     },
     {
       "id": "zillow:19744629",
@@ -443,8 +452,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Los-Gatos/16490-Wood-Acres-Rd-95030/home/1386995",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Status explicitly shown on the provided Redfin page."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "페이지에서 명확한 'For sale / Pending / Sold / Off market' 상태 텍스트를 찾을 수 없음(주소와 이미지만 표시됨)."
     },
     {
       "id": "zillow:299229794",
@@ -455,8 +464,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Los-Gatos/19975-Skyline-Blvd-95033/home/63773217",
       "status_evidence": "Nov 3, 2026\n\nPrice Changed\n\n$2,599,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not find an explicit current sale status (Active/Off market/Sold) on the provided Redfin page; returning unknown per instructions."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "페이지에서 명확한 'For sale / Pending / Sold / Off market' 상태 텍스트를 찾을 수 없음(주소와 이미지만 표시됨)."
     },
     {
       "id": "zillow:16162143",
@@ -464,10 +473,10 @@
       "price_usd": 2995000,
       "status": "active",
       "price_text": "$2,995,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.zillow.com/homedetails/26765-Haven-Hill-Ln-Los-Gatos-CA-95033/16162143_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19752445",
@@ -475,11 +484,10 @@
       "price_usd": 3598000,
       "status": "active",
       "price_text": "$3,598,000 판매 중",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Los-Gatos/19465-Montevina-Rd-95033/home/1126506",
-      "status_evidence": "LIST PRICE\n\n$3,598,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Page retrieved but listing status not clearly shown on the page; sources conflict or status not present."
+      "status_evidence": "$86K under list price of $3.60M",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19616453",
@@ -490,7 +498,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/1104-Lillick-Dr-94087/home/1331354",
       "status_evidence": "OPEN TODAY, 2PM TO 4:30PM",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
@@ -499,10 +507,10 @@
       "price_usd": 2499000,
       "status": "active",
       "price_text": "$2,499,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/348-Angel-Ave-94086/home/1045397",
       "status_evidence": "Apr 24, 2026 • Active",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19542742",
@@ -510,11 +518,10 @@
       "price_usd": 2495000,
       "status": "active",
       "price_text": "$2,495,000 판매 중",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/267-Eureka-Ct-94085/home/723571",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Page did not display an explicit current listing status label (e.g., Active, Pending, Off Market)."
+      "status_evidence": "Oct 12, 2026 • Price Changed • $2,495,000",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:465106133",
@@ -525,8 +532,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/918-San-Rafael-Ave-94043/home/205243182",
       "status_evidence": "Listed Sep 8, 2026.",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Page did not display an explicit current listing status label (e.g., Active, Pending, Off Market)."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin page explicitly labels the property off market."
     },
     {
       "id": "zillow:464594860",
@@ -534,10 +541,10 @@
       "price_usd": 2688000,
       "status": "active",
       "price_text": "$2,688,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.mlslistings.com/Property/ML82063474/1411-san-ramon-ave-mountain-view-ca-94043?view=md",
-      "status_evidence": "Status: Active",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "MLS: ML82063474 | Status: Active | Price: $2,688,000",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:243211860",
@@ -545,10 +552,10 @@
       "price_usd": 2680000,
       "status": "active",
       "price_text": "$2,680,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/182-Melia-Loop-94043/home/143042911",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "Home price $2,680,000",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19664344",
@@ -559,7 +566,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Property/ML82067659/920-hazelwood-ave-campbell-ca-95008?view=md",
       "status_evidence": "\"MLS: ML82067659 | Status: Active | Price: $2,448,000 Beds: 4 Baths: 3 sqft_living: 2113 sqft_lot: 10184\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/Property/ML82067659/920-hazelwood-ave-campbell-ca-95008?view=md",
       "status_check_error": "No unambiguous cited current-status evidence"
@@ -570,10 +577,10 @@
       "price_usd": 1688000,
       "status": "active",
       "price_text": "$1,688,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.compass.com/homedetails/1131-Shamrock-Dr-Campbell-CA-95008/1PEDH4_pid/",
-      "status_evidence": "Active $1,688,000",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19665038",
@@ -584,10 +591,10 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/property/ml82067018/1170-steinway-campbell-%26",
       "status_evidence": "\"MLS: ML82067018 | Status: Active | Price: $2,199,000 beds: 6 baths: 5/1 sqft_living: 3645 sqft_lot: 8286\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/property/ml82067018/1170-steinway-campbell-%26",
-      "status_check_error": "MLSListings(공식 MLS 복사본)에서 상태가 Active로 표시됨."
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:19659544",
@@ -595,11 +602,10 @@
       "price_usd": 2250000,
       "status": "active",
       "price_text": "$2,250,000 판매 중",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Campbell/1689-Luika-Pl-95008/home/802148",
-      "status_evidence": "OPEN TODAY, 2PM TO 4PM",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지에서 오픈하우스 공지(판매중 상태와 일치)로 노출됨."
+      "status_evidence": "For sale $2,250,000",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19674450",
@@ -607,10 +613,10 @@
       "price_usd": 1800000,
       "status": "active",
       "price_text": "$1,800,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://about.mlslistings.com/Property/ML82062661/14550-gunston-way-san-jose-ca-95124?view=md",
-      "status_evidence": "MLS: ML82062661 | Status: Active | Price: $1,800,000",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "\"Status: Active | Price: $1,800,000\"",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19675451",
@@ -618,10 +624,10 @@
       "price_usd": 1750000,
       "status": "active",
       "price_text": "$1,750,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/5008-Leigh-Ave-95124/home/887988",
-      "status_evidence": "MLSListings #ML82064442 — Oct 13, 2026 Listed",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "\"Oct 13, 2026  Listed  $1,999,999\"",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:19611791",
@@ -632,8 +638,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/4198-Hamilton-Park-Dr-95130/home/758144",
       "status_evidence": "Nov 17, 2026  Pending",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Page shows both a 'Pending' event (Nov 17, 2026) and a 'Relisted' event (Nov 20, 2026); sources conflict about current status."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin의 'Sale and tax history'에서 2026-11-17에 'Pending'으로 기록되어 있음."
     },
     {
       "id": "zillow:19605988",
@@ -644,7 +650,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/620-Ardis-Ave-95117/home/748298",
       "status_evidence": "Listed Jul 20, 2026",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "페이지에 명확한 현행 매물 상태(label 'Active/Pending/Sold') 표시를 찾을 수 없습니다. Redfin 페이지에 주변 비교·추정 정보만 표시되어 있음 — 현재 상태를 확정할 수 없음."
     },
     {
       "id": "zillow:19696314",
@@ -655,7 +662,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://about.mlslistings.com/Property/ML82067588/1417-willowtree-ct-san-jose-ca-95118?view=md",
       "status_evidence": "status: Active",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
@@ -667,7 +674,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.coldwellbankerhomes.com/ca/san-jose/1309-dentwood-dr/pid_74124923/",
       "status_evidence": "For Sale • Active",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
@@ -679,7 +686,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/2432-Pebble-Beach-Dr-95125/home/167457136",
       "status_evidence": "For sale $1,249,500",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Provided Redfin page contains estimate and comparables but no explicit current listing status (for sale/pending/sold) visible on page excerpt."
     },
     {
       "id": "zillow:19819180",
@@ -690,7 +698,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/5950-Jacques-Dr-95123/home/984382",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
@@ -702,7 +710,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
       "status_evidence": "Pending",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
@@ -714,7 +722,8 @@
       "status_checked_at": "2026-11-30",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/5228-Fell-Ave-95136/home/902881",
       "status_evidence": "Home price $1,399,999",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에서 현재 판매상태(For sale / Pending / Sold 등)를 찾을 수 없음."
     },
     {
       "id": "zillow:19783897",
@@ -725,8 +734,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/15720-Simoni-Dr-95127/home/1666590",
       "status_evidence": "LIST PRICE $1,499,900",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에서 현재 판매상태(For sale / Pending / Sold 등)를 찾을 수 없음."
     },
     {
       "id": "zillow:19784064",
@@ -737,20 +746,19 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/10831-Ridgeview-Way-95127/home/1650967",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에서 현재 판매상태(For sale / Pending / Sold 등)를 찾을 수 없음."
     },
     {
       "id": "zillow:19776454",
       "address": "1035 Vista Del Mar, San Jose, CA 95132",
       "price_usd": 1849800,
-      "status": "active",
+      "status": "sold",
       "price_text": "$1,849,800 판매 중",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/1035-Vista-del-Mar-95132/home/1388066",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지를 열어 확인했으나 페이지 내 주요 상태 표시(For Sale / Pending / Sold)가 명확히 찾을 수 없습니다. 원문에서 현재 판매 상태를 식별할 수 없어 'unknown'으로 표기합니다."
+      "status_evidence": "$1,940,000 Last sold price",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:153172788",
@@ -761,8 +769,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/220-Loreto-St-94041/home/1309224",
       "status_evidence": "SOLD MAY 27, 2026.",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지를 열어 확인했으나 페이지 내 명확한 판매 상태(For Sale / Pending / Sold) 문구를 식별하지 못했습니다. 원문에서 현재 상태가 명확하지 않아 'unknown'으로 표기합니다."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에 'Last sold price' 표기가 있어 현재 상태를 'sold'로 표기함."
     },
     {
       "id": "zillow:2053275457",
@@ -773,8 +781,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Campbell/2220-Shamrock-Dr-95008/home/1701770",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지를 열어 확인했으나 페이지 상단의 현재 판매 상태(예: For Sale, Pending, Sold)가 명확히 드러나지 않습니다. 페이지 내용만으로 확정할 수 없어 'unknown'으로 표기합니다."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin 페이지에 'Last sold price' 표기가 있어 현재 상태를 'sold'로 표기함."
     },
     {
       "id": "zillow:153198955",
@@ -782,10 +790,10 @@
       "price_usd": 1825000,
       "status": "active",
       "price_text": "$1,825,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.mlslistings.com/property/ml82064777/686-reseda-dr-sunnyvale-ca-94087/18008102",
-      "status_evidence": "MLS: ML82064777 | Status: Active | Price: $1,825,000",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "\"MLS: ML82064777 | Status: Active | Price: $1,825,000\"",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:153354197",
@@ -796,8 +804,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/property/ml82066934/3941-starview-dr-san-jose-ca-95124/18048615",
       "status_evidence": "MLS: ML82066934 | Status: Active | Price: $1,795,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "MLS 목록 페이지에 'Status: Active'로 표기되어 있습니다 (확인일: 2026-11-30)."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:153206535",
@@ -808,8 +816,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Property/ML82063654/632-e-olive-ave-sunnyvale-ca-94086?view=md",
       "status_evidence": "MLS: ML82063654 | Status: Active | Price: $2,250,000.",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "MLS 목록 페이지에 'Status: Active'로 표기되어 있습니다 (확인일: 2026-11-30)."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:153339188",
@@ -817,10 +825,10 @@
       "price_usd": 2300000,
       "status": "active",
       "price_text": "$2,300,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Campbell/1664-Whitwood-Ln-95008/home/816498",
       "status_evidence": "For sale $2,300,000",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:153158387",
@@ -831,8 +839,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://about.mlslistings.com/property/ml82057295/2571-alma-st-palo-alto-ca-94301/17903121",
       "status_evidence": "status: Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "MLSListings page shows Status: Active."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "MLSListings(약칭 MLS) 페이지에 ‘Status: Active’로 명시되어 있습니다."
     },
     {
       "id": "zillow:153341155",
@@ -843,20 +851,19 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Property/ML82062255/765-sharmon-palms-ln-campbell-ca-95008?view=md",
       "status_evidence": "MLS: ML82062255 | Status: Active | Price: $1,800,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "MLSListings page shows Status: Active."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "MLSL (MLSListings) 페이지에 ‘Status: Active’로 표기되어 있습니다."
     },
     {
       "id": "zillow:153324559",
       "address": "4335 Blackford Ave, San Jose, CA 95129",
       "price_usd": 1775000,
-      "status": "active",
+      "status": "pending",
       "price_text": "$1,775,000 판매 중",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/4335-Blackford-Ave-95129/home/1616018",
-      "status_evidence": "For sale\n\n$1,775,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not find an explicit current sale status label (Active/Sold/Off market) on the provided Redfin page."
+      "status_evidence": "\"The seller has already accepted an offer.\"",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:153324583",
@@ -867,8 +874,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/646-Bolton-Ct-95129/home/1365491",
       "status_evidence": "For sale $2,100,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not find an explicit current sale status label (Active/Sold/Off market) on the provided Redfin page."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin listing page explicitly labeled OFF MARKET."
     },
     {
       "id": "zillow:153209654",
@@ -879,8 +886,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/607-Timberpine-Ave-94086/home/1278482",
       "status_evidence": "Nov 2, 2026\n\nListed\n\n$2,369,000",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not find an explicit current sale status label (Active/Sold/Off market) on the provided Redfin page."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Could not locate a clear status indicator (for-sale/sold/off-market/pending) on the provided Redfin page during this status-only check."
     },
     {
       "id": "zillow:19662466",
@@ -888,10 +895,10 @@
       "price_usd": 2000000,
       "status": "off_market",
       "price_text": "$2,000,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Campbell/2060-Kim-Louise-Dr-95008/home/1314481",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-11-30"
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:466161001",
@@ -902,8 +909,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.paragonrea.com/property/woodland-park-ave-apartments/",
       "status_evidence": "Status Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Paragon Real Estate listing page shows 'Status Active'."
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:335587916",
@@ -914,10 +921,10 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://koutlas.com/listings/active-listings?page=17",
       "status_evidence": "Owner-occupants can live in the remodeled 3 bd/2 ba, 2,510 SF main residence",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://koutlas.com/listings/active-listings?page=17",
-      "status_check_error": "Could not open the provided koutlas.com URL (fetch timed out). Status cannot be determined from the source."
+      "status_check_error": "Source fetch timed out; unable to open provided URL to confirm current status."
     },
     {
       "id": "6d7ec5b4f2eee948679c",
@@ -925,10 +932,10 @@
       "price_usd": 1900000,
       "status": "active",
       "price_text": "$1,900,000 판매 중",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/WA/Seattle/816-N-38th-St-98103/home/2078141",
-      "status_evidence": "Jun 17, 2026  Listed (Active).",
-      "last_status_attempt_at": "2026-11-30"
+      "status_evidence": "Jun 17, 2026 • Listed (Active).",
+      "last_status_attempt_at": "2026-12-01"
     },
     {
       "id": "zillow:2086925938",
@@ -939,8 +946,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Kirkland/324-6th-Ave-S-98033/home/2088190",
       "status_evidence": "Listing updated: Nov 9, 2026 at 11:05am.",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin sale history shows a Listed (Active) entry on Aug 18, 2026 (with later price changes)."
     },
     {
       "id": "zillow:2089027337",
@@ -951,8 +958,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/WA/Seattle/4218-Pasadena-Pl-NE-98105/home/311495",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Redfin sale history shows a Listed (Active) entry on Jul 9, 2026 (with subsequent price change entries)."
     },
     {
       "id": "address:fcccc91cb2ebed3d",
@@ -994,8 +1001,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md",
       "status_evidence": "4 Bd • 3 Ba • 1,700 sq ft • 6,400 sq ft lot.",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Requested MLS page redirected to the MLSListings homepage and does not show the specific property or current sale status.",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Requested MLSListings URL redirected to the MLSListings main site / property page not shown; no explicit current status for the exact address found at that URL.",
       "note": [],
       "verdict": []
     },
@@ -1039,7 +1046,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
       "status_evidence": "House for sale $2,498,000 * 4 bed * 2.5 bath * 2,608 sqft * 0.24 acre lot",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1049,7 +1056,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_check_error": "Provided Realtor.com search page is a general city listing and does not show the exact address or its current sale status.",
+      "status_check_error": "Provided Realtor.com search page opened (Campbell single-family homes) but no specific listing page or explicit current status for the exact address was present on that search page.",
       "note": [],
       "verdict": []
     },
@@ -1093,7 +1100,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
       "status_evidence": "House for sale $2,598,000 * 4 bed * 3.5 bath * 2,447 sqft * 7,258 sqft lot",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1103,7 +1110,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_check_error": "Provided Realtor.com search page is a general city listing and does not show the exact address or its current sale status.",
+      "status_check_error": "Provided Realtor.com search page opened (Campbell single-family homes) but no specific listing page or explicit current status for the exact address was present on that search page.",
       "note": [],
       "verdict": []
     },
@@ -1144,10 +1151,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "active",
-      "status_checked_at": "2026-11-29",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_evidence": "House for sale $2,799,000 4 bed 3 bath 1,885 sqft 7,349 sqft lot",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "House for sale $2,799,000 1054 Steinway Ave",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1157,7 +1164,6 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1201,7 +1207,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.coldwellbankerhomes.com/ca/campbell/574-harrison-ave/pid_74116717/",
       "status_evidence": "\"574 Harrison Avenue, Campbell, CA 95008 (MLS# 426163260) is a Single Family property\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1257,7 +1263,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
       "status_evidence": "Sold - Oct 6, 2026",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1307,11 +1313,11 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-11-30",
-      "status_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
-      "status_evidence": "For Sale$2,750,000 Listing Price 3 beds 2 baths 1,922 sqft 7,000 sqft lot 816 Pear Ave, Sunnyvale, CA 94087",
-      "last_status_attempt_at": "2026-11-30",
+      "status": "off_market",
+      "status_checked_at": "2026-12-01",
+      "status_source_url": "https://www.redfin.com/CA/Sunnyvale/816-Pear-Ave-94087/home/880187",
+      "status_evidence": "OFF MARKET",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1360,11 +1366,11 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-11-30",
-      "status_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
-      "status_evidence": "For Sale$2,381,906 Listing Price 4 beds 2 baths 1,759 sqft 8,127 sqft lot 458 Pin Oak Dr, Sunnyvale, CA 94086",
-      "last_status_attempt_at": "2026-11-30",
+      "status": "sold",
+      "status_checked_at": "2026-12-01",
+      "status_source_url": "https://www.redfin.com/CA/Sunnyvale/458-Pin-Oak-Dr-94086/home/743589",
+      "status_evidence": "SOLD JUN 12, 2026",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1419,7 +1425,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/12317-35th-Ave-NE_Seattle_WA_98125_M27284-87596",
       "status_evidence": "Each unit has separate laundry, and the property includes seven off-street parking spaces.",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1429,7 +1435,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/12317-35th-Ave-NE_Seattle_WA_98125_M27284-87596",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Redfin page accessed but page does not show a clear current status label (for-sale / sold / off-market).",
       "note": [],
       "verdict": []
     },
@@ -1472,10 +1478,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "off_market",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/618-Tennyson-Ave_Palo-Alto_CA_94301_M23859-27531",
       "status_evidence": "Off Market",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1530,7 +1536,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1770-Fulton-St_Palo-Alto_CA_94303_M14078-08338",
       "status_evidence": "sqft lot 7,500",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1540,7 +1546,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/1770-Fulton-St_Palo-Alto_CA_94303_M14078-08338",
-      "status_check_error": "Realtor.com page header shows 'House for sale' and a listing price.",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1582,10 +1588,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "active",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/699-Rosita-Ave-94024/home/1558807",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "OPEN SAT, 1:30PM TO 4:30PM",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1641,11 +1647,11 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-11-29",
+      "status": "pending",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Los-Altos_CA/show-newest-listings",
-      "status_evidence": "3 bed • 2.5 bath • 2,260 sqft • 9,436 sqft lot.",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "Pending",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1655,7 +1661,6 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Los-Altos_CA/show-newest-listings",
-      "status_check_error": "Sources disagree on current status (Aegis shows Active; Compass/MLS shows Pending).",
       "note": [],
       "verdict": []
     },
@@ -1697,8 +1702,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.aegishomesre.com/homes/ML82063818/7408-stanford-pl-cupertino-ca-95014/",
       "status_evidence": "Prime Cupertino location near top-rated Monta Vista High School (10/10), Sam H. Lawson Middle School (10/10).",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "원문 페이지에 접근 불가(HTTP 410). 현재 상태를 확인할 수 없어 unknown 처리했습니다.",
       "note": [],
       "verdict": []
     },
@@ -1740,7 +1745,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/property/ml82062948/20582-murano-cir-cupertino-ca-95014/17981436",
       "status_evidence": "Set within a highly sought-after Cupertino school district... Kennedy Middle (9/10), and Monta Vista High (10/10).",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -1782,10 +1787,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "active",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.zillow.com/homedetails/20696-Hanford-Dr-Cupertino-CA-95014/19626231_zpid/",
       "status_evidence": "PRE-SALE OPPORTUNITY! Discover this brand-new, single-story contemporary residence",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "note": [],
       "verdict": []
     },
@@ -1827,8 +1832,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/22071-Hibiscus-Dr_Cupertino_CA_95014_M18387-54846",
       "status_evidence": "Nestled on a desirable corner lot... beautifully renovated single-family home.",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Realtor.com page explicitly labels the listing as 'House for sale' and shows recent MLS update.",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1872,7 +1877,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.zillow.com/homedetails/3695-122nd-Ave-SE-Bellevue-WA-98006/129559684_zpid/",
       "status_evidence": "4,054 sqft ... 7,082 Square Feet Lot ... Active ... Welcome to Elysium, stunning NEW construction",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1882,7 +1887,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.zillow.com/homedetails/3695-122nd-Ave-SE-Bellevue-WA-98006/129559684_zpid/",
-      "status_check_error": "Zillow page shows 'Active' at top of the listing and current price information.",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1924,11 +1929,11 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-11-29",
+      "status": "off_market",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://permitbulletin.mercerisland.gov/public/ADU25-004/SUB1/5331%20forest%20ave%20se%20profile-maps.pdf",
-      "status_evidence": "Parcel Size: 0.35 Acres (15,070 SqFt) ... Bedrooms: 4 ... Improvement Fin SqFt: 3,260",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "Site Address: 5331 Forest Ave SE",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1938,7 +1943,6 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://permitbulletin.mercerisland.gov/public/ADU25-004/SUB1/5331%20forest%20ave%20se%20profile-maps.pdf",
-      "status_check_error": "Source is an assessor/permit PDF showing owner and parcel details but does not state current listing or sale status.",
       "note": [],
       "verdict": []
     },
@@ -1982,8 +1986,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.youtube.com/watch?v=lEVnCj3Gz04",
       "status_evidence": "4 BED | 3.5 BATH | 8,238 SF LOT ... ✨NEW LISTING✨",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Attempted to open provided YouTube source but fetch failed; no retrievable page to determine current sale status.",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "User-supplied source (YouTube) could not be fetched (online fetch throttled). Unable to verify current sale status.",
       "note": [],
       "verdict": []
     },
@@ -2027,7 +2031,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/2725-Fairbrook-Dr_Mountain-View_CA_94040_M22624-91357",
       "status_evidence": "\"6 bed ... 7,950 sqft lot ... $4,090,000\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2037,7 +2041,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/2725-Fairbrook-Dr_Mountain-View_CA_94040_M22624-91357",
-      "status_check_error": "Realtor.com property page explicitly lists the listing status as Sold with a sale date.",
+      "status_check_error": "Realtor.com property page shows sale closed July 2, 2026.",
       "note": [],
       "verdict": []
     },
@@ -2078,10 +2082,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "sold",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/693-Waltham-St-94040/home/1340279",
       "status_evidence": "SOLD OCT 21, 2026",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2132,8 +2136,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/730-Burgoyne-St-94043/home/612762",
       "status_evidence": "\"Convinient Mountain View 5bed/4bath like-new home! ... EAST FACING large corner lot bigger than average.\"",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "해당 Redfin 페이지에 'OFF MARKET'으로 표시되어 있음.",
       "note": [],
       "verdict": []
     },
@@ -2173,11 +2177,11 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-11-29",
+      "status": "sold",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/12866-Glen-Brae-Dr-95070/home/1838762",
-      "status_evidence": "MOVE IN AND ENJOY THIS GORGEOUS REMODELED 4BD/3BA FAMILY HOME ... 1,902 sq ft ... 12,371 SQ. FT. LOT!",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "Sold\n\n$3,600,000",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2187,7 +2191,6 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.redfin.com/CA/Saratoga/12866-Glen-Brae-Dr-95070/home/1838762",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2226,10 +2229,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "off_market",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/12689-Cambridge-Dr-95070/home/1688717",
-      "status_evidence": "RENTAL REMOVED JUL 2025",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "OFF MARKET",
+      "last_status_attempt_at": "2026-12-01",
       "note": [],
       "verdict": []
     },
@@ -2271,7 +2274,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/14205-Squirrel-Hollow-Ln-95070/home/802064",
       "status_evidence": "4 beds 4.5 baths 3,200 sq ft ... 0.24 acre lot",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2314,7 +2317,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/19175-Monte-Vista-Dr-95070/home/583473",
       "status_evidence": "Construct a new two-story single-family home ... Elementary School District: Saratoga Union Elementary",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2354,10 +2357,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "off_market",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/19348-Athos-Pl-95070/home/996783",
-      "status_evidence": "OFF MARKET— SOLD SEP 2021 FOR $4,200,000",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "OFF MARKET",
+      "last_status_attempt_at": "2026-12-01",
       "note": [],
       "verdict": []
     },
@@ -2399,8 +2402,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/978-Candlewood-Dr-95014/home/1141302",
       "status_evidence": "Beds: 4 • Baths: 5.0 • Sq. Ft.: 2,909 • Lot Size: 9,000 square feet",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지 상단에 'OFF MARKET'으로 명시되어 있습니다.",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2442,8 +2445,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/10363-Byrne-Ave-95014/home/664422",
       "status_evidence": "5 bd • 4 ba • 3,387 sq ft • 7,200 sq ft Lot Size",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Redfin 페이지에 'OFF MARKET' 표시가 있습니다.",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2482,10 +2485,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "off_market",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/10351-Byrne-Ave-95014/home/782365",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "note": [],
       "verdict": []
     },
@@ -2531,7 +2534,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
       "status_evidence": "\"Single Family Residence ... 4 Bd 3 Ba 2,276 Sq Ft ... 8,040 Sq Ft Lot\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2541,7 +2544,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
-      "status_check_error": "Provided source page does not contain the exact address or listing for 212 Dover St; unable to determine current sale status from this source.",
+      "status_check_error": "Provided MLSListings search page does not contain the exact street address; cannot read current status for this exact subject property from that page.",
       "note": [],
       "verdict": []
     },
@@ -2587,7 +2590,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
       "status_evidence": "\"MLS # ML82052797, 23758 Hutchinson Road ... 4 Bedrooms ... 3 Bathrooms ... 2,655 Sq Ft ... 21,214 Sq Ft Lot\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2597,7 +2600,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
-      "status_check_error": "Provided source page does not contain the exact address or listing for 23758 Hutchinson Road; unable to determine current sale status from this source.",
+      "status_check_error": "Provided MLSListings search page does not contain the exact street address; cannot read current status for this exact subject property from that page.",
       "note": [],
       "verdict": []
     },
@@ -2641,8 +2644,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://25200lomaprietaave.isforsale.com/flyer/pdf.ashx?oid=4172393&ot=213&title=25200LomaPrietaAve.IsForSale.com",
       "status_evidence": "\"The 3,096 sq ft 4BD/3BA residence ...\"",
-      "last_status_attempt_at": "2026-11-30",
-      "status_check_error": "Could not open the provided source (request timed out). No page text was retrieved to verify the property status.",
+      "last_status_attempt_at": "2026-12-01",
+      "status_check_error": "Unable to retrieve the provided page (fetch timeout/error); cannot verify current listing status.",
       "note": [],
       "verdict": []
     },
@@ -2688,7 +2691,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
       "status_evidence": "\"MLS #: ML82050514 ... 5 Bd 5 Ba 4,945 Sq Ft ... 55,060 Sq Ft Lot\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2698,7 +2701,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
-      "status_check_error": "Opened the MLSListings search page but the exact address '23005 Del Monte Way' was not found on the retrieved page, so the current listing status for that exact address could not be determined.",
+      "status_check_error": "Opened the supplied MLSListings search page but the exact address was not present on the retrieved page, so current status cannot be determined from this source.",
       "note": [],
       "verdict": []
     },
@@ -2744,7 +2747,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.c21selectgroup.com/properties/Los%20Gatos-CA-real-estate/CRMLS-source/price-1000000.html",
       "status_evidence": "\"MLS # ML82053525 ... Bedrooms 3 ... Bathrooms 3 ... Area Sqft 3035 ... Lot Size 81,021\"",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2754,7 +2757,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.c21selectgroup.com/properties/Los%20Gatos-CA-real-estate/CRMLS-source/price-1000000.html",
-      "status_check_error": "Opened the brokerage page but the exact address '20378 Black Road' was not present in the retrieved content, so the current listing status for that exact address could not be determined.",
+      "status_check_error": "Opened the supplied Century21 Select Group page but the exact address was not present on the retrieved page, so current status cannot be determined from this source.",
       "note": [],
       "verdict": []
     },
@@ -2795,10 +2798,10 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "active",
-      "status_checked_at": "2026-11-30",
+      "status_checked_at": "2026-12-01",
       "status_source_url": "https://aegishomesre.com/homes/ML82063863/1500-e-campbell-ave-campbell-ca-95008/",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-11-30",
+      "status_evidence": "\"Active\".\n사이트에 'Active'로 표기되어 있으며(목록 업데이트: Nov 29, 2026), 매물이 현재 판매 중입니다.",
+      "last_status_attempt_at": "2026-12-01",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2849,7 +2852,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/154-18th-Ave_Seattle_WA_98122_M27009-45835",
       "status_evidence": "all three townhouse-style residences also feature in-unit laundry, private outdoor spaces",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2892,7 +2895,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1210-E-Pine-St_Seattle_WA_98122_M11727-75033",
       "status_evidence": "versatile unit mix includes a studio, one-bedroom and 2 three-bedroom residences",
-      "last_status_attempt_at": "2026-11-30",
+      "last_status_attempt_at": "2026-12-01",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2908,92 +2911,86 @@
     "https://www.redfin.com/WA/Kirkland/7622-130th-Ave-NE-98033/home/515247",
     "https://www.redfin.com/WA/Woodinville/19023-NE-132nd-St-98077/home/452385",
     "https://www.movoto.com/redmond-wa/25917-ne-25th-st-redmond-wa-98053/pid_n0mo5hlrph/",
-    "https://www.redfin.com/WA/Sammamish/21229-NE-14th-Pl-98074/home/267588",
-    "https://www.redfin.com/WA/Bellevue/4825-134th-Pl-SE-98006/home/238747",
-    "https://www.redfin.com/WA/Bellevue/5530-143rd-Ave-SE-98006/home/235530",
-    "https://www.redfin.com/WA/Bellevue/4331-136th-Pl-SE-98006/home/238836",
-    "https://www.redfin.com/WA/Bellevue/4360-Somerset-Blvd-SE-98006/home/235741",
-    "https://www.redfin.com/WA/Mercer-Island/3621-81st-Ave-SE-98040/home/254751",
+    "redfin.com",
+    "https://www.redfin.com",
     "https://www.redfin.com/WA/Sammamish/2836-213th-Ave-SE-98075/home/435676",
     "https://www.redfin.com/WA/Bellevue/5807-142nd-Pl-SE-98006/home/240177",
     "https://www.redfin.com/WA/Bellevue/16690-SE-50th-Pl-98006/home/238231",
-    "redfin.com pages opened for each address",
-    "Searched and opened the Redfin page provided for each exact address on 2026-11-30 (America/Vancouver).",
-    "Status fields were not clearly identifiable on the retrieved pages; returned 'unknown' per instructions.",
-    "compass.com",
     "redfin.com",
+    "https://www.redfin.com",
+    "https://www.compass.com/homedetails/3244-106th-Ave-SE-Bellevue-WA-98004/1STBTS_pid/",
+    "https://www.redfin.com/WA/Bellevue/11022-SE-61st-Pl-98006/home/12303522",
+    "https://www.redfin.com/CA/Palo-Alto/3493-Alma-Village-Cir-94306/home/95953941",
     "redfin.com",
     "https://www.redfin.com/CA/Los-Altos/24-Bay-Tree-Ln-94022/home/827029",
     "https://www.redfin.com/CA/Los-Altos/884-Lundy-Ln-94024/home/1358559",
     "https://www.redfin.com/CA/Cupertino/10552-La-Roda-Dr-95014/home/790707",
-    "https://www.redfin.com/CA/Cupertino/11167-Linda-Vista-Dr-95014/home/1579113",
-    "https://www.redfin.com/CA/Saratoga/16505-Sanborn-Rd-95070/home/1016837",
-    "https://www.redfin.com/CA/Saratoga/16500-Sanborn-Rd-95070/home/679806",
-    "zillow.com",
     "redfin.com",
-    "https://www.redfin.com/CA/Saratoga/14120-Alta-Vista-Ave-95070/home/1451867",
-    "https://www.redfin.com/CA/Los-Gatos/16490-Wood-Acres-Rd-95030/home/1386995",
-    "https://www.redfin.com/CA/Los-Gatos/19975-Skyline-Blvd-95033/home/63773217",
-    "mlslistings.com",
     "redfin.com",
-    "https://www.redfin.com/CA/Sunnyvale/348-Angel-Ave-94086/home/1045397",
-    "https://www.redfin.com/CA/Sunnyvale/267-Eureka-Ct-94085/home/723571",
-    "https://www.redfin.com/CA/Mountain-View/918-San-Rafael-Ave-94043/home/205243182",
-    "Compass (1131 Shamrock Dr)",
-    "MLSListings (1170 Steinway Ave)",
-    "Redfin (1689 Luika Pl)",
+    "https://www.zillow.com/homedetails/26765-Haven-Hill-Ln-Los-Gatos-CA-95033/16162143_zpid/",
+    "https://www.redfin.com/CA/Los-Gatos/19465-Montevina-Rd-95033/home/1126506",
+    "https://www.redfin.com/CA/Sunnyvale/1104-Lillick-Dr-94087/home/1331354",
+    "https://www.redfin.com",
+    "https://www.mlslistings.com/Property/ML82063474/1411-san-ramon-ave-mountain-view-ca-94043?view=md",
+    "https://www.redfin.com/CA/Mountain-View/182-Melia-Loop-94043/home/143042911",
+    "https://www.mlslistings.com/Property/ML82067659/920-hazelwood-ave-campbell-ca-95008?view=md",
+    "https://www.compass.com/homedetails/1131-Shamrock-Dr-Campbell-CA-95008/1PEDH4_pid/",
+    "https://www.mlslistings.com/property/ml82067018/1170-steinway-campbell-%26",
+    "https://www.redfin.com/CA/Campbell/1689-Luika-Pl-95008/home/802148",
+    "https://about.mlslistings.com/Property/ML82062661/14550-gunston-way-san-jose-ca-95124?view=md",
+    "https://www.redfin.com/CA/San-Jose/5008-Leigh-Ave-95124/home/887988",
+    "https://www.redfin.com/CA/San-Jose/4198-Hamilton-Park-Dr-95130/home/758144",
+    "redfin.com",
     "about.mlslistings.com",
-    "redfin.com",
-    "redfin.com/CA/San-Jose/2432-Pebble-Beach-Dr-95125/home/167457136",
-    "redfin.com/CA/San-Jose/5950-Jacques-Dr-95123/home/984382",
-    "zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
-    "https://www.redfin.com/CA/San-Jose/620-Ardis-Ave-95117/home/748298",
-    "https://about.mlslistings.com/Property/ML82067588/1417-willowtree-ct-san-jose-ca-95118?view=md",
-    "https://www.coldwellbankerhomes.com/ca/san-jose/1309-dentwood-dr/pid_74124923/",
-    "https://www.redfin.com/CA/San-Jose/5228-Fell-Ave-95136/home/902881",
-    "https://www.redfin.com/CA/San-Jose/15720-Simoni-Dr-95127/home/1666590",
-    "https://www.redfin.com/CA/San-Jose/10831-Ridgeview-Way-95127/home/1650967",
-    "https://www.mlslistings.com/property/ml82064777/686-reseda-dr-sunnyvale-ca-94087/18008102",
-    "https://www.mlslistings.com/property/ml82066934/3941-starview-dr-san-jose-ca-95124/18048615",
-    "https://www.mlslistings.com/Property/ML82063654/632-e-olive-ave-sunnyvale-ca-94086?view=md",
+    "coldwellbankerhomes.com",
+    "https://www.redfin.com/CA/San-Jose/2432-Pebble-Beach-Dr-95125/home/167457136",
+    "https://www.redfin.com/CA/San-Jose/5950-Jacques-Dr-95123/home/984382",
+    "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
+    "redfin.com (each provided URL opened)",
+    "mlslistings.com",
+    "https://www.redfin.com/CA/Campbell/1664-Whitwood-Ln-95008/home/816498",
+    "https://about.mlslistings.com/property/ml82057295/2571-alma-st-palo-alto-ca-94301/17903121",
+    "https://www.mlslistings.com/Property/ML82062255/765-sharmon-palms-ln-campbell-ca-95008?view=md",
     "https://www.redfin.com/CA/San-Jose/1035-Vista-del-Mar-95132/home/1388066",
     "https://www.redfin.com/CA/Mountain-View/220-Loreto-St-94041/home/1309224",
     "https://www.redfin.com/CA/Campbell/2220-Shamrock-Dr-95008/home/1701770",
-    "Opened each user-provided source URL and extracted current status lines.",
-    "https://www.redfin.com/CA/Campbell/2060-Kim-Louise-Dr-95008/home/1314481",
-    "https://www.paragonrea.com/property/woodland-park-ave-apartments/",
-    "https://koutlas.com/listings/active-listings?page=17",
     "redfin.com",
-    "https://www.redfin.com/WA/Seattle/816-N-38th-St-98103/home/2078141",
-    "https://www.redfin.com/WA/Kirkland/324-6th-Ave-S-98033/home/2088190",
-    "https://www.redfin.com/WA/Seattle/4218-Pasadena-Pl-NE-98105/home/311495",
+    "paragonrea.com",
+    "koutlas.com",
+    "https://www.redfin.com/CA/San-Jose/4335-Blackford-Ave-95129/home/1616018",
+    "https://www.redfin.com/CA/San-Jose/646-Bolton-Ct-95129/home/1365491",
+    "https://www.redfin.com/CA/Sunnyvale/607-Timberpine-Ave-94086/home/1278482",
+    "redfin",
     "mlslistings.com",
     "realtor.com",
+    "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
+    "https://www.coldwellbankerhomes.com/ca/campbell/574-harrison-ave/pid_74116717/",
+    "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
+    "https://www.redfin.com/CA/Sunnyvale/816-Pear-Ave-94087/home/880187",
+    "https://www.redfin.com/CA/Sunnyvale/458-Pin-Oak-Dr-94086/home/743589",
+    "https://www.redfin.com/WA/Seattle/12317-35th-Ave-NE-98125/home/111780",
     "realtor.com",
-    "coldwellbankerhomes.com",
-    "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
-    "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
-    "https://www.realtor.com/realestateandhomes-detail/12317-35th-Ave-NE_Seattle_WA_98125_M27284-87596",
-    "https://www.realtor.com/realestateandhomes-detail/618-Tennyson-Ave_Palo-Alto_CA_94301_M23859-27531",
-    "https://www.realtor.com/realestateandhomes-detail/1770-Fulton-St_Palo-Alto_CA_94303_M14078-08338",
-    "https://www.redfin.com/CA/Los-Altos/699-Rosita-Ave-94024/home/1558807",
-    "Opened provided Zillow and Realtor pages for each exact address and used short literal excerpts from those pages as evidence.",
-    "https://aegishomesre.com/homes/ML82067566/35-stuart-ct-los-altos-ca-94022/",
-    "https://www.compass.com/homedetails/35-Stuart-Ct-Los-Altos-CA-94022/1POJ8G_pid/",
-    "https://aegishomesre.com/homes/ML82063818/7408-stanford-pl-cupertino-ca-95014/",
+    "redfin.com",
+    "https://www.realtor.com/realestateandhomes-search/Los-Altos_CA/show-newest-listings",
+    "https://www.aegishomesre.com/homes/ML82063818/7408-stanford-pl-cupertino-ca-95014/",
     "https://www.mlslistings.com/property/ml82062948/20582-murano-cir-cupertino-ca-95014/17981436",
-    "redfin.com",
-    "Opened the user-provided source URL for each address (one fetch failed for YouTube).",
-    "Returned current sale status as directly indicated by retrieved sources when available.",
-    "If source did not state listing/sale status or could not be retrieved, status is unknown.",
-    "redfin.com",
-    "redfin.com",
-    "redfin.com",
-    "mlslistings.com",
-    "aegishomesre.com",
+    "zillow.com",
     "realtor.com",
-    "https://25200lomaprietaave.isforsale.com/flyer/pdf.ashx?oid=4172393&ot=213&title=25200LomaPrietaAve.IsForSale.com",
-    "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
-    "https://www.c21selectgroup.com/properties/Los%20Gatos-CA-real-estate/CRMLS-source/price-1000000.html"
+    "Opened user-provided PDF for 5331 Forest Ave SE (permitbulletin.mercerisland.gov).",
+    "Attempted to open provided YouTube URL for 2238 236th Ave NE; fetch throttled, could not retrieve.",
+    "Opened Realtor.com page for 2725 Fairbrook Dr, Mountain View (shows sold Jul 2, 2026).",
+    "redfin",
+    "https://www.redfin.com/CA/Saratoga/12689-Cambridge-Dr-95070/home/1688717",
+    "https://www.redfin.com/CA/Saratoga/14205-Squirrel-Hollow-Ln-95070/home/802064",
+    "https://www.redfin.com/CA/Saratoga/19175-Monte-Vista-Dr-95070/home/583473",
+    "redfin.com",
+    "redfin.com (provided Redfin property page for 10351 Byrne Ave)",
+    "mlslistings.com (provided Los Gatos search/results page for the two Los Gatos addresses)",
+    "https://aegishomesre.com/homes/ML82063863/1500-e-campbell-ave-campbell-ca-95008/",
+    "https://www.realtor.com/realestateandhomes-detail/154-18th-Ave_Seattle_WA_98122_M27009-45835",
+    "https://www.realtor.com/realestateandhomes-detail/1210-E-Pine-St_Seattle_WA_98122_M11727-75033",
+    "25200lomaprietaave.isforsale.com",
+    "mlslistings.com",
+    "c21selectgroup.com"
   ]
 }
