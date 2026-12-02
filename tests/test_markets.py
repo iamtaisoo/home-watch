@@ -25,8 +25,8 @@ class ExpandedMarketTests(unittest.TestCase):
         legacy=['Seattle Eastside single-family','South Bay single-family','Seattle/South Bay multifamily']
         jobs=weekly_markets(legacy,CRITERIA)
         self.assertEqual(jobs[:3],legacy)
-        self.assertEqual([p['id'] for p in jobs[3:]],['ny_scarsdale','ny_north_shore','nj_bergen','austin_metro'])
-        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),7)
+        self.assertEqual([p['id'] for p in jobs[3:]],['ny_scarsdale','ny_north_shore','nj_bergen','austin_metro','austin_north'])
+        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),8)
 
     def test_new_schema_regions_do_not_remove_original_regions(self):
         self.assertEqual(set(OBSERVATION['properties']['region']['enum']),{'sea','bay','mf','ny','nj','austin'})
@@ -108,8 +108,10 @@ class ExpandedMarketTests(unittest.TestCase):
         self.assertEqual(rows[0]['status'],'pending');self.assertFalse(can_recommend({**rows[0],'area':None},CRITERIA))
 
     def test_austin_prompt_has_explicit_limits_no_bay_expansion_exception(self):
-        task=discovery_task(CRITERIA['discovery_markets'][-1],CRITERIA,'2026-12-02')
+        task=discovery_task(CRITERIA['discovery_markets'][-2],CRITERIA,'2026-12-02')
         self.assertIn('region=austin',task);self.assertIn('2500',task);self.assertIn('1500000',task);self.assertIn('Eanes ISD',task)
+        north=discovery_task(CRITERIA['discovery_markets'][-1],CRITERIA,'2026-12-02')
+        self.assertIn('Cedar Park',north);self.assertIn('Round Rock',north)
         self.assertIn('No expansion or budget exceptions',task);self.assertNotIn('three_bedroom',task)
         self.assertIn('attendance remains unverified',task)
 
@@ -130,7 +132,7 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
             config={'state_dir':str(state),'listings_path':str(state/'rows.json'),
                     'criteria_path':str(state/'criteria.json'),'public_repository':'/unused',
                     'site_url':'https://example.com','feed_readback_url':'https://example.com/main/feed.json',
-                    'markets':['Seattle existing scope'],'max_requests_per_run':5,'recipients':['test@example.com']}
+                    'markets':['Seattle existing scope'],'max_requests_per_run':6,'recipients':['test@example.com']}
             with patch('agent.run.today',return_value='2026-12-02'), \
                  patch('agent.run.Researcher') as researcher,patch('agent.run.publish'), \
                  patch('agent.run.subprocess.check_output',return_value='a'*40), \
@@ -139,13 +141,13 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
                 researcher.return_value.ask.return_value=({'observations':[],'coverage':['searched; no verified observations']},set())
                 result=run(config,'weekly')
                 tasks=[call.args[0] for call in researcher.return_value.ask.call_args_list]
-                self.assertEqual(result['markets_total'],5)
-                self.assertEqual(result['markets_completed'],5)
+                self.assertEqual(result['markets_total'],6)
+                self.assertEqual(result['markets_completed'],6)
                 self.assertTrue(any('Seattle existing scope' in t for t in tasks))
                 self.assertEqual(sum('region=ny' in t for t in tasks),2)
                 self.assertEqual(sum('region=nj' in t for t in tasks),1)
-                self.assertEqual(sum('region=austin' in t for t in tasks),1)
-                self.assertEqual(len(tasks),5)
+                self.assertEqual(sum('region=austin' in t for t in tasks),2)
+                self.assertEqual(len(tasks),6)
                 self.assertTrue(any('이월' in line for line in result['coverage']))
                 self.assertFalse(result['errors'])
 

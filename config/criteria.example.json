@@ -144,8 +144,15 @@
     {
       "id": "austin_metro",
       "region": "austin",
-      "label": "Austin metropolitan area",
-      "scope": "Austin metro with a school-district-first comparison across Eanes ISD, Lake Travis ISD, Leander ISD, Round Rock ISD and Dripping Springs ISD; prioritize listings reporting both the district and specific campuses, and confirm district boundaries by address when a public district map is available",
+      "label": "Austin · traditional school districts",
+      "scope": "Austin west and southwest, prioritizing Westlake/Eanes ISD, Lakeway and Bee Cave/Lake Travis ISD, and Dripping Springs ISD; verify the named district and zoned campuses by address",
+      "enabled": true
+    },
+    {
+      "id": "austin_north",
+      "region": "austin",
+      "label": "Austin · Cedar Park / Round Rock / Leander",
+      "scope": "Cedar Park, Round Rock and Leander, Texas, and nearby neighborhoods in Leander ISD and Round Rock ISD; cover both Cedar Park and Round Rock, verify the named district and zoned campuses by address",
       "enabled": true
     }
   ],
