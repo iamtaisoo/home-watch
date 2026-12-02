@@ -74,8 +74,9 @@ def discovery_task(market, criteria, run_date):
     photos = (
         ' On each exact Zillow property page, check the main gallery for up to two distinct property photos. '
         'Follow the first available gallery image links with web search so that their literal '
-        'https://photos.zillowstatic.com/fp/ URLs appear in the tool sources. Include only these '
-        'exact photo_urls in gallery order. Do not use a nearby home, virtual-tour icon, agent image, '
+        'https://photos.zillowstatic.com/fp/ URLs appear in the tool sources when supported. Include only '
+        'exact photo_urls in gallery order, with the literal corresponding same-address image caption '
+        '(for example, "1st image of 123 Main St"). Never make up a caption or image URL. Do not use a nearby home, virtual-tour icon, agent image, '
         'map tile or listing logo. Leave photo_urls empty if the verified gallery is unavailable. '
         'Prioritize verification of the listing itself before spending calls on photos.'
     )

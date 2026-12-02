@@ -40,10 +40,11 @@ def schema(properties):
 
 STR = {'type': 'string'}
 NUM = {'type': ['number', 'null']}
+PHOTO_ITEMS = {'type': 'array', 'items': schema({'url': STR, 'caption': STR})}
 OBSERVATION = schema({
     'address': STR, 'region': {'type': 'string', 'enum': list(REGIONS)},
     'status': {'type': 'string', 'enum': ['active', 'pending', 'sold', 'off_market', 'unknown']},
-    'source_url': STR, 'evidence': STR, 'photo_urls': {'type': 'array', 'items': STR}, 'conflict': {'type': 'boolean'}, 'reason': STR,
+    'source_url': STR, 'evidence': STR, 'photo_urls': PHOTO_ITEMS, 'conflict': {'type': 'boolean'}, 'reason': STR,
     'price_usd': NUM, 'price_evidence': STR, 'beds': NUM, 'baths': NUM, 'area': NUM,
     'lot': NUM, 'garage': NUM, 'property_evidence': STR, 'condition_note': STR,
     'school_district': STR, 'school_source_url': STR, 'school_evidence': STR,
