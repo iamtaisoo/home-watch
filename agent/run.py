@@ -190,6 +190,13 @@ def run(config, mode, run_id=None, recheck_all=False):
         return run_locked(config, mode, state, run_date, run_id, recheck_all)
 
 
+def status_pending(record, criteria, run_date, recheck_all):
+    return (recheck_all or record.get('status_checked_at') != run_date or record.get('status_check_error')
+            or (criteria.get('listing_source') == 'zillow' and
+                not zillow_listing_url(record.get('status_source_url'))))
+
+
+
 def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
     run_key = f'{run_date}-{mode}' + ('-' + run_id if run_id else '')
     marker = state / 'runs' / (run_key + '.json')
@@ -198,13 +205,23 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
     record = {'date': run_date, 'mode': mode, 'phase': 'running', 'run_id': run_id,
               'started_at': datetime.now(timezone.utc).isoformat(), 'recheck_all': recheck_all}
     atomic_json(marker, record)
-    researcher = Researcher(state / 'research' / run_key, config.get('max_requests_per_run', 64))
+    request_limit = config.get('max_requests_per_run', 64)
+    researcher = Researcher(state / 'research' / run_key, request_limit)
     records = load(config['listings_path'])
     criteria = load(config['criteria_path'])
     changes, errors, coverage, briefs = [], [], [], []
     # Friday weekly and daily timers share this lock. Successful same-day statuses need no repeat billing.
-    pending = [x for x in records if recheck_all or x.get('status_checked_at') != run_date or x.get('status_check_error')]
+    pending = [x for x in records if status_pending(x, criteria, run_date, recheck_all)]
+    markets = weekly_markets(config.get('markets', []), criteria) if mode == 'weekly' else []
+    brief_calls = (len(config.get('portfolio_targets', [])) + len(config.get('private_briefs', []))
+                   if mode == 'weekly' else 0)
     batch_size = 3  # Leave room to actually open/check every address within the tool-call ceiling.
+    # Leave calls for each discovery market and private brief on Friday.
+    available = max(0, request_limit - len(markets) - brief_calls) * batch_size
+    if len(pending) > available:
+        pending.sort(key=lambda row: (row.get('status_checked_at') or '', row['id']))
+        coverage.append(f'이번 실행 한도에 따라 매물 {len(pending)-available}건의 상태 확인은 다음 실행으로 이월했습니다.')
+        pending = pending[:available]
     pending_ids = {x['id'] for x in pending}
     for x in records:
         if x['id'] in pending_ids:
@@ -234,7 +251,7 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
         atomic_json(marker, record)
     if mode == 'weekly':
         market_jobs = []
-        for market in weekly_markets(config.get('markets', []), criteria):
+        for market in markets:
             task = discovery_task(market, criteria, run_date)
             market_jobs.append((market, task))
         for completed, (market, task, future) in enumerate(fetch_listing_jobs(researcher, market_jobs), 1):

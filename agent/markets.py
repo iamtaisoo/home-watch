@@ -6,7 +6,7 @@ from urllib.parse import quote, urlsplit
 DEFAULT_EXPANDED_LIMITS = {
     'ny': {'min_price_usd': 1000000, 'max_price_usd': 2500000},
     'nj': {'min_price_usd': 1000000, 'max_price_usd': 2000000, 'min_bedrooms': 4, 'min_bathrooms': 2},
-    'austin': {'max_price_usd': 1000000, 'min_living_sqft': 2750},
+    'austin': {'max_price_usd': 1500000, 'min_living_sqft': 2500},
 }
 REGIONS = ('sea', 'bay', 'mf', 'ny', 'nj', 'austin')
 REGION_STATES = {'sea': {'WA'}, 'bay': {'CA'}, 'mf': {'WA', 'CA'},

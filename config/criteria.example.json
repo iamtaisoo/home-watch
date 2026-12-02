@@ -73,8 +73,8 @@
     },
     "austin": {
       "min_price_usd": null,
-      "max_price_usd": 1000000,
-      "min_living_sqft": 2750,
+      "max_price_usd": 1500000,
+      "min_living_sqft": 2500,
       "school_priority": true,
       "school_assignment_requires_district_verification": true,
       "scope": "Austin metropolitan area, Texas"
@@ -145,7 +145,7 @@
       "id": "austin_metro",
       "region": "austin",
       "label": "Austin metropolitan area",
-      "scope": "Austin metropolitan area, Texas",
+      "scope": "Austin metro with a school-district-first comparison across Eanes ISD, Lake Travis ISD, Leander ISD, Round Rock ISD and Dripping Springs ISD; prioritize listings reporting both the district and specific campuses, and confirm district boundaries by address when a public district map is available",
       "enabled": true
     }
   ],

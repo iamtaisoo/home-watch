@@ -4,7 +4,7 @@ from pathlib import Path
 from agent.core import apply_observations, public_feed
 from agent.markets import assess_candidate, can_recommend, discovery_task, weekly_markets, zillow_link, zillow_listing_url
 from agent.research import OBSERVATION
-from agent.run import research_listings
+from agent.run import research_listings, status_pending
 
 URL='https://www.zillow.com/homedetails/1-Main-St/12345_zpid/'
 SCHOOL='https://district.example/boundaries'
@@ -43,9 +43,9 @@ class ExpandedMarketTests(unittest.TestCase):
         self.assertFalse(rows);self.assertIn('requested market',errors[0]['reason'])
 
     def test_austin_uses_living_not_lot_and_boundary_values(self):
-        base={'region':'austin','address':'1 Main St, Austin, TX 78701','price_usd':1000000,'area':2750,'lot':10000}
+        base={'region':'austin','address':'1 Main St, Austin, TX 78701','price_usd':1500000,'area':2500,'lot':10000}
         self.assertTrue(can_recommend(base,CRITERIA))
-        for patch in [{'area':2749},{'area':None},{'price_usd':1000001},{'price_usd':None}]:
+        for patch in [{'area':2499},{'area':None},{'price_usd':1500001},{'price_usd':None}]:
             candidate={**base,**patch};self.assertFalse(can_recommend(candidate,CRITERIA))
         self.assertEqual(assess_candidate({**base,'area':None},CRITERIA)['classification'],'unverified')
         self.assertFalse(can_recommend({**base,'area':None},{}))  # Safe before private criteria migration.
@@ -61,6 +61,12 @@ class ExpandedMarketTests(unittest.TestCase):
         for patch in ({'beds':3},{'baths':1.5},{'baths':None}):
             self.assertFalse(can_recommend({**row,**patch},CRITERIA))
         self.assertTrue(can_recommend({'region':'sea'},CRITERIA))
+
+    def test_same_day_status_is_only_reused_for_current_source(self):
+        row={'status_checked_at':'2026-12-02','status_source_url':'https://broker.example/listing'}
+        self.assertTrue(status_pending(row, CRITERIA, '2026-12-02', False))
+        self.assertFalse(status_pending({**row,'status_source_url':URL}, CRITERIA, '2026-12-02', False))
+        self.assertFalse(status_pending(row, {}, '2026-12-02', False))
 
     def test_zillow_source_gate_requires_specific_grounded_listing(self):
         other='https://www.zillow.com.example.com/homedetails/1-Main-St/12345_zpid/'
@@ -103,7 +109,7 @@ class ExpandedMarketTests(unittest.TestCase):
 
     def test_austin_prompt_has_explicit_limits_no_bay_expansion_exception(self):
         task=discovery_task(CRITERIA['discovery_markets'][-1],CRITERIA,'2026-12-02')
-        self.assertIn('region=austin',task);self.assertIn('2750',task);self.assertIn('1000000',task)
+        self.assertIn('region=austin',task);self.assertIn('2500',task);self.assertIn('1500000',task);self.assertIn('Eanes ISD',task)
         self.assertIn('No expansion or budget exceptions',task);self.assertNotIn('three_bedroom',task)
         self.assertIn('attendance remains unverified',task)
 
@@ -117,12 +123,14 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             state=Path(directory)
             rows=[{'id':'old','region':'sea','address':'1 Main St, Seattle, WA 98103',
-                   'url':URL,'status':'active','status_checked_at':'2026-12-02'}]
+                   'url':URL,'status_source_url':URL,'status':'active','status_checked_at':'2026-12-02'},
+                  {'id':'older','region':'sea','address':'2 Main St, Seattle, WA 98103',
+                   'url':URL,'status':'active','status_checked_at':'2026-12-01'}]
             atomic_json(state/'rows.json',rows);atomic_json(state/'criteria.json',CRITERIA)
             config={'state_dir':str(state),'listings_path':str(state/'rows.json'),
                     'criteria_path':str(state/'criteria.json'),'public_repository':'/unused',
                     'site_url':'https://example.com','feed_readback_url':'https://example.com/main/feed.json',
-                    'markets':['Seattle existing scope'],'recipients':['test@example.com']}
+                    'markets':['Seattle existing scope'],'max_requests_per_run':5,'recipients':['test@example.com']}
             with patch('agent.run.today',return_value='2026-12-02'), \
                  patch('agent.run.Researcher') as researcher,patch('agent.run.publish'), \
                  patch('agent.run.subprocess.check_output',return_value='a'*40), \
@@ -137,6 +145,8 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
                 self.assertEqual(sum('region=ny' in t for t in tasks),2)
                 self.assertEqual(sum('region=nj' in t for t in tasks),1)
                 self.assertEqual(sum('region=austin' in t for t in tasks),1)
+                self.assertEqual(len(tasks),5)
+                self.assertTrue(any('이월' in line for line in result['coverage']))
                 self.assertFalse(result['errors'])
 
 
