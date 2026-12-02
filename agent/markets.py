@@ -71,14 +71,22 @@ def market_label(market):
 def discovery_task(market, criteria, run_date):
     import json
     source = listing_source_prompt(criteria)
+    photos = (
+        ' On each exact Zillow property page, check the main gallery for up to two distinct property photos. '
+        'Follow the first available gallery image links with web search so that their literal '
+        'https://photos.zillowstatic.com/fp/ URLs appear in the tool sources. Include only these '
+        'exact photo_urls in gallery order. Do not use a nearby home, virtual-tour icon, agent image, '
+        'map tile or listing logo. Leave photo_urls empty if the verified gallery is unavailable. '
+        'Prioritize verification of the listing itself before spending calls on photos.'
+    )
     if not isinstance(market, dict):
         return (f'Today {run_date}. Search NEW active listings in {market}. Compare exact criteria. '
                 'Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion '
-                'exceptions distinctly.' + source + '\nCriteria: ' + json.dumps(criteria, ensure_ascii=False))
+                'exceptions distinctly.' + source + photos + '\nCriteria: ' + json.dumps(criteria, ensure_ascii=False))
     region = market['region']
     bounds = criteria.get('single_family', {}).get(region, {})
     return (f'Today {run_date}. Search NEW active single-family listings only in {market["scope"]}. '
-            f'Every result must have region={region}. Return at most 5 sourced candidates. ' + source +
+            f'Every result must have region={region}. Return at most 5 sourced candidates. ' + source + photos +
             'Rank school-district evidence before price/investment potential. Do not invent school '
             'ratings or infer assignment from city/ZIP or a listing nearby-school panel. Retrieve '
             'school-district context separately when possible; attendance remains unverified. '

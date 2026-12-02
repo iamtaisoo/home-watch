@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 from zoneinfo import ZoneInfo
 from .markets import REGIONS, address_in_region, zillow_listing_url
+from .listing_photos import photo_context
 
 TZ = ZoneInfo('America/Vancouver')
 STATUSES = {'active', 'pending', 'sold', 'off_market', 'unknown'}
@@ -115,6 +116,10 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
         if zillow_listing_url(o['source_url']):
             x['listing_url'] = o['source_url']
         x.pop('status_check_error', None)
+        if allow_new:
+            verified_photos = photo_context(o, sources, date, normalized_address)
+            if verified_photos:
+                x['photo_context'] = verified_photos
         price = o.get('price_usd')
         if price_updates and isinstance(price, (int, float)) and not isinstance(price, bool) and price > 0 and grounded(
                 o['source_url'], o.get('price_evidence', ''), sources):
@@ -148,7 +153,7 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
 def public_feed(records, date, coverage):
     base = {'id', 'address', 'status', 'status_checked_at', 'status_source_url', 'status_evidence',
             'last_status_attempt_at', 'status_check_error', 'price_usd', 'price_text', 'price_checked_at',
-            'price_source_url', 'price_history', 'listing_url'}
+            'price_source_url', 'price_history', 'listing_url', 'photo_context'}
     fresh = {'region', 'url', 'specs_text', 'details', 'match', 'verified_at', 'verification_url',
              'source_urls', 'images', 'line', 'trend', 'cond', 'adu_tag', 'beds', 'baths', 'area',
              'lot', 'garage', 'coordinates', 'unknown_fields', 'origin', 'first_seen_at', 'school_context', 'criteria_check'}

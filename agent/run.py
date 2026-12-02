@@ -304,6 +304,15 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
         if any(actual.get(k, {}).get('status_checked_at') != v.get('status_checked_at') or
                actual.get(k, {}).get('status') != v.get('status') for k, v in expected.items()):
             raise RuntimeError('Live site readback mismatch')
+        if mode == 'weekly':
+            checked_photos = {
+                row['id']: row['photo_context']['urls'] for row in records
+                if row.get('photo_context', {}).get('checked_at') == run_date
+            }
+            if any(not set(urls).issubset({photo.get('src') for photo in actual.get(key, {}).get('photos', [])})
+                   for key, urls in checked_photos.items()):
+                raise RuntimeError('Live site listing photos readback mismatch')
+            record['listing_photos_verified'] = len(checked_photos)
         publication = '사이트·공개 피드 반영 확인 완료'
         valid_ids = {x['id'] for x in records if not x.get('status_check_error') and x.get('status_checked_at') == run_date
                      and (criteria.get('listing_source') != 'zillow' or zillow_listing_url(x.get('status_source_url')))}
