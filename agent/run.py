@@ -15,7 +15,7 @@ from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
 from .mail import send_report
-from .markets import weekly_markets, market_label, discovery_task, assess_candidate, can_recommend
+from .markets import weekly_markets, market_label, discovery_task, assess_candidate, can_recommend, listing_source_prompt, zillow_link, zillow_listing_url
 from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
 
 
@@ -92,6 +92,8 @@ def research_listings(researcher, records, batch, task, run_date, allow_new=Fals
     result, sources = fetched if fetched is not None else researcher.ask(task, LISTING_SCHEMA, 'listing_research')
     allowed = {x['address'] for x in batch}
     observations = result.get('observations', [])
+    if criteria and criteria.get('listing_source') == 'zillow':
+        observations = [o for o in observations if zillow_listing_url(o.get('source_url'))]
     if allow_new and isinstance(market_profile, dict):
         expected_region = market_profile['region']
         wrong_regions = [o for o in observations if o.get('region') != expected_region]
@@ -212,11 +214,14 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
         batch = pending[offset:offset + batch_size]
         tracked = [{'address': x['address'], 'region': x['region'],
                     'sources': list(dict.fromkeys([x.get('status_source_url') or x.get('verification_url') or x['url'], *x.get('status_attempt_urls', [])]))[:5]} for x in batch]
-        task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Open a source for EVERY address; do not spend calls on beds, price or other details in this status-only task. Do not discover other homes. Return unknown for conflicts/errors.\n' + json.dumps(tracked, ensure_ascii=False)
+        if criteria.get('listing_source') == 'zillow':
+            for candidate, listing in zip(tracked, batch):
+                candidate['sources'] = [zillow_link(listing['address'], listing.get('listing_url'), listing.get('status_source_url'), listing.get('url'))]
+        task = f'Today {run_date} America/Vancouver. Check current sale status of EACH exact tracked address. Open a source for EVERY address; do not spend calls on beds, price or other details in this status-only task. Do not discover other homes. Return unknown for conflicts/errors.' + listing_source_prompt(criteria) + '\n' + json.dumps(tracked, ensure_ascii=False)
         status_jobs.append((batch, task))
     for completed, (batch, task, future) in enumerate(fetch_listing_jobs(researcher, status_jobs), 1):
         try:
-            records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date, fetched=future.result())
+            records, delta, problems, checked = research_listings(researcher, records, batch, task, run_date, fetched=future.result(), criteria=criteria)
             changes.extend(delta); errors.extend(problems); coverage.extend(checked)
         except Exception as e:
             reason = str(e) if type(e).__name__ == 'ResearchError' else type(e).__name__
@@ -283,7 +288,8 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
                actual.get(k, {}).get('status') != v.get('status') for k, v in expected.items()):
             raise RuntimeError('Live site readback mismatch')
         publication = '사이트·공개 피드 반영 확인 완료'
-        valid_ids = {x['id'] for x in records if not x.get('status_check_error') and x.get('status_checked_at') == run_date}
+        valid_ids = {x['id'] for x in records if not x.get('status_check_error') and x.get('status_checked_at') == run_date
+                     and (criteria.get('listing_source') != 'zillow' or zillow_listing_url(x.get('status_source_url')))}
         ranked = [x for x in live['listings'] if x.get('status') == 'active' and x['id'] in valid_ids and can_recommend(x, criteria)][:3]
     except Exception as e:
         errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__ +

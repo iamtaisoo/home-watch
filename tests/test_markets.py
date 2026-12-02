@@ -2,11 +2,11 @@ import json
 import unittest
 from pathlib import Path
 from agent.core import apply_observations, public_feed
-from agent.markets import assess_candidate, can_recommend, discovery_task, weekly_markets
+from agent.markets import assess_candidate, can_recommend, discovery_task, weekly_markets, zillow_link, zillow_listing_url
 from agent.research import OBSERVATION
 from agent.run import research_listings
 
-URL='https://broker.example/one'
+URL='https://www.zillow.com/homedetails/1-Main-St/12345_zpid/'
 SCHOOL='https://district.example/boundaries'
 CRITERIA=json.loads((Path(__file__).resolve().parents[1]/'config/criteria.example.json').read_text())
 
@@ -50,14 +50,30 @@ class ExpandedMarketTests(unittest.TestCase):
         self.assertEqual(assess_candidate({**base,'area':None},CRITERIA)['classification'],'unverified')
         self.assertFalse(can_recommend({**base,'area':None},{}))  # Safe before private criteria migration.
 
-    def test_ny_nj_budgets_are_not_austin_or_legacy_bounds(self):
-        for region,state in [('ny','NY'),('nj','NJ')]:
-            row={'region':region,'address':f'1 Main St, Local, {state} 10000','price_usd':1000000,'area':None}
+    def test_ny_nj_budgets_and_nj_room_counts(self):
+        for region,state,ceiling in [('ny','NY',2500000),('nj','NJ',2000000)]:
+            row={'region':region,'address':f'1 Main St, Local, {state} 10000',
+                 'price_usd':1000000,'area':None,'beds':4,'baths':2}
             self.assertTrue(can_recommend(row,CRITERIA))
-            self.assertTrue(can_recommend({**row,'price_usd':2000000},CRITERIA))
+            self.assertTrue(can_recommend({**row,'price_usd':ceiling},CRITERIA))
             self.assertFalse(can_recommend({**row,'price_usd':999999},CRITERIA))
-            self.assertFalse(can_recommend({**row,'price_usd':2000001},CRITERIA))
+            self.assertFalse(can_recommend({**row,'price_usd':ceiling+1},CRITERIA))
+        for patch in ({'beds':3},{'baths':1.5},{'baths':None}):
+            self.assertFalse(can_recommend({**row,**patch},CRITERIA))
         self.assertTrue(can_recommend({'region':'sea'},CRITERIA))
+
+    def test_zillow_source_gate_requires_specific_grounded_listing(self):
+        other='https://www.zillow.com.example.com/homedetails/1-Main-St/12345_zpid/'
+        self.assertFalse(zillow_listing_url(other))
+        self.assertTrue(zillow_listing_url(URL))
+        self.assertEqual(zillow_link('Test st',other,URL),URL)
+        rows,_,_,_=research_listings(None,[],[],'','2026-12-02',True,
+            fetched=({'observations':[observation(source_url=other)]},{other}),criteria=CRITERIA)
+        self.assertEqual(rows,[])
+        rows,_,_,_=research_listings(None,[],[],'','2026-12-02',True,
+            fetched=({'observations':[observation()]},{URL,SCHOOL}),criteria=CRITERIA)
+        self.assertEqual(rows[0]['listing_url'],URL)
+        self.assertEqual(public_feed(rows,'2026-12-02',[])['listings'][0]['listing_url'],URL)
 
     def test_unverified_numeric_values_do_not_become_recommendations(self):
         row=observation(price_evidence='',property_evidence='')

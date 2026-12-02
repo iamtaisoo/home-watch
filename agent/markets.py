@@ -1,15 +1,40 @@
 """Explicit discovery scopes and evidence-aware gates for expanded markets."""
 import math
 import re
+from urllib.parse import quote, urlsplit
 
 DEFAULT_EXPANDED_LIMITS = {
-    'ny': {'min_price_usd': 1000000, 'max_price_usd': 2000000},
-    'nj': {'min_price_usd': 1000000, 'max_price_usd': 2000000},
+    'ny': {'min_price_usd': 1000000, 'max_price_usd': 2500000},
+    'nj': {'min_price_usd': 1000000, 'max_price_usd': 2000000, 'min_bedrooms': 4, 'min_bathrooms': 2},
     'austin': {'max_price_usd': 1000000, 'min_living_sqft': 2750},
 }
 REGIONS = ('sea', 'bay', 'mf', 'ny', 'nj', 'austin')
 REGION_STATES = {'sea': {'WA'}, 'bay': {'CA'}, 'mf': {'WA', 'CA'},
                  'ny': {'NY'}, 'nj': {'NJ'}, 'austin': {'TX'}}
+
+
+def zillow_listing_url(value):
+    if not isinstance(value, str):
+        return False
+    try:
+        url = urlsplit(value)
+        return (url.scheme == 'https' and url.hostname in {'www.zillow.com', 'zillow.com'}
+                and url.path.startswith('/homedetails/') and re.search(r'/[0-9]+_zpid/?$', url.path) is not None)
+    except ValueError:
+        return False
+
+
+def zillow_link(address, *links):
+    return next((url for url in links if zillow_listing_url(url)),
+                'https://www.zillow.com/homes/' + quote(address, safe='') + '_rb/')
+
+
+def listing_source_prompt(criteria):
+    if criteria.get('listing_source') != 'zillow':
+        return ''
+    return (' Open each exact Zillow property page on zillow.com/homedetails and cite it for listing status, '
+            'price, and property details. Skip listings with unavailable or conflicting Zillow evidence. '
+            'Use official school sources separately. ')
 
 
 def address_in_region(address, region):
@@ -45,17 +70,19 @@ def market_label(market):
 
 def discovery_task(market, criteria, run_date):
     import json
+    source = listing_source_prompt(criteria)
     if not isinstance(market, dict):
         return (f'Today {run_date}. Search NEW active listings in {market}. Compare exact criteria. '
                 'Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion '
-                'exceptions distinctly.\nCriteria: ' + json.dumps(criteria, ensure_ascii=False))
+                'exceptions distinctly.' + source + '\nCriteria: ' + json.dumps(criteria, ensure_ascii=False))
     region = market['region']
     bounds = criteria.get('single_family', {}).get(region, {})
     return (f'Today {run_date}. Search NEW active single-family listings only in {market["scope"]}. '
-            f'Every result must have region={region}. Return at most 5 sourced candidates. '
+            f'Every result must have region={region}. Return at most 5 sourced candidates. ' + source +
             'Rank school-district evidence before price/investment potential. Do not invent school '
             'ratings or infer assignment from city/ZIP or a listing nearby-school panel. Retrieve '
             'school-district context separately when possible; attendance remains unverified. '
+            'For New Jersey, living area is optional and must not filter results. '
             'Use null for unverified price or living area; never substitute lot area. Explicitly '
             'separate near matches/unknowns. No expansion or budget exceptions are authorized for '
             'this market. No source access or no results is not proof of zero inventory. '
@@ -96,6 +123,15 @@ def assess_candidate(record, criteria):
             missing.append('검증된 실내면적 (대지면적과 별도)')
         elif area < minimum:
             failed.append(f'실내면적 {minimum:,.0f} sqft 미달')
+    for field, key, label in [('beds','min_bedrooms','침실'),('baths','min_bathrooms','욕실')]:
+        minimum = limits.get(key)
+        if minimum is None:
+            continue
+        value = record.get(field)
+        if not positive_number(value):
+            missing.append(label + ' 수 미확인')
+        elif value < minimum:
+            failed.append(f'{label} {minimum:g}개 미달')
     # The new requests specify school priority but no new numeric school cutoff.
     # A listing/city rating can never establish exact attendance eligibility.
     return {'classification': 'near_match' if failed else 'unverified' if missing else 'review_candidate',
