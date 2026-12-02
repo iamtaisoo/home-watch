@@ -111,3 +111,39 @@ can still hide images according to their own settings.
 MIT for this project's original code. Third-party dependencies retain their own
 licenses. Public research/reference data is provided with source links; no license
 to third-party listings, photos, school ratings or news articles is implied.
+
+## Expanded market discovery
+
+The criteria example includes four additional Friday discovery scopes while retaining
+configured Seattle, South Bay and multifamily searches:
+
+- New York: Scarsdale vicinity and Manhasset / Great Neck / Little Neck vicinity,
+  each with a US$1 million–2 million asking-price range.
+- Bergen County, New Jersey: Tenafly / Ridgewood / River Edge vicinity with the same
+  US$1 million–2 million range.
+- Austin metro, Texas: asking price at most US$1 million and **living area** at least
+  2,750 sqft; lot area cannot substitute for living area.
+
+Activate them by merging the new `single_family.ny`, `single_family.nj`,
+`single_family.austin` and `discovery_markets` entries from
+`config/criteria.example.json` into the private criteria file already used by the
+runner. Keep existing runtime `markets`; enabled discovery profiles are appended
+once by ID. Do not replace a private criteria file wholesale or copy runtime
+credentials into this repository. No timer or recipient change is needed.
+
+The new scopes prioritize school-district evidence without silently imposing
+Seattle/Bay bedroom, lot, or expansion exceptions. They do not add a new numeric
+school-rating cutoff. School context needs a separately retrieved source and never
+confirms exact attendance assignment. Candidate `criteria_check` distinguishes
+numeric review candidates, near matches, and missing evidence; it is not a full
+match certificate. Missing or out-of-range prices, and missing/undersized Austin
+living area, are excluded from the email's top recommendations. New non-active
+results are excluded from discovery, while already tracked pending/sold records
+remain subject to daily status checks.
+
+The four scopes add at most four discovery model requests per weekly run. The
+existing per-run request ceiling stays unchanged; a reached ceiling is reported
+as incomplete coverage, never zero inventory. Public feeds may carry sourced
+`school_context` and `criteria_check` for agent-origin records. Frontends must keep
+those verification limits visible and explicitly accept the new region IDs
+`ny`, `nj`, and `austin` before rollout.

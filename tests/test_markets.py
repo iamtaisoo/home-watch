@@ -1,0 +1,127 @@
+import json
+import unittest
+from pathlib import Path
+from agent.core import apply_observations, public_feed
+from agent.markets import assess_candidate, can_recommend, discovery_task, weekly_markets
+from agent.research import OBSERVATION
+from agent.run import research_listings
+
+URL='https://broker.example/one'
+SCHOOL='https://district.example/boundaries'
+CRITERIA=json.loads((Path(__file__).resolve().parents[1]/'config/criteria.example.json').read_text())
+
+
+def observation(region='austin',address='123 Main St, Austin, TX 78701',**values):
+    row={'address':address,'region':region,'status':'active','source_url':URL,'evidence':'Current status Active',
+         'conflict':False,'price_usd':950000,'price_evidence':'Listed for $950,000','area':2800,
+         'property_evidence':'Living area 2800 square feet','beds':4,'baths':3,'lot':7000,'garage':2,
+         'school_district':'Example ISD','school_source_url':SCHOOL,'school_evidence':'Example ISD attendance boundaries'}
+    row.update(values)
+    return row
+
+
+class ExpandedMarketTests(unittest.TestCase):
+    def test_existing_markets_retained_and_four_profiles_added_once(self):
+        legacy=['Seattle Eastside single-family','South Bay single-family','Seattle/South Bay multifamily']
+        jobs=weekly_markets(legacy,CRITERIA)
+        self.assertEqual(jobs[:3],legacy)
+        self.assertEqual([p['id'] for p in jobs[3:]],['ny_scarsdale','ny_north_shore','nj_bergen','austin_metro'])
+        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),7)
+
+    def test_new_schema_regions_do_not_remove_original_regions(self):
+        self.assertEqual(set(OBSERVATION['properties']['region']['enum']),{'sea','bay','mf','ny','nj','austin'})
+        for region,address in [('ny','1 Main St, Scarsdale, NY 10583'),('nj','1 Main St, Tenafly, NJ 07670'),('austin','1 Main St, Austin, TX 78701')]:
+            rows,_,errors=apply_observations([], [observation(region,address)], {URL,SCHOOL}, '2026-12-02',True,True)
+            self.assertFalse(errors);self.assertEqual(rows[0]['region'],region)
+
+    def test_wrong_state_and_wrong_requested_region_never_create_home(self):
+        rows,_,errors=apply_observations([], [observation('ny')], {URL}, '2026-12-02',True,True)
+        self.assertFalse(rows);self.assertTrue(errors)
+        rows,_,errors,_=research_listings(None,[],[],'','2026-12-02',True,
+            fetched=({'observations':[observation('sea','1 Main St, Seattle, WA 98103')]},{URL}),
+            criteria=CRITERIA,market_profile=CRITERIA['discovery_markets'][-1])
+        self.assertFalse(rows);self.assertIn('requested market',errors[0]['reason'])
+
+    def test_austin_uses_living_not_lot_and_boundary_values(self):
+        base={'region':'austin','address':'1 Main St, Austin, TX 78701','price_usd':1000000,'area':2750,'lot':10000}
+        self.assertTrue(can_recommend(base,CRITERIA))
+        for patch in [{'area':2749},{'area':None},{'price_usd':1000001},{'price_usd':None}]:
+            candidate={**base,**patch};self.assertFalse(can_recommend(candidate,CRITERIA))
+        self.assertEqual(assess_candidate({**base,'area':None},CRITERIA)['classification'],'unverified')
+        self.assertFalse(can_recommend({**base,'area':None},{}))  # Safe before private criteria migration.
+
+    def test_ny_nj_budgets_are_not_austin_or_legacy_bounds(self):
+        for region,state in [('ny','NY'),('nj','NJ')]:
+            row={'region':region,'address':f'1 Main St, Local, {state} 10000','price_usd':1000000,'area':None}
+            self.assertTrue(can_recommend(row,CRITERIA))
+            self.assertTrue(can_recommend({**row,'price_usd':2000000},CRITERIA))
+            self.assertFalse(can_recommend({**row,'price_usd':999999},CRITERIA))
+            self.assertFalse(can_recommend({**row,'price_usd':2000001},CRITERIA))
+        self.assertTrue(can_recommend({'region':'sea'},CRITERIA))
+
+    def test_unverified_numeric_values_do_not_become_recommendations(self):
+        row=observation(price_evidence='',property_evidence='')
+        rows,_,_,_=research_listings(None,[],[],'','2026-12-02',True,
+            fetched=({'observations':[row]},{URL,SCHOOL}),criteria=CRITERIA,
+            market_profile=CRITERIA['discovery_markets'][-1])
+        self.assertIsNone(rows[0]['price_usd']);self.assertIsNone(rows[0]['area'])
+        self.assertFalse(rows[0]['criteria_check']['numeric_limits_passed'])
+        self.assertFalse(can_recommend(rows[0],CRITERIA))
+
+    def test_school_context_requires_retrieved_source_and_never_confirms_assignment(self):
+        rows,_,_=apply_observations([], [observation()], {URL}, '2026-12-02',True,True)
+        self.assertNotIn('school_context',rows[0])
+        rows,_,_=apply_observations([], [observation()], {URL,SCHOOL}, '2026-12-02',True,True)
+        self.assertFalse(rows[0]['school_context']['assignment_verified'])
+        self.assertIn('배정·점수 미확정',rows[0]['line'][0]);self.assertEqual(rows[0]['match'],'unverified')
+        rows[0]['private_owner']='SECRET';export=public_feed(rows,'2026-12-02',[])['listings'][0]
+        self.assertIn('school_context',export);self.assertNotIn('private_owner',export)
+
+    def test_new_pending_excluded_but_existing_pending_status_is_preserved(self):
+        fetched=({'observations':[observation(status='pending')]},{URL,SCHOOL})
+        rows,_,errors,_=research_listings(None,[],[],'','2026-12-02',True,fetched=fetched,criteria=CRITERIA)
+        self.assertFalse(rows);self.assertIn('not verified active',errors[0]['reason'])
+        old={'id':'one','address':observation()['address'],'region':'austin','status':'active','origin':'agent'}
+        rows,_,_,_=research_listings(None,[old],[],'','2026-12-02',True,fetched=fetched,criteria=CRITERIA)
+        self.assertEqual(rows[0]['status'],'pending');self.assertFalse(can_recommend({**rows[0],'area':None},CRITERIA))
+
+    def test_austin_prompt_has_explicit_limits_no_bay_expansion_exception(self):
+        task=discovery_task(CRITERIA['discovery_markets'][-1],CRITERIA,'2026-12-02')
+        self.assertIn('region=austin',task);self.assertIn('2750',task);self.assertIn('1000000',task)
+        self.assertIn('No expansion or budget exceptions',task);self.assertNotIn('three_bedroom',task)
+        self.assertIn('attendance remains unverified',task)
+
+class ExpandedWeeklyFlowTests(unittest.TestCase):
+    def test_weekly_runner_executes_old_and_all_new_profiles(self):
+        import copy
+        import tempfile
+        from unittest.mock import patch
+        from agent.core import atomic_json
+        from agent.run import run
+        with tempfile.TemporaryDirectory() as directory:
+            state=Path(directory)
+            rows=[{'id':'old','region':'sea','address':'1 Main St, Seattle, WA 98103',
+                   'url':URL,'status':'active','status_checked_at':'2026-12-02'}]
+            atomic_json(state/'rows.json',rows);atomic_json(state/'criteria.json',CRITERIA)
+            config={'state_dir':str(state),'listings_path':str(state/'rows.json'),
+                    'criteria_path':str(state/'criteria.json'),'public_repository':'/unused',
+                    'site_url':'https://example.com','feed_readback_url':'https://example.com/main/feed.json',
+                    'markets':['Seattle existing scope'],'recipients':['test@example.com']}
+            with patch('agent.run.today',return_value='2026-12-02'), \
+                 patch('agent.run.Researcher') as researcher,patch('agent.run.publish'), \
+                 patch('agent.run.subprocess.check_output',return_value='a'*40), \
+                 patch('agent.run.read_public_json',side_effect=[{'as_of':'2026-12-02'},{'listings':copy.deepcopy(rows)}]), \
+                 patch('agent.run.send_report',return_value={'state':'accepted'}):
+                researcher.return_value.ask.return_value=({'observations':[],'coverage':['searched; no verified observations']},set())
+                result=run(config,'weekly')
+                tasks=[call.args[0] for call in researcher.return_value.ask.call_args_list]
+                self.assertEqual(result['markets_total'],5)
+                self.assertEqual(result['markets_completed'],5)
+                self.assertTrue(any('Seattle existing scope' in t for t in tasks))
+                self.assertEqual(sum('region=ny' in t for t in tasks),2)
+                self.assertEqual(sum('region=nj' in t for t in tasks),1)
+                self.assertEqual(sum('region=austin' in t for t in tasks),1)
+                self.assertFalse(result['errors'])
+
+
+if __name__=='__main__':unittest.main()

@@ -15,6 +15,7 @@ from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
 from .mail import send_report
+from .markets import weekly_markets, market_label, discovery_task, assess_candidate, can_recommend
 from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
 
 
@@ -87,17 +88,36 @@ def brief(researcher, name, task, run_date):
     return {'stories': accepted, 'coverage': result.get('coverage', []) + rejected}
 
 
-def research_listings(researcher, records, batch, task, run_date, allow_new=False, fetched=None):
+def research_listings(researcher, records, batch, task, run_date, allow_new=False, fetched=None, criteria=None, market_profile=None):
     result, sources = fetched if fetched is not None else researcher.ask(task, LISTING_SCHEMA, 'listing_research')
     allowed = {x['address'] for x in batch}
     observations = result.get('observations', [])
+    if allow_new and isinstance(market_profile, dict):
+        expected_region = market_profile['region']
+        wrong_regions = [o for o in observations if o.get('region') != expected_region]
+        observations = [o for o in observations if o.get('region') == expected_region]
+    else:
+        wrong_regions = []
     if not allow_new:
         # Core also normalizes and matches the full address; requested IDs cannot be invented.
         from .core import normalized_address
         wanted = {normalized_address(a) for a in allowed}
         observations = [o for o in observations if normalized_address(o.get('address', '')) in wanted]
+    inactive_discoveries = []
+    if allow_new:
+        from .core import normalized_address
+        tracked_addresses = {normalized_address(x['address']) for x in records}
+        inactive_discoveries = [o for o in observations if normalized_address(o.get('address', '')) not in tracked_addresses and o.get('status') != 'active']
+        observations = [o for o in observations if normalized_address(o.get('address', '')) in tracked_addresses or o.get('status') == 'active']
     updated, changes, errors = apply_observations(records, observations, sources, run_date,
                                                 allow_new=allow_new, price_updates=allow_new)
+    errors.extend({'address': o.get('address', ''), 'reason': 'Observation region differs from requested market'} for o in wrong_regions)
+    errors.extend({'address': o.get('address', ''), 'reason': 'New discovery is not verified active; excluded from new candidates'} for o in inactive_discoveries)
+    if allow_new and criteria:
+        for item in updated:
+            assessment = assess_candidate(item, criteria)
+            if assessment is not None:
+                item['criteria_check'] = assessment
     seen = {x.get('address') for x in observations}
     from .core import normalized_address
     seen_normalized = {normalized_address(a) for a in seen if a}
@@ -209,15 +229,15 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
         atomic_json(marker, record)
     if mode == 'weekly':
         market_jobs = []
-        for market in config['markets']:
-            task = f'Today {run_date}. Search NEW active listings in {market}. Compare exact criteria. Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion exceptions distinctly.\nCriteria: ' + json.dumps(criteria, ensure_ascii=False)
+        for market in weekly_markets(config.get('markets', []), criteria):
+            task = discovery_task(market, criteria, run_date)
             market_jobs.append((market, task))
         for completed, (market, task, future) in enumerate(fetch_listing_jobs(researcher, market_jobs), 1):
             try:
-                records, delta, problems, checked = research_listings(researcher, records, [], task, run_date, allow_new=True, fetched=future.result())
+                records, delta, problems, checked = research_listings(researcher, records, [], task, run_date, allow_new=True, fetched=future.result(), criteria=criteria, market_profile=market)
                 changes.extend(delta); errors.extend(problems); coverage.extend(checked)
             except Exception as e:
-                errors.append({'reason': f'New-listing search incomplete in {market}: {type(e).__name__}'})
+                errors.append({'reason': f'New-listing search incomplete in {market_label(market)}: {type(e).__name__}'})
             atomic_json(config['listings_path'], records)
             record.update(markets_completed=completed, markets_total=len(market_jobs))
             atomic_json(marker, record)
@@ -264,7 +284,7 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
             raise RuntimeError('Live site readback mismatch')
         publication = '사이트·공개 피드 반영 확인 완료'
         valid_ids = {x['id'] for x in records if not x.get('status_check_error') and x.get('status_checked_at') == run_date}
-        ranked = [x for x in live['listings'] if x.get('status') == 'active' and x['id'] in valid_ids][:3]
+        ranked = [x for x in live['listings'] if x.get('status') == 'active' and x['id'] in valid_ids and can_recommend(x, criteria)][:3]
     except Exception as e:
         errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__ +
                        (f' HTTP {e.code}' if isinstance(e, urllib.error.HTTPError) else '')})

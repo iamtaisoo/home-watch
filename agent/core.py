@@ -9,6 +9,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 from zoneinfo import ZoneInfo
+from .markets import REGIONS, address_in_region
 
 TZ = ZoneInfo('America/Vancouver')
 STATUSES = {'active', 'pending', 'sold', 'off_market', 'unknown'}
@@ -91,7 +92,7 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
             errors.append({'address': address, 'reason': reason})
             continue
         if x is None:
-            if o.get('region') not in {'sea', 'bay', 'mf'}:
+            if o.get('region') not in REGIONS or (o.get('region') in {'ny', 'nj', 'austin'} and not address_in_region(address, o.get('region'))):
                 errors.append({'address': address, 'reason': 'Invalid region'})
                 continue
             x = dict(id='address:' + hashlib.sha256(key.encode()).hexdigest()[:16], address=address,
@@ -132,6 +133,12 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
             x['details'] = address + ' ' + x['specs_text']
             if o.get('condition_note'):
                 x['cond'] = [o['condition_note'] + ' (매물 설명 기반 · 인허가 미확인)']
+        if allow_new and x.get('origin') == 'agent' and o.get('school_district') and grounded(o.get('school_source_url', ''), o.get('school_evidence', ''), sources):
+            x['school_context'] = {'district': o['school_district'], 'source_url': o['school_source_url'],
+                'evidence': o['school_evidence'][:240], 'checked_at': date, 'assignment_verified': False}
+            school_line = '🏫 학군 참고: ' + o['school_district'] + ' · 배정·점수 미확정'
+            x['line'] = [line for line in x.get('line', []) if not line.startswith('🏫 학군 참고: ')] + [school_line]
+            x['source_urls'] = list(dict.fromkeys([*x.get('source_urls', []), o['school_source_url']]))
         # Do not promote status-only verification into full price/school verification.
     return records, changes, errors
 
@@ -142,7 +149,7 @@ def public_feed(records, date, coverage):
             'price_source_url', 'price_history'}
     fresh = {'region', 'url', 'specs_text', 'details', 'match', 'verified_at', 'verification_url',
              'source_urls', 'images', 'line', 'trend', 'cond', 'adu_tag', 'beds', 'baths', 'area',
-             'lot', 'garage', 'coordinates', 'unknown_fields', 'origin', 'first_seen_at'}
+             'lot', 'garage', 'coordinates', 'unknown_fields', 'origin', 'first_seen_at', 'school_context', 'criteria_check'}
     output = []
     for x in records:
         keys = base | fresh if x.get('origin') == 'agent' else base

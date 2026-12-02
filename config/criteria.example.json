@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "source_file": "home-search-seattle-bayarea-2026-11-26.html",
   "source_as_of": "2026-11-27",
   "timezone": "America/Vancouver",
@@ -53,6 +53,30 @@
         "three_bedroom_cap_usd": 3000000,
         "other_cap_usd": null
       }
+    },
+    "ny": {
+      "min_price_usd": 1000000,
+      "max_price_usd": 2000000,
+      "min_living_sqft": null,
+      "school_priority": true,
+      "school_assignment_requires_district_verification": true,
+      "scope": "Scarsdale vicinity; Manhasset / Great Neck / Little Neck vicinity, New York"
+    },
+    "nj": {
+      "min_price_usd": 1000000,
+      "max_price_usd": 2000000,
+      "min_living_sqft": null,
+      "school_priority": true,
+      "school_assignment_requires_district_verification": true,
+      "scope": "Tenafly / Ridgewood / River Edge vicinity, Bergen County, New Jersey"
+    },
+    "austin": {
+      "min_price_usd": null,
+      "max_price_usd": 1000000,
+      "min_living_sqft": 2750,
+      "school_priority": true,
+      "school_assignment_requires_district_verification": true,
+      "scope": "Austin metropolitan area, Texas"
     }
   },
   "multifamily": {
@@ -93,5 +117,35 @@
     "timezone": "America/Vancouver",
     "daily": "09:00",
     "weekly": "Friday 09:00"
-  }
+  },
+  "discovery_markets": [
+    {
+      "id": "ny_scarsdale",
+      "region": "ny",
+      "label": "NY · Scarsdale vicinity",
+      "scope": "Scarsdale and its vicinity in Westchester County, New York",
+      "enabled": true
+    },
+    {
+      "id": "ny_north_shore",
+      "region": "ny",
+      "label": "NY · Manhasset / Great Neck / Little Neck",
+      "scope": "Manhasset, Great Neck, Little Neck and their vicinity in New York",
+      "enabled": true
+    },
+    {
+      "id": "nj_bergen",
+      "region": "nj",
+      "label": "NJ · Tenafly / Ridgewood / River Edge",
+      "scope": "Tenafly, Ridgewood, River Edge and their vicinity in Bergen County, New Jersey",
+      "enabled": true
+    },
+    {
+      "id": "austin_metro",
+      "region": "austin",
+      "label": "Austin metropolitan area",
+      "scope": "Austin metropolitan area, Texas",
+      "enabled": true
+    }
+  ]
 }

@@ -1,0 +1,5 @@
+Adds New York, Bergen County NJ and Austin metro to Friday discovery without removing existing Seattle/South Bay/multifamily scopes. Expanded markets have explicit budget/living-area gates, separately sourced school context with attendance kept unverified, and no promotion of missing prices/area into email recommendations.
+
+Development validation: 31 standard-library tests passed, including expanded weekly scheduling and evidence boundaries. No live research, delivery, publication or deployment was run. Activation requires merging new criteria profiles into private configuration and matching frontend support for `ny`, `nj`, `austin` plus school/criteria metadata; independent QA and rollout verification remain pending.
+
+QA independently reran all 31 tests. Before switching the live workers, enable the new private discovery profiles and merge the Site's public starter candidates into the tracked listings under the existing shared lock. Verify feed publication and Site readback against the same commit. Run the first validation without sending an extra weekly email.
