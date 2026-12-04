@@ -15,7 +15,7 @@ from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
 from .mail import send_report
-from .markets import weekly_markets, market_label, discovery_task, assess_candidate, can_recommend, listing_source_prompt, zillow_link, zillow_listing_url
+from .markets import weekly_markets, market_label, discovery_task, nj_duplex_evidence, assess_candidate, can_recommend, listing_source_prompt, zillow_link, zillow_listing_url
 from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
 
 
@@ -105,6 +105,20 @@ def research_listings(researcher, records, batch, task, run_date, allow_new=Fals
         from .core import normalized_address
         wanted = {normalized_address(a) for a in allowed}
         observations = [o for o in observations if normalized_address(o.get('address', '')) in wanted]
+    wrong_duplexes = []
+    if allow_new and isinstance(market_profile, dict) and market_profile.get('property_type')=='duplex':
+        accepted = []
+        for o in observations:
+            candidate = {'region':'nj', **o}
+            if (nj_duplex_evidence(o.get('address'),o.get('duplex_evidence'))
+                    and grounded(o.get('source_url',''),o.get('duplex_evidence',''),sources)
+                    and assess_candidate(candidate, criteria or {})['numeric_limits_passed']):
+                accepted.append(o)
+            else:
+                wrong_duplexes.append(o)
+        observations = accepted
+    else:
+        observations = [{k:v for k,v in o.items() if k!='duplex_evidence'} for o in observations]
     inactive_discoveries = []
     if allow_new:
         from .core import normalized_address
@@ -113,6 +127,7 @@ def research_listings(researcher, records, batch, task, run_date, allow_new=Fals
         observations = [o for o in observations if normalized_address(o.get('address', '')) in tracked_addresses or o.get('status') == 'active']
     updated, changes, errors = apply_observations(records, observations, sources, run_date,
                                                 allow_new=allow_new, price_updates=allow_new)
+    errors.extend({'address':o.get('address',''),'reason':'Whole-property duplex type or NJ limits not verified'} for o in wrong_duplexes)
     errors.extend({'address': o.get('address', ''), 'reason': 'Observation region differs from requested market'} for o in wrong_regions)
     errors.extend({'address': o.get('address', ''), 'reason': 'New discovery is not verified active; excluded from new candidates'} for o in inactive_discoveries)
     if allow_new and criteria:

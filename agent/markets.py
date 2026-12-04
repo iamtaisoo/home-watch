@@ -68,6 +68,16 @@ def market_label(market):
     return market.get('label') or market['scope'] if isinstance(market, dict) else str(market)
 
 
+def nj_duplex_evidence(address, evidence):
+    if not isinstance(address, str) or not isinstance(evidence, str):
+        return False
+    towns = r'(?:Palisades Park|Leonia|Fort Lee|Ridgefield|Cliffside Park|Fairview)'
+    in_scope = re.search(r',\s*' + towns + r'(?: Boro(?:ugh)?)?,\s*NJ(?: \d{5})?$', address, re.I)
+    two_units = re.search(r'\b(?:(?:two|2)[ -]+family|two (?:legal |separate )?(?:units|apartments)|both units)\b', evidence, re.I)
+    one_side = re.search(r'\b(?:one side|one half|half of (?:the |a )?duplex|single unit only|unit only)\b', evidence, re.I)
+    return bool(in_scope and two_units and not one_side)
+
+
 def discovery_task(market, criteria, run_date):
     import json
     source = listing_source_prompt(criteria)
@@ -85,6 +95,15 @@ def discovery_task(market, criteria, run_date):
                 'Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion '
                 'exceptions distinctly.' + source + photos + '\nCriteria: ' + json.dumps(criteria, ensure_ascii=False))
     region = market['region']
+    if market.get('property_type') == 'duplex':
+        bounds = {**DEFAULT_EXPANDED_LIMITS['nj'], **criteria.get('single_family', {}).get('nj', {})}
+        return (f'Today {run_date}. Find active whole-building two-family properties in {market["scope"]}. '
+                'Return at most five results, with region=nj. The exact Zillow listing must explicitly '
+                'show that both residential units are included in one sale. A duplex-style condo, '
+                'one half of a side-by-side duplex, separate houses on one lot, or a 3+ unit building '
+                'does not qualify. Copy a short literal quote confirming two families or both units to '
+                'duplex_evidence. Check current price and total bedrooms/bathrooms; there is no minimum sqft. '
+                + source + photos + '\nMarket limits: ' + json.dumps(bounds, ensure_ascii=False))
     bounds = criteria.get('single_family', {}).get(region, {})
     return (f'Today {run_date}. Search NEW active single-family listings only in {market["scope"]}. '
             f'Every result must have region={region}. Return at most 5 sourced candidates. ' + source + photos +

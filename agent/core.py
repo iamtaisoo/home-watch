@@ -9,7 +9,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 from zoneinfo import ZoneInfo
-from .markets import REGIONS, address_in_region, zillow_listing_url
+from .markets import REGIONS, address_in_region, nj_duplex_evidence, zillow_listing_url
 from .listing_photos import photo_context
 
 TZ = ZoneInfo('America/Vancouver')
@@ -116,6 +116,8 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
         if zillow_listing_url(o['source_url']):
             x['listing_url'] = o['source_url']
         x.pop('status_check_error', None)
+        if allow_new and x.get('region')=='nj' and zillow_listing_url(o['source_url']) and nj_duplex_evidence(address, o.get('duplex_evidence')):
+            x.update(property_type='multifamily',unit_count=2,unit_source_url=o['source_url'])
         if allow_new:
             verified_photos = photo_context(o, sources, date, normalized_address)
             if verified_photos:
@@ -153,7 +155,7 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
 def public_feed(records, date, coverage):
     base = {'id', 'address', 'status', 'status_checked_at', 'status_source_url', 'status_evidence',
             'last_status_attempt_at', 'status_check_error', 'price_usd', 'price_text', 'price_checked_at',
-            'price_source_url', 'price_history', 'listing_url', 'photo_context'}
+            'price_source_url', 'price_history', 'listing_url', 'photo_context', 'property_type', 'unit_count', 'unit_source_url'}
     fresh = {'region', 'url', 'specs_text', 'details', 'match', 'verified_at', 'verification_url',
              'source_urls', 'images', 'line', 'trend', 'cond', 'adu_tag', 'beds', 'baths', 'area',
              'lot', 'garage', 'coordinates', 'unknown_fields', 'origin', 'first_seen_at', 'school_context', 'criteria_check'}

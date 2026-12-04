@@ -25,8 +25,8 @@ class ExpandedMarketTests(unittest.TestCase):
         legacy=['Seattle Eastside single-family','South Bay single-family','Seattle/South Bay multifamily']
         jobs=weekly_markets(legacy,CRITERIA)
         self.assertEqual(jobs[:3],legacy)
-        self.assertEqual([p['id'] for p in jobs[3:]],['ny_scarsdale','ny_north_shore','nj_bergen','austin_metro','austin_north'])
-        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),8)
+        self.assertEqual([p['id'] for p in jobs[3:]],['ny_scarsdale','ny_north_shore','nj_bergen','nj_palisades_duplex','austin_metro','austin_north'])
+        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),9)
 
     def test_new_schema_regions_do_not_remove_original_regions(self):
         self.assertEqual(set(OBSERVATION['properties']['region']['enum']),{'sea','bay','mf','ny','nj','austin'})
@@ -115,6 +115,25 @@ class ExpandedMarketTests(unittest.TestCase):
         self.assertIn('No expansion or budget exceptions',task);self.assertNotIn('three_bedroom',task)
         self.assertIn('attendance remains unverified',task)
 
+class DuplexDiscoveryTests(unittest.TestCase):
+    def test_only_whole_buildings_in_the_requested_towns_are_published(self):
+        profile=next(p for p in CRITERIA['discovery_markets'] if p['id']=='nj_palisades_duplex')
+        valid=observation('nj','511 4th Street, Palisades Park, NJ 07650',
+                          price_usd=1299000,price_evidence='$1,299,000',area=None,
+                          duplex_evidence='side-by-side two-family home')
+        half={**valid,'address':'512 4th Street, Palisades Park, NJ 07650',
+              'duplex_evidence':'one side of a two-family home'}
+        outside={**valid,'address':'1 Cedar Avenue, Newark, NJ 07102'}
+        above_budget={**valid,'address':'513 4th Street, Palisades Park, NJ 07650','price_usd':2200000}
+        rows,_,errors,_=research_listings(None,[],[],'task','2026-12-04',allow_new=True,
+            fetched=({'observations':[valid,half,outside,above_budget]}, {URL}),
+            criteria=CRITERIA,market_profile=profile)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['unit_count'],2)
+        self.assertEqual(public_feed(rows,'2026-12-04',[])['listings'][0]['property_type'],'multifamily')
+        self.assertEqual(len(errors),3)
+
+
 class ExpandedWeeklyFlowTests(unittest.TestCase):
     def test_weekly_runner_executes_old_and_all_new_profiles(self):
         import copy
@@ -132,7 +151,7 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
             config={'state_dir':str(state),'listings_path':str(state/'rows.json'),
                     'criteria_path':str(state/'criteria.json'),'public_repository':'/unused',
                     'site_url':'https://example.com','feed_readback_url':'https://example.com/main/feed.json',
-                    'markets':['Seattle existing scope'],'max_requests_per_run':6,'recipients':['test@example.com']}
+                    'markets':['Seattle existing scope'],'max_requests_per_run':7,'recipients':['test@example.com']}
             with patch('agent.run.today',return_value='2026-12-02'), \
                  patch('agent.run.Researcher') as researcher,patch('agent.run.publish'), \
                  patch('agent.run.subprocess.check_output',return_value='a'*40), \
@@ -141,13 +160,13 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
                 researcher.return_value.ask.return_value=({'observations':[],'coverage':['searched; no verified observations']},set())
                 result=run(config,'weekly')
                 tasks=[call.args[0] for call in researcher.return_value.ask.call_args_list]
-                self.assertEqual(result['markets_total'],6)
-                self.assertEqual(result['markets_completed'],6)
+                self.assertEqual(result['markets_total'],7)
+                self.assertEqual(result['markets_completed'],7)
                 self.assertTrue(any('Seattle existing scope' in t for t in tasks))
                 self.assertEqual(sum('region=ny' in t for t in tasks),2)
-                self.assertEqual(sum('region=nj' in t for t in tasks),1)
+                self.assertEqual(sum('region=nj' in t for t in tasks),2)
                 self.assertEqual(sum('region=austin' in t for t in tasks),2)
-                self.assertEqual(len(tasks),6)
+                self.assertEqual(len(tasks),7)
                 self.assertTrue(any('이월' in line for line in result['coverage']))
                 self.assertFalse(result['errors'])
 
