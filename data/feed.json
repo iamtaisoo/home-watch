@@ -34,7 +34,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.zillow.com/homedetails/25917-NE-25th-St-Redmond-WA-98053/48658891_zpid/",
       "status_evidence": "Active; $1,399,900",
-      "last_status_attempt_at": "2026-12-03",
+      "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/25917-NE-25th-St-Redmond-WA-98053/48658891_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -56,11 +56,11 @@
       "price_usd": 1850000,
       "status": "active",
       "price_text": "$1,850,000",
-      "status_checked_at": "2026-11-29",
-      "status_source_url": "https://www.mainview.com/property/1001030126/21037-NE-15th-St-Sammamish-WA-98074",
-      "status_evidence": "Status Active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/21037-NE-15th-St-Sammamish-WA-98074/450084740_zpid/",
+      "status_evidence": "Active",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "listing_url": "https://www.zillow.com/homedetails/21037-NE-15th-St-Sammamish-WA-98074/450084740_zpid/"
     },
     {
       "id": "zillow:49094618",
@@ -129,7 +129,7 @@
       "price_usd": 1570000,
       "status": "off_market",
       "price_text": "11월 22일 투어 당시 $1,570,000 · Zestimate $1,501,100",
-      "last_status_attempt_at": "2026-12-03",
+      "last_status_attempt_at": "2026-12-04",
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/5807-142nd-Pl-SE-98006/home/240177",
       "status_evidence": "OFF MARKET",
@@ -180,7 +180,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.zillow.com/homedetails/5530-143rd-Ave-SE-Bellevue-WA-98006/48813285_zpid/",
       "status_evidence": "Active • $2,480,000 • 5 beds • 3 baths • 3,490 sqft.",
-      "last_status_attempt_at": "2026-12-03",
+      "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/5530-143rd-Ave-SE-Bellevue-WA-98006/48813285_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -213,13 +213,13 @@
       "id": "zillow:48940189",
       "address": "3621 81st Ave SE, Mercer Island, WA 98040",
       "price_usd": 1898000,
-      "status": "active",
+      "status": "off_market",
       "price_text": "$1,898,000",
-      "status_checked_at": "2026-11-29",
-      "status_source_url": "https://www.redfin.com/WA/Mercer-Island/3621-81st-Ave-SE-98040/home/254751",
-      "status_evidence": "Listed by Joe Liu • Windermere Mercer Island. Active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/3621-81st-Ave-SE-Mercer-Island-WA-98040/48940189_zpid/",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "listing_url": "https://www.zillow.com/homedetails/3621-81st-Ave-SE-Mercer-Island-WA-98040/48940189_zpid/"
     },
     {
       "id": "zillow:48731164",
@@ -275,11 +275,11 @@
       "price_usd": 1990000,
       "status": "active",
       "price_text": "$1,990,000",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/WA/Bellevue/3718-130th-Ave-NE-98005/home/431112",
-      "status_evidence": "LIST PRICE $1,990,000",
-      "last_status_attempt_at": "2026-12-03",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/3718-130th-Ave-NE-Bellevue-WA-98005/48752915_zpid/",
+      "status_evidence": "Active • $1,990,000",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/3718-130th-Ave-NE-Bellevue-WA-98005/48752915_zpid/"
     },
     {
       "id": "zillow:2068053778",
@@ -452,10 +452,10 @@
       "price_text": "$1,798,000",
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/16500-Sanborn-Rd-Saratoga-CA-95070/19745262_zpid/",
-      "status_evidence": "For sale",
+      "status_evidence": "For sale ... 16500 Sanborn Rd, Saratoga, CA 95070 ... $1,798,000 ... 3 beds 2 baths 1,646 sqft",
       "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/16500-Sanborn-Rd-Saratoga-CA-95070/19745262_zpid/",
-      "price_checked_at": "2026-12-02",
+      "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/16500-Sanborn-Rd-Saratoga-CA-95070/19745262_zpid/"
     },
     {
@@ -466,7 +466,7 @@
       "price_text": "$2,488,000",
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/14120-Alta-Vista-Ave-Saratoga-CA-95070/19658337_zpid/",
-      "status_evidence": "For sale; $2,488,000; 3 beds 3 baths 1,550 sqft.",
+      "status_evidence": "For sale ... 14120 Alta Vista Ave, Saratoga, CA 95070 ... 3 beds 3 baths 1,550 sqft ... $2,488,000",
       "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/14120-Alta-Vista-Ave-Saratoga-CA-95070/19658337_zpid/",
       "price_checked_at": "2026-12-04",
@@ -498,11 +498,11 @@
       "price_usd": 2599000,
       "status": "active",
       "price_text": "$2,599,000 판매 중",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/CA/Los-Gatos/19975-Skyline-Blvd-95033/home/63773217",
-      "status_evidence": "LIST PRICE $2,699,000",
-      "last_status_attempt_at": "2026-12-03",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/19975-Skyline-Blvd-Los-Gatos-CA-95033/299229794_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/19975-Skyline-Blvd-Los-Gatos-CA-95033/299229794_zpid/"
     },
     {
       "id": "zillow:16162143",
@@ -522,11 +522,11 @@
       "price_usd": 3598000,
       "status": "active",
       "price_text": "$3,598,000 판매 중",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/CA/Los-Gatos/19465-Montevina-Rd-95033/home/1126506",
-      "status_evidence": "See this home in person",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/19465-Montevina-Rd-Los-Gatos-CA-95033/19752445_zpid/",
+      "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "listing_url": "https://www.zillow.com/homedetails/19465-Montevina-Rd-Los-Gatos-CA-95033/19752445_zpid/"
     },
     {
       "id": "zillow:19616453",
@@ -582,7 +582,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.zillow.com/homedetails/918-San-Rafael-Ave-Mountain-View-CA-94043/465106133_zpid/",
       "status_evidence": "Off market. \"This property is not currently displayed as for sale or rent on Zillow.\"",
-      "last_status_attempt_at": "2026-12-03",
+      "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/918-San-Rafael-Ave-Mountain-View-CA-94043/465106133_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -618,7 +618,7 @@
       "price_text": "$2,448,000",
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/920-Hazelwood-Ave-Campbell-CA-95008/19664344_zpid/",
-      "status_evidence": "920 Hazelwood Ave, Campbell, CA 95008 $2,448,000 4 beds 3 baths 2,113 sqft",
+      "status_evidence": "Welcome to a beautiful 4-bedroom plus office single-story home on a large lot in Campbell.",
       "last_status_attempt_at": "2026-12-04",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/920-Hazelwood-Ave-Campbell-CA-95008/19664344_zpid/",
@@ -652,13 +652,13 @@
       "price_usd": 2199000,
       "status": "active",
       "price_text": "$2,199,000",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.mlslistings.com/property/ml82067018/1170-steinway-campbell-%26",
-      "status_evidence": "\"MLS: ML82067018 | Status: Active | Price: $2,199,000\"",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/1170-Steinway-Ave-Campbell-CA-95008/19665038_zpid/",
+      "status_evidence": "$2,199,000",
       "last_status_attempt_at": "2026-12-04",
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/property/ml82067018/1170-steinway-campbell-%26",
-      "status_check_error": "Zillow listing page labeled as \"New construction\" (active/new listing)."
+      "listing_url": "https://www.zillow.com/homedetails/1170-Steinway-Ave-Campbell-CA-95008/19665038_zpid/"
     },
     {
       "id": "zillow:19659544",
@@ -670,7 +670,8 @@
       "status_source_url": "https://www.zillow.com/homedetails/1689-Luika-Pl-Campbell-CA-95008/19659544_zpid/",
       "status_evidence": "For sale.",
       "last_status_attempt_at": "2026-12-04",
-      "listing_url": "https://www.zillow.com/homedetails/1689-Luika-Pl-Campbell-CA-95008/19659544_zpid/"
+      "listing_url": "https://www.zillow.com/homedetails/1689-Luika-Pl-Campbell-CA-95008/19659544_zpid/",
+      "status_check_error": "5-bed property included as strong match (meets min bedrooms and sqft)."
     },
     {
       "id": "zillow:19674450",
@@ -702,11 +703,11 @@
       "price_usd": 1798888,
       "status": "active",
       "price_text": "$1,798,888 판매 중 (재등록)",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/CA/San-Jose/4198-Hamilton-Park-Dr-95130/home/758144",
-      "status_evidence": "\"For sale\"",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/4198-Hamilton-Park-Dr-San-Jose-CA-95130/19611791_zpid/",
+      "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "listing_url": "https://www.zillow.com/homedetails/4198-Hamilton-Park-Dr-San-Jose-CA-95130/19611791_zpid/"
     },
     {
       "id": "zillow:19605988",
@@ -726,11 +727,11 @@
       "price_usd": 1499000,
       "status": "active",
       "price_text": "$1,499,000 판매 중",
-      "status_checked_at": "2026-11-29",
-      "status_source_url": "https://about.mlslistings.com/Property/ML82067588/1417-willowtree-ct-san-jose-ca-95118?view=md",
-      "status_evidence": "status: Active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/1417-Willowtree-Ct-San-Jose-CA-95118/19696314_zpid/",
+      "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "listing_url": "https://www.zillow.com/homedetails/1417-Willowtree-Ct-San-Jose-CA-95118/19696314_zpid/"
     },
     {
       "id": "zillow:19757030",
@@ -762,12 +763,11 @@
       "price_usd": 1380525,
       "status": "active",
       "price_text": "$1,380,525 판매 중",
-      "status_checked_at": "2026-12-02",
+      "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
-      "status_evidence": "For sale. $1,380,525.",
+      "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-04",
-      "listing_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
-      "status_check_error": "Zillow에 현재 'For sale'로 표시됨(가격과 매물 상태가 페이지 상단에 명시)."
+      "listing_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/"
     },
     {
       "id": "zillow:19702637",
@@ -804,7 +804,7 @@
       "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/15720-Simoni-Dr-San-Jose-CA-95127/19783897_zpid/",
-      "status_check_error": "Zillow 페이지에 접근할 수 없습니다 (페이지 열기 실패). 상태 불명으로 표기."
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:19784064",
@@ -959,11 +959,11 @@
       "price_usd": 2369000,
       "status": "active",
       "price_text": "$2,369,000 판매 중",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/CA/Sunnyvale/607-Timberpine-Ave-94086/home/1278482",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/607-Timberpine-Ave-Sunnyvale-CA-94086/153209654_zpid/",
       "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "listing_url": "https://www.zillow.com/homedetails/607-Timberpine-Ave-Sunnyvale-CA-94086/153209654_zpid/"
     },
     {
       "id": "zillow:19662466",
@@ -997,7 +997,7 @@
       "price_text": "$1,750,000",
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/5211-Phinney-Ave-N-Seattle-WA-98103/335587916_zpid/",
-      "status_evidence": "Active. \"Rare Phinney Ridge fourplex: a grand 1920 brick Craftsman\".",
+      "status_evidence": "Rare Phinney Ridge fourplex: a grand 1920 brick Craftsman overlooking Woodland Park.",
       "last_status_attempt_at": "2026-12-04",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/5211-Phinney-Ave-N-Seattle-WA-98103/335587916_zpid/",
@@ -1021,7 +1021,7 @@
       "status_source_url": "https://www.redfin.com/WA/Seattle/816-N-38th-St-98103/home/2078141",
       "status_evidence": "Jun 17, 2026  Listed (Active).",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지"
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:2086925938",
@@ -1088,7 +1088,7 @@
       "status_source_url": "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md",
       "status_evidence": "4 Bd • 3 Ba • 1,700 sq ft • 6,400 sq ft lot.",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "Zillow listing shows a current asking price and listing details (new construction/listed).",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1142,7 +1142,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1414,7 +1414,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtytrac.com/sunnyvale-ca/for-sale/single_type/",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -1580,7 +1580,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/618-Tennyson-Ave_Palo-Alto_CA_94301_M23859-27531",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1698,7 +1698,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.redfin.com/CA/Los-Altos/699-Rosita-Ave-94024/home/1558807",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1797,7 +1797,7 @@
       "status_source_url": "https://www.aegishomesre.com/homes/ML82063818/7408-stanford-pl-cupertino-ca-95014/",
       "status_evidence": "Prime Cupertino location near top-rated Monta Vista High School (10/10), Sam H. Lawson Middle School (10/10).",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -1840,7 +1840,7 @@
       "status_source_url": "https://www.mlslistings.com/property/ml82062948/20582-murano-cir-cupertino-ca-95014/17981436",
       "status_evidence": "Set within a highly sought-after Cupertino school district... Kennedy Middle (9/10), and Monta Vista High (10/10).",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "Zillow page headline shows a sale and sale price.",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2038,7 +2038,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://permitbulletin.mercerisland.gov/public/ADU25-004/SUB1/5331%20forest%20ave%20se%20profile-maps.pdf",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2331,7 +2331,7 @@
       "status_source_url": "https://www.redfin.com/CA/Saratoga/12689-Cambridge-Dr-95070/home/1688717",
       "status_evidence": "OFF MARKET",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -2460,7 +2460,7 @@
       "status_source_url": "https://www.redfin.com/CA/Saratoga/19348-Athos-Pl-95070/home/996783",
       "status_evidence": "OFF MARKET",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2503,7 +2503,7 @@
       "status_source_url": "https://www.redfin.com/CA/Cupertino/978-Candlewood-Dr-95014/home/1141302",
       "status_evidence": "Beds: 4 • Baths: 5.0 • Sq. Ft.: 2,909 • Lot Size: 9,000 square feet",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "Zillow page shows property is not currently displayed as for sale or rent.",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2701,7 +2701,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2802,7 +2802,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2912,7 +2912,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://aegishomesre.com/homes/ML82063863/1500-e-campbell-ave-campbell-ca-95008/",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -3460,9 +3460,13 @@
         "district_map_url": "https://www.eanesisd.net/district/maps"
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -3517,9 +3521,13 @@
         "district_map_url": "https://www.ltisdschools.org/families/school-attendance-zones"
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -3575,9 +3583,13 @@
         "district_map_url": "https://www.leanderisd.org/attendancezones/"
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -3632,9 +3644,13 @@
         "district_map_url": "https://herrington.roundrockisd.org/o/rrisd/page/school-boundaries-and-maps"
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -3689,14 +3705,18 @@
         "district_map_url": "https://www.dsisdtx.us/page/attendance-zones"
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -3746,9 +3766,13 @@
         "district_map_url": "https://www.dsisdtx.us/page/attendance-zones"
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -3796,7 +3820,7 @@
       "status_source_url": "https://www.redfin.com/WA/Kirkland/10927-103rd-Ave-NE-98033/home/206166543",
       "status_evidence": "Crawled: today; Active ... Listing updated: Dec 1, 2026 at 05:01am",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -3882,7 +3906,7 @@
       "status_source_url": "https://www.redfin.com/WA/Kirkland/5111-107th-Ln-NE-98033/home/199485320",
       "status_evidence": "Crawled: today; Active ... Listing updated: Nov 26, 2026 at 02:10pm",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -4168,7 +4192,7 @@
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/495-Arboleda-Dr-94024/home/1273328",
       "status_evidence": "main home with 3 bed, 2 bath +/-1467 sq . ft. ... Set on a generous +/-10,472 sq. ft. lot",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -4276,7 +4300,7 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Cupertino_CA/type-single-family-home",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -4548,7 +4572,7 @@
         "checked_at": "2026-12-02",
         "assignment_verified": false
       },
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -4705,7 +4729,7 @@
       "status_source_url": "https://www.redfin.com/WA/Shoreline/16747-3rd-Ave-NE-98155/home/85183",
       "status_evidence": "\"Well maintained 3-unit located in Shoreline ... Diverse mix of 3 bed (Unit A), 2 bed (Unit B) and 1 bed (Unit C).\"",
       "last_status_attempt_at": "2026-12-04",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -5188,8 +5212,8 @@
         "lat": 40.915633299943,
         "lng": -73.967188507881
       },
-      "specs_text": "침실 4개 · 욕실 3개 · 면적 미표기",
-      "details": "18 Lindley Avenue, Tenafly, NJ 07670 · Zillow 판매 중 · 침실 4개 · 욕실 3개",
+      "specs_text": "beds: 4 · baths: 3",
+      "details": "18 Lindley Avenue, Tenafly, NJ 07670 beds: 4 · baths: 3",
       "match": "지역 기준",
       "source_urls": [
         "https://www.zillow.com/homedetails/18-Lindley-Ave-Tenafly-NJ-07670/38042983_zpid/"
@@ -5204,10 +5228,10 @@
       "status_source_url": "https://www.zillow.com/homedetails/18-Lindley-Ave-Tenafly-NJ-07670/38042983_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/18-Lindley-Ave-Tenafly-NJ-07670/38042983_zpid/",
       "status": "active",
-      "status_checked_at": "2026-12-02",
+      "status_checked_at": "2026-12-04",
       "price_checked_at": "2026-12-02",
       "last_status_attempt_at": "2026-12-04",
-      "status_evidence": "Zillow 매물 페이지의 판매 중 표기",
+      "status_evidence": "For sale",
       "verified_at": "2026-12-02",
       "criteria_check": {
         "classification": "review_candidate",
@@ -5217,7 +5241,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5257,9 +5280,9 @@
       "price_source_url": "https://www.zillow.com/homedetails/29-Richard-St-Tenafly-NJ-07670/38042150_zpid/",
       "status": "active",
       "status_checked_at": "2026-12-04",
-      "price_checked_at": "2026-12-02",
+      "price_checked_at": "2026-12-04",
       "last_status_attempt_at": "2026-12-04",
-      "status_evidence": "For sale",
+      "status_evidence": "For sale\nSee all 30 photos\n$1,799,000",
       "verified_at": "2026-12-02",
       "criteria_check": {
         "classification": "review_candidate",
@@ -5272,9 +5295,17 @@
       "school_context": {
         "district": "Tenafly Public Schools",
         "source_url": "https://www.tenaflyschools.org/",
-        "evidence": "\"The Tenafly Public School District\" (Tenafly Public Schools homepage).",
-        "checked_at": "2026-12-02",
+        "evidence": "The Tenafly Public School District is known for its academic excellence and high student achievement.",
+        "checked_at": "2026-12-04",
         "assignment_verified": false
+      },
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/29-Richard-St-Tenafly-NJ-07670/38042150_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/cb4258771708ab23a959eee643415d65-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/38911ffcbf6bb3100baad5b8ce3e95be-cc_ft_576.jpg"
+        ],
+        "checked_at": "2026-12-04"
       },
       "note": [],
       "verdict": []
@@ -5346,8 +5377,8 @@
       "url": "https://www.zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
       "price_usd": 2290000,
       "price_text": "$2,290,000",
-      "specs_text": "beds: 4 · baths: 4 · area: 3870 · lot: 33977",
-      "details": "4856 167th Avenue SE, Bellevue, WA 98006 beds: 4 · baths: 4 · area: 3870 · lot: 33977",
+      "specs_text": "beds: 4 · baths: 4 · area: 3870 · lot: 0.78",
+      "details": "4856 167th Avenue SE, Bellevue, WA 98006 beds: 4 · baths: 4 · area: 3870 · lot: 0.78",
       "match": "unverified",
       "verified_at": null,
       "verification_url": null,
@@ -5364,8 +5395,8 @@
       "beds": 4,
       "baths": 4,
       "area": 3870,
-      "lot": 33977,
-      "garage": null,
+      "lot": 0.78,
+      "garage": 3,
       "coordinates": null,
       "unknown_fields": [
         "학교 배정·평점",
@@ -5376,9 +5407,9 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "active",
-      "status_checked_at": "2026-12-02",
+      "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
-      "status_evidence": "\"Nestled on a 3/4 acre lot...this 3,870-sf/4-Bed/4-Bath-room blends timeless quality\"",
+      "status_evidence": "Active",
       "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
       "price_history": [
@@ -5390,7 +5421,6 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5720,7 +5750,7 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/1241-Coronado-Dr-Sunnyvale-CA-94086/153177376_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Zillow homedetails page returned an access error; skipped per instructions.",
       "note": [],
       "verdict": []
     },
@@ -6021,7 +6051,7 @@
       "price_usd": 1100000,
       "price_text": "$1,100,000",
       "specs_text": "beds: 4 · baths: 2",
-      "details": "778 Oak Ave, River Edge, NJ 07661 beds: 4 · baths: 2",
+      "details": "778 Oak Avenue, River Edge, NJ 07661 beds: 4 · baths: 2",
       "match": "unverified",
       "verified_at": null,
       "verification_url": null,
@@ -6031,7 +6061,7 @@
       ],
       "images": [],
       "line": [
-        "🏫 학군 참고: River Dell Regional School District / River Edge elementary schools · 배정·점수 미확정"
+        "🏫 학군 참고: River Dell Regional School District · 배정·점수 미확정"
       ],
       "trend": [
         "2026-12-02 확인 호가 $1,100,000 · https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/"
@@ -6053,10 +6083,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "active",
-      "status_checked_at": "2026-12-03",
+      "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
-      "status_evidence": "For sale ... Price cut: $25K (11/22) $1,075,000",
-      "last_status_attempt_at": "2026-12-03",
+      "status_evidence": "For sale\nSee all 40 photos\n$1,100,000\n4 beds\n2 baths",
+      "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
       "price_history": [
         {
@@ -6065,13 +6095,13 @@
           "source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/"
         }
       ],
-      "price_checked_at": "2026-12-02",
+      "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
       "school_context": {
-        "district": "River Dell Regional School District / River Edge elementary schools",
+        "district": "River Dell Regional School District",
         "source_url": "https://www.riverdell.org/",
-        "evidence": "\"River Dell Regional School District\" (River Dell Regional official site).",
-        "checked_at": "2026-12-02",
+        "evidence": "River Dell Regional School District 230 Woodland Avenue, River Edge, NJ 07661",
+        "checked_at": "2026-12-04",
         "assignment_verified": false
       },
       "criteria_check": {
@@ -6124,10 +6154,10 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-12-02",
-      "status": "active",
-      "status_checked_at": "2026-12-02",
+      "status": "sold",
+      "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/318-Beechwood-Rd-Ridgewood-NJ-07450/38010155_zpid/",
-      "status_evidence": "\"For sale\"; \"$1,295,000\"; \"4 beds\"; \"3 baths\".",
+      "status_evidence": "Sold for $1,410,000",
       "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/318-Beechwood-Rd-Ridgewood-NJ-07450/38010155_zpid/",
       "price_history": [
@@ -6154,7 +6184,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6208,9 +6237,13 @@
       "status_evidence": "Zillow 매물 페이지 판매 중 표기",
       "status_check_error": "No unambiguous cited current-status evidence",
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -6267,9 +6300,13 @@
       "verified_at": "2026-12-02",
       "status_evidence": "Active",
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -6325,11 +6362,15 @@
       "last_status_attempt_at": "2026-12-04",
       "verified_at": "2026-12-02",
       "status_evidence": "Zillow 매물 페이지 판매 중 표기",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Required Zillow property page could not be opened; per instructions skip when Zillow evidence unavailable.",
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -6353,8 +6394,8 @@
         "lat": 30.510693143304,
         "lng": -97.807761182889
       },
-      "specs_text": "침실 4개 · 욕실 2.5개 · 3,503 sqft",
-      "details": "1014 Bretton Woods Dr, Cedar Park, TX 78613 · Leander ISD · 2층 · 최근 호가 인하",
+      "specs_text": "beds: 4 · baths: 2.5 · area: 3503 · lot: 7914",
+      "details": "1014 Bretton Woods Dr, Cedar Park, TX 78613 beds: 4 · baths: 2.5 · area: 3503 · lot: 7914",
       "match": "지역 기준",
       "school_context": {
         "district": "Leander ISD",
@@ -6380,16 +6421,19 @@
       "status": "active",
       "status_source_url": "https://www.zillow.com/homedetails/1014-Bretton-Woods-Dr-Cedar-Park-TX-78613/80110061_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/1014-Bretton-Woods-Dr-Cedar-Park-TX-78613/80110061_zpid/",
-      "status_checked_at": "2026-12-02",
+      "status_checked_at": "2026-12-04",
       "price_checked_at": "2026-12-02",
       "last_status_attempt_at": "2026-12-04",
       "verified_at": "2026-12-02",
-      "status_evidence": "Zillow 매물 페이지 판매 중 표기",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_evidence": "Active Price cut: $14K (11/12) $579,000",
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -6972,7 +7016,7 @@
       "price_usd": 1150000,
       "price_text": "$1,150,000",
       "specs_text": "beds: 7 · baths: 4 · area: 2880",
-      "details": "2657 Thorndyke Avenue W, Seattle, WA 98199 beds: 7 · baths: 4 · area: 2880",
+      "details": "2657 Thorndyke Ave W, Seattle, WA 98199 beds: 7 · baths: 4 · area: 2880",
       "match": "unverified",
       "verified_at": null,
       "verification_url": null,
@@ -7005,7 +7049,7 @@
       "status": "active",
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
-      "status_evidence": "Active. \"Fantastic opportunity to own a well-located fourplex in Seattle’s Magnolia.\"",
+      "status_evidence": "Fantastic opportunity to own a well-located fourplex in Seattle’s desirable Magnolia neighborhood.",
       "last_status_attempt_at": "2026-12-04",
       "listing_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
       "photo_context": {
@@ -7282,9 +7326,13 @@
         "assignment_verified": false
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -7354,9 +7402,13 @@
         "assignment_verified": false
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -7426,9 +7478,13 @@
         "assignment_verified": false
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -7500,9 +7556,13 @@
         "assignment_verified": false
       },
       "criteria_check": {
-        "classification": "review_candidate",
-        "numeric_limits_passed": true,
-        "missing": [],
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
         "failed": [],
         "school_assignment_verified": false,
         "scope_verified": false
@@ -7572,6 +7632,2155 @@
         "assignment_verified": false
       },
       "criteria_check": {
+        "classification": "unverified",
+        "numeric_limits_passed": false,
+        "missing": [
+          "elementary 배정 학교·GreatSchools 평점",
+          "middle 배정 학교·GreatSchools 평점",
+          "high 배정 학교·GreatSchools 평점"
+        ],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:c34d8b7ee0dcc18d",
+      "address": "511 4th Street, Palisades Park, NJ 07650",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+      "property_type": "multifamily",
+      "unit_count": 2,
+      "unit_source_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+      "price_usd": 1299000,
+      "price_text": "$1,299,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "2가구 전체 · 침실 8 · 욕실 8 (Zillow 제원)",
+      "details": "511 4th Street, Palisades Park, NJ 07650 · 2가구 전체 · 침실 8 · 욕실 8 (Zillow 제원) · 좌우로 나란한 2가구. 원문 설명은 각 가구 침실 4개·욕실 2.5개. Zillow 제원과 설명의 욕실 수가 달라 재확인 필요. 원형 상태로 리모델링 검토.",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/"
+      ],
+      "images": [],
+      "line": [
+        "2가구 전체 매매 · 좌우로 나란한 2가구. 원문 설명은 각 가구 침실 4개·욕실 2.5개. Zillow 제원과 설명의 욕실 수가 달라 재확인 필요. 원형 상태로 리모델링 검토."
+      ],
+      "trend": [],
+      "cond": [
+        "좌우로 나란한 2가구. 원문 설명은 각 가구 침실 4개·욕실 2.5개. Zillow 제원과 설명의 욕실 수가 달라 재확인 필요. 원형 상태로 리모델링 검토."
+      ],
+      "adu_tag": [],
+      "beds": 8,
+      "baths": 8,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": {
+        "lat": 40.849566,
+        "lng": -73.989242
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/4ff2f9ebd16502efdfc20813d93632fd-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/558808d1f1e7dc3b212a39bc6e144a7c-cc_ft_576.jpg"
+        ]
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:2f2bec42f087daed",
+      "address": "72 Brinkerhoff Terrace, Palisades Park, NJ 07650",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+      "property_type": "multifamily",
+      "unit_count": 2,
+      "unit_source_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+      "price_usd": 1790000,
+      "price_text": "$1,790,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "2가구 전체 · 침실 6 · 욕실 5",
+      "details": "72 Brinkerhoff Terrace, Palisades Park, NJ 07650 · 2가구 전체 · 침실 6 · 욕실 5 · 상하 2가구. 1층 세대 침실 3개·풀 욕실 3개. 원문에 양쪽 세대 인유닛 세탁 표기.",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/"
+      ],
+      "images": [],
+      "line": [
+        "2가구 전체 매매 · 상하 2가구. 1층 세대 침실 3개·풀 욕실 3개. 원문에 양쪽 세대 인유닛 세탁 표기."
+      ],
+      "trend": [],
+      "cond": [
+        "상하 2가구. 1층 세대 침실 3개·풀 욕실 3개. 원문에 양쪽 세대 인유닛 세탁 표기."
+      ],
+      "adu_tag": [],
+      "beds": 6,
+      "baths": 5,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": {
+        "lat": 40.848445,
+        "lng": -74.001362
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/72652b43ab838685ae5e121d11fdbf92-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/af63d2f753f4661f9d4c203eeda4495a-cc_ft_576.jpg"
+        ]
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:4ebee1ff7f6d35b1",
+      "address": "538 4th Street, Palisades Park, NJ 07650",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+      "property_type": "multifamily",
+      "unit_count": 2,
+      "unit_source_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+      "price_usd": 1849000,
+      "price_text": "$1,849,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "2가구 전체 · 침실 6 · 욕실 6",
+      "details": "538 4th Street, Palisades Park, NJ 07650 · 2가구 전체 · 침실 6 · 욕실 6 · 2004년 건축 2가구. 세대별 구획과 임대 조건은 매물 원문과 중개사에서 확인.",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/"
+      ],
+      "images": [],
+      "line": [
+        "2가구 전체 매매 · 2004년 건축 2가구. 세대별 구획과 임대 조건은 매물 원문과 중개사에서 확인."
+      ],
+      "trend": [],
+      "cond": [
+        "2004년 건축 2가구. 세대별 구획과 임대 조건은 매물 원문과 중개사에서 확인."
+      ],
+      "adu_tag": [],
+      "beds": 6,
+      "baths": 6,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": {
+        "lat": 40.849893,
+        "lng": -73.988725
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/c0cff5c8a16156bd35195576c0f6b2a9-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/70b7c095360aeb25d8cd2891f402bb19-cc_ft_576.jpg"
+        ]
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:090aa063b2e84a92",
+      "address": "535 Hillside Avenue, Palisades Park, NJ 07650",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+      "property_type": "multifamily",
+      "unit_count": 2,
+      "unit_source_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+      "price_usd": 1975000,
+      "price_text": "$1,975,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "2가구 전체 · 침실 6 · 욕실 5",
+      "details": "535 Hillside Avenue, Palisades Park, NJ 07650 · 2가구 전체 · 침실 6 · 욕실 5 · 2가구 전체 매매. 임대 세대는 별도 출입구와 침실 2개가 매물에 표기됨.",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/"
+      ],
+      "images": [],
+      "line": [
+        "2가구 전체 매매 · 2가구 전체 매매. 임대 세대는 별도 출입구와 침실 2개가 매물에 표기됨."
+      ],
+      "trend": [],
+      "cond": [
+        "2가구 전체 매매. 임대 세대는 별도 출입구와 침실 2개가 매물에 표기됨."
+      ],
+      "adu_tag": [],
+      "beds": 6,
+      "baths": 5,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": {
+        "lat": 40.854093,
+        "lng": -73.996195
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/f482b5d56e99fb74e0f800fcaf64f315-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/55d57911c87c69724cf9ad9ab9ab92bf-cc_ft_576.jpg"
+        ]
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:4899efcd55d8dffb",
+      "address": "479 Broad Avenue, Leonia, NJ 07605",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+      "property_type": "multifamily",
+      "unit_count": 2,
+      "unit_source_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+      "price_usd": 1199000,
+      "price_text": "$1,199,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "2가구 전체 · 침실 7 · 욕실 3",
+      "details": "479 Broad Avenue, Leonia, NJ 07605 · 2가구 전체 · 침실 7 · 욕실 3 · 상하 2가구. 한 세대는 침실 2개, 다른 세대는 두 층에 걸친 구조. 차고 2대가 원문에 표기됨.",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/"
+      ],
+      "images": [],
+      "line": [
+        "2가구 전체 매매 · 상하 2가구. 한 세대는 침실 2개, 다른 세대는 두 층에 걸친 구조. 차고 2대가 원문에 표기됨."
+      ],
+      "trend": [],
+      "cond": [
+        "상하 2가구. 한 세대는 침실 2개, 다른 세대는 두 층에 걸친 구조. 차고 2대가 원문에 표기됨."
+      ],
+      "adu_tag": [],
+      "beds": 7,
+      "baths": 3,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": {
+        "lat": 40.86671,
+        "lng": -73.983989
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/c7d56d00b563a45edb2d80fa14ac8767-cc_ft_960.jpg"
+        ]
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:914ae0041aeff591",
+      "address": "796 Anderson Avenue, Cliffside Park, NJ 07010",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+      "property_type": "multifamily",
+      "unit_count": 2,
+      "unit_source_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+      "price_usd": 1149000,
+      "price_text": "$1,149,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "2가구 전체 · 침실 5 · 욕실 3",
+      "details": "796 Anderson Avenue, Cliffside Park, NJ 07010 · 2가구 전체 · 침실 5 · 욕실 3 · 원문은 2가구로 표기. 1층·2층 각각 침실 2개, 3층에 욕실과 주방이 별도 언급됨. 3층의 독립 임대 가능 여부 미확인.",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/"
+      ],
+      "images": [],
+      "line": [
+        "2가구 전체 매매 · 원문은 2가구로 표기. 1층·2층 각각 침실 2개, 3층에 욕실과 주방이 별도 언급됨. 3층의 독립 임대 가능 여부 미확인."
+      ],
+      "trend": [],
+      "cond": [
+        "원문은 2가구로 표기. 1층·2층 각각 침실 2개, 3층에 욕실과 주방이 별도 언급됨. 3층의 독립 임대 가능 여부 미확인."
+      ],
+      "adu_tag": [],
+      "beds": 5,
+      "baths": 3,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": {
+        "lat": 40.832003,
+        "lng": -73.984723
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/b76960ba4f52f5834f6a6b7df7e576ac-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/3065835ccb5c71b86287e3955f611739-cc_ft_576.jpg"
+        ]
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:ab98b7e6e99d8e11",
+      "address": "4551 135th Avenue SE, Bellevue, WA 98006",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
+      "price_usd": 2499988,
+      "price_text": "$2,499,988",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "침실 4 · 욕실 3 · 실내 3,010 sqft",
+      "details": "4551 135th Avenue SE, Bellevue, WA 98006 · Somerset · 리모델링 · 경관",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [
+        "Somerset · 리모델링 · 경관"
+      ],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 3010,
+      "lot": 13939,
+      "garage": null,
+      "coordinates": {
+        "lat": 47.5634516,
+        "lng": -122.1604194
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/e448a866be0e41711b0fd378fa3e1dcf-sc_1152_768.jpg"
+        ]
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:0feba061c1fdec0b",
+      "address": "12406 SE 47th Street, Bellevue, WA 98006",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
+      "price_usd": 1598000,
+      "price_text": "$1,598,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "침실 6 · 욕실 5 · 실내 3,430 sqft",
+      "details": "12406 SE 47th Street, Bellevue, WA 98006 · Newport Hills · 별도 출입 가능한 하층 생활 공간 · 임대 인허가 확인 필요",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [
+        "Newport Hills · 별도 출입 가능한 하층 생활 공간 · 임대 인허가 확인 필요"
+      ],
+      "adu_tag": [],
+      "beds": 6,
+      "baths": 5,
+      "area": 3430,
+      "lot": 47916,
+      "garage": null,
+      "coordinates": {
+        "lat": 47.562014,
+        "lng": -122.1741837
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/4e3b686a1efb3470760495d9683c8681-uncropped_scaled_within_1344_1008.jpg",
+          "https://photos.zillowstatic.com/fp/0154143fe4ffd4c92c15859634db58da-d_d.jpg"
+        ]
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:fa6165d347289cb2",
+      "address": "14225 SE 87th Place, Newcastle, WA 98059",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+      "price_usd": 2400000,
+      "price_text": "$2,400,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "침실 5 · 욕실 5 · 실내 5,830 sqft",
+      "details": "14225 SE 87th Place, Newcastle, WA 98059 · Highlands at Newcastle · 2003년 건축 · 0.31 acres",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [
+        "Highlands at Newcastle · 2003년 건축 · 0.31 acres"
+      ],
+      "adu_tag": [],
+      "beds": 5,
+      "baths": 5,
+      "area": 5830,
+      "lot": 13504,
+      "garage": null,
+      "coordinates": {
+        "lat": 47.5242831,
+        "lng": -122.1523001
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/068a6b68a5275ddefb115fdce0bf38b9-uncropped_scaled_within_1344_1008.jpg",
+          "https://photos.zillowstatic.com/fp/1857f45934717744aab8bbfcf0659f6b-d_d.jpg"
+        ]
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:30cd623e98aad22d",
+      "address": "18530 SE 145th Street, Renton, WA 98059",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
+      "price_usd": 2599950,
+      "price_text": "$2,599,950",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-04",
+      "specs_text": "침실 5 · 욕실 3 · 실내 5,189 sqft",
+      "details": "18530 SE 145th Street, Renton, WA 98059 · East Renton Highlands · 약 17.9 acres · 승마 시설 포함",
+      "match": "unverified",
+      "verified_at": "2026-12-04",
+      "verification_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [
+        "East Renton Highlands · 약 17.9 acres · 승마 시설 포함"
+      ],
+      "adu_tag": [],
+      "beds": 5,
+      "baths": 3,
+      "area": 5189,
+      "lot": 779724,
+      "garage": null,
+      "coordinates": {
+        "lat": 47.4726428,
+        "lng": -122.0933997
+      },
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
+        "checked_at": "2026-12-04",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/eb95a0d6968865677f00a56c631ef358-uncropped_scaled_within_1344_1008.jpg",
+          "https://photos.zillowstatic.com/fp/846c36fb9eaf6040ae5bda3d28bc6fd7-d_d.jpg"
+        ]
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:aceb79bc9f610347",
+      "address": "9200 Ashton Rdg, Austin, TX 78750",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/9200-Ashton-Rdg-Austin-TX-78750/29372323_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/9200-Ashton-Rdg-Austin-TX-78750/29372323_zpid/",
+      "price_usd": 750000,
+      "price_text": "$750,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/9200-Ashton-Rdg-Austin-TX-78750/29372323_zpid/",
+      "specs_text": "4 침실 · 2.5 욕실 · 2,538 sqft",
+      "details": "9200 Ashton Rdg, Austin, TX 78750\n🏫 Round Rock ISD · Laurel Mountain Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10\n$750,000 · 4 침실 · 2.5 욕실 · 2,538 sqft · Zillow 대지 10,502 sqft",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/9200-Ashton-Rdg-Austin-TX-78750/29372323_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Laurel Mountain Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [
+        "2026-11-12 · $800,000 → $750,000"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 4,
+      "baths": 2.5,
+      "area": 2538,
+      "lot": 10502,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.428632367602,
+        "lng": -97.796586955803
+      },
+      "property_type": "single_family",
+      "status": "unknown",
+      "status_checked_at": null,
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Laurel Mountain Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5887-Laurel-Mountain-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:00d779ac25c15673",
+      "address": "11306 Pickfair Dr, Austin, TX 78750",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
+      "price_usd": 799000,
+      "price_text": "$799,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
+      "specs_text": "beds: 5 · baths: 3 · area: 2824 · lot: 10450",
+      "details": "11306 Pickfair Dr, Austin, TX 78750 beds: 5 · baths: 3 · area: 2824 · lot: 10450",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [
+        "2026-11-05 · $830,000 → $799,000"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 5,
+      "baths": 3,
+      "area": 2824,
+      "lot": 10450,
+      "garage": 2,
+      "coordinates": {
+        "lat": 30.442602820901,
+        "lng": -97.808333103456
+      },
+      "property_type": "single_family",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Spicewood Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5877-Spicewood-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_source_url": "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
+      "status_evidence": "Active\n$799,000\n5 beds\n3 baths\n2,824 sqft",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:7dada38c51566b65",
+      "address": "10805 Spicewood Pkwy, Austin, TX 78750",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/10805-Spicewood-Pkwy-Austin-TX-78750/29374363_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/10805-Spicewood-Pkwy-Austin-TX-78750/29374363_zpid/",
+      "price_usd": 999950,
+      "price_text": "$999,950",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/10805-Spicewood-Pkwy-Austin-TX-78750/29374363_zpid/",
+      "specs_text": "4 침실 · 3 욕실 · 3,111 sqft",
+      "details": "10805 Spicewood Pkwy, Austin, TX 78750\n🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10\n$999,950 · 4 침실 · 3 욕실 · 3,111 sqft · Zillow 대지 0.33 acre · 약 14,375 sqft",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/10805-Spicewood-Pkwy-Austin-TX-78750/29374363_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 4,
+      "baths": 3,
+      "area": 3111,
+      "lot": 14375,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.433166390487,
+        "lng": -97.800282620732
+      },
+      "property_type": "single_family",
+      "status": "unknown",
+      "status_checked_at": null,
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Spicewood Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5877-Spicewood-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:9564f40d2905214b",
+      "address": "9401 Topridge Dr, Austin, TX 78750",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
+      "price_usd": 1250000,
+      "price_text": "$1,250,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
+      "specs_text": "beds: 5 · baths: 4 · area: 3418 · lot: 13504",
+      "details": "9401 Topridge Dr, Austin, TX 78750 beds: 5 · baths: 4 · area: 3418 · lot: 13504",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 5,
+      "baths": 4,
+      "area": 3418,
+      "lot": 13504,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.433494877272,
+        "lng": -97.796442284154
+      },
+      "property_type": "single_family",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Spicewood Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5877-Spicewood-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_source_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
+      "status_evidence": "Active\nPrice cut: $45K (11/10)\n$1,250,000",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:2448a66568392d33",
+      "address": "6623 Yaupon Dr, Austin, TX 78759",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/6623-Yaupon-Dr-Austin-TX-78759/29364567_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/6623-Yaupon-Dr-Austin-TX-78759/29364567_zpid/",
+      "price_usd": 1299000,
+      "price_text": "$1,299,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/6623-Yaupon-Dr-Austin-TX-78759/29364567_zpid/",
+      "specs_text": "4 침실 · 3.5 욕실 · 4,265 sqft",
+      "details": "6623 Yaupon Dr, Austin, TX 78759\n🏫 Round Rock ISD · Laurel Mountain Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10\n$1,299,000 · 4 침실 · 3.5 욕실 · 4,265 sqft · Zillow 대지 10,497 sqft",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/6623-Yaupon-Dr-Austin-TX-78759/29364567_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Laurel Mountain Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 4,
+      "baths": 3.5,
+      "area": 4265,
+      "lot": 10497,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.402234820836,
+        "lng": -97.776640540816
+      },
+      "property_type": "single_family",
+      "status": "unknown",
+      "status_checked_at": null,
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Laurel Mountain Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5887-Laurel-Mountain-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:8aa9ec18708b080e",
+      "address": "9442 Spring Hollow Dr, Austin, TX 78750",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/9442-Spring-Hollow-Dr-Austin-TX-78750/29374110_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/9442-Spring-Hollow-Dr-Austin-TX-78750/29374110_zpid/",
+      "price_usd": 1325000,
+      "price_text": "$1,325,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/9442-Spring-Hollow-Dr-Austin-TX-78750/29374110_zpid/",
+      "specs_text": "5 침실 · 5 욕실 · 3,700 sqft",
+      "details": "9442 Spring Hollow Dr, Austin, TX 78750\n🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10\n$1,325,000 · 5 침실 · 5 욕실 · 3,700 sqft · Zillow 대지 0.44 acre · 약 19,166 sqft",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/9442-Spring-Hollow-Dr-Austin-TX-78750/29374110_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 5,
+      "baths": 5,
+      "area": 3700,
+      "lot": 19166,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.436977348494,
+        "lng": -97.795222717242
+      },
+      "property_type": "single_family",
+      "status": "unknown",
+      "status_checked_at": null,
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Spicewood Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5877-Spicewood-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:581c3fb6f1b833af",
+      "address": "7221 Ellaview Ln, Austin, TX 78759",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
+      "price_usd": 1450000,
+      "price_text": "$1,450,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
+      "specs_text": "beds: 4 · baths: 4 · area: 3142 · lot: 0.31",
+      "details": "7221 Ellaview Ln, Austin, TX 78759 beds: 4 · baths: 4 · area: 3142 · lot: 0.31",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Laurel Mountain Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 4,
+      "baths": 4,
+      "area": 3142,
+      "lot": 0.31,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.411859257339,
+        "lng": -97.775583666645
+      },
+      "property_type": "single_family",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Laurel Mountain Elementary School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5887-Laurel-Mountain-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_source_url": "https://www.zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:d0ca63c96cafffe9",
+      "address": "6804 Rain Creek Pkwy, Austin, TX 78759",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/6804-Rain-Creek-Pkwy-Austin-TX-78759/29366585_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/6804-Rain-Creek-Pkwy-Austin-TX-78759/29366585_zpid/",
+      "price_usd": 775000,
+      "price_text": "$775,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/6804-Rain-Creek-Pkwy-Austin-TX-78759/29366585_zpid/",
+      "specs_text": "4 침실 · 2.5 욕실 · 2,896 sqft",
+      "details": "6804 Rain Creek Pkwy, Austin, TX 78759\n🏫 Round Rock ISD · Kathy Caraway Elementary School 9/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10\n$775,000 · 4 침실 · 2.5 욕실 · 2,896 sqft · Zillow 대지 9,365 sqft",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/6804-Rain-Creek-Pkwy-Austin-TX-78759/29366585_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Kathy Caraway Elementary School 9/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [
+        "2026-11-20 · $789,000 → $775,000"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 4,
+      "baths": 2.5,
+      "area": 2896,
+      "lot": 9365,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.412867348833,
+        "lng": -97.770970770051
+      },
+      "property_type": "single_family",
+      "status": "unknown",
+      "status_checked_at": null,
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Kathy Caraway Elementary School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5874-Kathy-Caraway-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:0da8e825102b3024",
+      "address": "7435 Fireoak Dr, Austin, TX 78759",
+      "region": "austin",
+      "url": "https://www.zillow.com/homedetails/7435-Fireoak-Dr-Austin-TX-78759/29368010_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/7435-Fireoak-Dr-Austin-TX-78759/29368010_zpid/",
+      "price_usd": 940000,
+      "price_text": "$940,000",
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/7435-Fireoak-Dr-Austin-TX-78759/29368010_zpid/",
+      "specs_text": "4 침실 · 2 욕실 · 2,552 sqft",
+      "details": "7435 Fireoak Dr, Austin, TX 78759\n🏫 Round Rock ISD · Kathy Caraway Elementary School 9/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10\n$940,000 · 4 침실 · 2 욕실 · 2,552 sqft · Zillow 대지 0.27 acre · 약 11,761 sqft",
+      "source_urls": [
+        "https://www.zillow.com/homedetails/7435-Fireoak-Dr-Austin-TX-78759/29368010_zpid/",
+        "https://www.roundrockisd.org/page/school-boundaries-and-maps"
+      ],
+      "images": [],
+      "line": [
+        "🏫 Round Rock ISD · Kathy Caraway Elementary School 9/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
+      ],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "verified_at": "2026-12-04",
+      "beds": 4,
+      "baths": 2,
+      "area": 2552,
+      "lot": 11761,
+      "garage": null,
+      "coordinates": {
+        "lat": 30.420002485821,
+        "lng": -97.773763368732
+      },
+      "property_type": "single_family",
+      "status": "unknown",
+      "status_checked_at": null,
+      "school_context": {
+        "district": "Round Rock ISD",
+        "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
+        "checked_at": "2026-12-04",
+        "assignment_verified": true,
+        "assignments": {
+          "elementary": {
+            "name": "Kathy Caraway Elementary School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5874-Kathy-Caraway-Elementary-School/"
+          },
+          "middle": {
+            "name": "Canyon Vista Middle School",
+            "rating": 10,
+            "rating_url": "https://www.greatschools.org/texas/austin/5885-Canyon-Vista-Middle-School/"
+          },
+          "high": {
+            "name": "Westwood High School",
+            "rating": 9,
+            "rating_url": "https://www.greatschools.org/texas/austin/5884-Westwood-High-School/"
+          }
+        }
+      },
+      "origin": "agent",
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": true,
+        "scope_verified": false
+      },
+      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-04",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:78bc22ee76489755",
+      "address": "14805 Old Redmond Road, Redmond, WA 98052",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
+      "price_usd": 1695000,
+      "price_text": "$1,695,000",
+      "specs_text": "beds: 4 · baths: 3 · area: 2730",
+      "details": "14805 Old Redmond Road, Redmond, WA 98052 beds: 4 · baths: 3 · area: 2730",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
+        "https://www.lwsd.org/schools/middle-schools"
+      ],
+      "images": [],
+      "line": [
+        "🏫 학군 참고: Lake Washington School District · 배정·점수 미확정"
+      ],
+      "trend": [
+        "2026-12-04 확인 호가 $1,695,000 · https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 2730,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
+      "status_evidence": "\"$1,695,000\" and \"Active\" on Zillow property header; listing notes price cut (11/6).",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/10cf372c48706b96396c4f3ce74b4ca2-uncropped_scaled_within_1344_1008.jpg"
+        ],
+        "checked_at": "2026-12-04"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1695000,
+          "source_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
+      "school_context": {
+        "district": "Lake Washington School District",
+        "source_url": "https://www.lwsd.org/schools/middle-schools",
+        "evidence": "Zillow nearby schools: Rush (Benjamin Rush) Elementary 10/10; Rose Hill Middle 10/10; Lake Washington High 10/10.",
+        "checked_at": "2026-12-04",
+        "assignment_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:b71aa21720e7c6a0",
+      "address": "10 Darryl Dr, Campbell, CA 95008",
+      "region": "bay",
+      "url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
+      "price_usd": 2199000,
+      "price_text": "$2,199,000",
+      "specs_text": "beds: 4 · baths: 3 · area: 2184",
+      "details": "10 Darryl Dr, Campbell, CA 95008 beds: 4 · baths: 3 · area: 2184",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-12-04 확인 호가 $2,199,000 · https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 2184,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
+      "status_evidence": "4 bds • 3 ba • 2,184 sqft",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 2199000,
+          "source_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:0b33dab365597b75",
+      "address": "16855 Redwood Lodge Rd, Los Gatos, CA 95033",
+      "region": "bay",
+      "url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
+      "price_usd": 1195000,
+      "price_text": "$1,195,000",
+      "specs_text": "beds: 4 · baths: 3 · area: 2192",
+      "details": "16855 Redwood Lodge Rd, Los Gatos, CA 95033 beds: 4 · baths: 3 · area: 2192",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-12-04 확인 호가 $1,195,000 · https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 2192,
+      "lot": null,
+      "garage": 2,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
+      "status_evidence": "\"For sale\"; \"$1,195,000\".",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/ae0a608eae5aadfcdd98ef8f3dd3a9ee-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/224b38682874700343223dcc19006219-cc_ft_960.jpg"
+        ],
+        "checked_at": "2026-12-04"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1195000,
+          "source_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:3dfe8853cd581c03",
+      "address": "27255 Loma Prieta Way, Los Gatos, CA 95033",
+      "region": "bay",
+      "url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
+      "price_usd": 1399000,
+      "price_text": "$1,399,000",
+      "specs_text": "beds: 4 · baths: 3 · area: 2703",
+      "details": "27255 Loma Prieta Way, Los Gatos, CA 95033 beds: 4 · baths: 3 · area: 2703",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-12-04 확인 호가 $1,399,000 · https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 2703,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
+      "status_evidence": "\"For sale\"; \"$1,399,000\".",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/87c335afde97926f4a862dafe399a0db-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/224b38682874700343223dcc19006219-cc_ft_960.jpg"
+        ],
+        "checked_at": "2026-12-04"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1399000,
+          "source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:c8c9d6575dcfe102",
+      "address": "26175 Pierce Rd, Los Gatos, CA 95033",
+      "region": "bay",
+      "url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
+      "price_usd": 1495000,
+      "price_text": "$1,495,000",
+      "specs_text": "beds: 4 · baths: 3 · area: 4078",
+      "details": "26175 Pierce Rd, Los Gatos, CA 95033 beds: 4 · baths: 3 · area: 4078",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-12-04 확인 호가 $1,495,000 · https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 4078,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
+      "status_evidence": "\"For sale\"; \"$1,495,000\".",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/87c335afde97926f4a862dafe399a0db-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/224b38682874700343223dcc19006219-cc_ft_960.jpg"
+        ],
+        "checked_at": "2026-12-04"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1495000,
+          "source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:a033de3a995c4209",
+      "address": "551 S Sullivan St, Seattle, WA 98108",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
+      "price_usd": null,
+      "price_text": "가격 미확인",
+      "specs_text": "beds: 7 · baths: 3 · area: 2760",
+      "details": "551 S Sullivan St, Seattle, WA 98108 beds: 7 · baths: 3 · area: 2760",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 7,
+      "baths": 3,
+      "area": 2760,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
+      "status_evidence": "It comprises of 3 units, 7 beds & 3 baths across 2,760 SF making it perfect for owner-occupant living",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:b4c7f650ee6c31af",
+      "address": "73-30 244th Street, Little Neck, NY 11362",
+      "region": "ny",
+      "url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
+      "price_usd": 1299999,
+      "price_text": "$1,299,999",
+      "specs_text": "beds: 4 · baths: 3 · area: 2100 · lot: 3959",
+      "details": "73-30 244th Street, Little Neck, NY 11362 beds: 4 · baths: 3 · area: 2100 · lot: 3959",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
+        "https://www.district-26.org/district-schools"
+      ],
+      "images": [],
+      "line": [
+        "🏫 학군 참고: New York City Department of Education (Community School District 26) · 배정·점수 미확정"
+      ],
+      "trend": [
+        "2026-12-04 확인 호가 $1,299,999 · https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 3,
+      "area": 2100,
+      "lot": 3959,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/be03d8889d947ece45cd155fde918a2f-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/a368fc77c9ac9176cc4501601bb2cb87-cc_ft_576.jpg"
+        ],
+        "checked_at": "2026-12-04"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1299999,
+          "source_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
+      "school_context": {
+        "district": "New York City Department of Education (Community School District 26)",
+        "source_url": "https://www.district-26.org/district-schools",
+        "evidence": "District 26 ... Little Neck, NY 11362",
+        "checked_at": "2026-12-04",
+        "assignment_verified": false
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:6f7e08f6526181c7",
+      "address": "240-53 66th Avenue, Little Neck, NY 11362",
+      "region": "ny",
+      "url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
+      "price_usd": 999000,
+      "price_text": "$999,000",
+      "specs_text": "beds: 3 · baths: 3 · area: 1368 · lot: 1803",
+      "details": "240-53 66th Avenue, Little Neck, NY 11362 beds: 3 · baths: 3 · area: 1368 · lot: 1803",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
+        "https://www.district-26.org/district-schools"
+      ],
+      "images": [],
+      "line": [
+        "🏫 학군 참고: New York City Department of Education (Community School District 26) · 배정·점수 미확정"
+      ],
+      "trend": [
+        "2026-12-04 확인 호가 $999,000 · https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 3,
+      "baths": 3,
+      "area": 1368,
+      "lot": 1803,
+      "garage": 1,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/ab29578dbd109f2fe780e8a070cdfbfa-cc_ft_960.jpg",
+          "https://photos.zillowstatic.com/fp/df9d68dd41e3b1a8bd88222704dbfa1e-cc_ft_576.jpg"
+        ],
+        "checked_at": "2026-12-04"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 999000,
+          "source_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
+      "school_context": {
+        "district": "New York City Department of Education (Community School District 26)",
+        "source_url": "https://www.district-26.org/district-schools",
+        "evidence": "District 26 ... Little Neck, NY 11362",
+        "checked_at": "2026-12-04",
+        "assignment_verified": false
+      },
+      "criteria_check": {
+        "classification": "near_match",
+        "numeric_limits_passed": false,
+        "missing": [],
+        "failed": [
+          "가격 하한 $1,000,000 미달"
+        ],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:a4ffc5178d896f2e",
+      "address": "4764 119th Ave SE, Bellevue, WA 98006",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
+      "price_usd": null,
+      "price_text": "가격 미확인",
+      "specs_text": "",
+      "details": "4764 119th Ave SE, Bellevue, WA 98006 ",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [],
+      "cond": [],
+      "adu_tag": [],
+      "beds": null,
+      "baths": null,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
+      "status_evidence": "Opportunity awaits in coveted Newport Hills, Bellevue!",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:d9eaf1d7880514f9",
+      "address": "13610 Somerset Ln SE, Bellevue, WA 98006",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/",
+      "price_usd": 2148000,
+      "price_text": "$2,148,000",
+      "specs_text": "",
+      "details": "13610 Somerset Ln SE, Bellevue, WA 98006 ",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-12-04 확인 호가 $2,148,000 · https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": null,
+      "baths": null,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/",
+      "status_evidence": "13610 Somerset Ln SE, Bellevue, WA 98006 ... Listed for sale | $2,148,000",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 2148000,
+          "source_url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:dc33a97d86f0b625",
+      "address": "1018 N 37th St, Renton, WA 98056",
+      "region": "sea",
+      "url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/",
+      "price_usd": 3295000,
+      "price_text": "$3,295,000",
+      "specs_text": "area: 5120",
+      "details": "1018 N 37th St, Renton, WA 98056 area: 5120",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/"
+      ],
+      "images": [],
+      "line": [],
+      "trend": [
+        "2026-12-04 확인 호가 $3,295,000 · https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": null,
+      "baths": null,
+      "area": 5120,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/",
+      "status_evidence": "Custom-built home in coveted Lower Kennydale, just one block from Lake Washington.",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 3295000,
+          "source_url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/",
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:d68eccdd2839742f",
+      "address": "157 Sussex Road, Tenafly, NJ 07670",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
+      "price_usd": 1345000,
+      "price_text": "$1,345,000",
+      "specs_text": "beds: 4 · baths: 5",
+      "details": "157 Sussex Road, Tenafly, NJ 07670 beds: 4 · baths: 5",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
+        "https://www.tenaflyschools.org/"
+      ],
+      "images": [],
+      "line": [
+        "🏫 학군 참고: Tenafly Public Schools · 배정·점수 미확정"
+      ],
+      "trend": [
+        "2026-12-04 확인 호가 $1,345,000 · https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 5,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
+      "status_evidence": "For sale\nSee all 50 photos\nPrice cut: $154K (11/9)\n$1,345,000",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1345000,
+          "source_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
+      "school_context": {
+        "district": "Tenafly Public Schools",
+        "source_url": "https://www.tenaflyschools.org/",
+        "evidence": "The Tenafly Public School District is known for its academic excellence and high student achievement.",
+        "checked_at": "2026-12-04",
+        "assignment_verified": false
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:1e92aea80eca8127",
+      "address": "64 Day Avenue, Tenafly, NJ 07670",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
+      "price_usd": 1700000,
+      "price_text": "$1,700,000",
+      "specs_text": "beds: 5 · baths: 4",
+      "details": "64 Day Avenue, Tenafly, NJ 07670 beds: 5 · baths: 4",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
+        "https://www.tenaflyschools.org/"
+      ],
+      "images": [],
+      "line": [
+        "🏫 학군 참고: Tenafly Public Schools · 배정·점수 미확정"
+      ],
+      "trend": [
+        "2026-12-04 확인 호가 $1,700,000 · https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 5,
+      "baths": 4,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
+      "status_evidence": "For sale ... $1,700,000\n5 beds\n4 baths",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1700000,
+          "source_url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
+      "school_context": {
+        "district": "Tenafly Public Schools",
+        "source_url": "https://www.tenaflyschools.org/",
+        "evidence": "The Tenafly Public School District is known for its academic excellence and high student achievement.",
+        "checked_at": "2026-12-04",
+        "assignment_verified": false
+      },
+      "criteria_check": {
+        "classification": "review_candidate",
+        "numeric_limits_passed": true,
+        "missing": [],
+        "failed": [],
+        "school_assignment_verified": false,
+        "scope_verified": false
+      },
+      "note": [],
+      "verdict": []
+    },
+    {
+      "id": "address:00e7617d12bd979e",
+      "address": "76 Engle Street, Tenafly, NJ 07670",
+      "region": "nj",
+      "url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
+      "price_usd": 1650000,
+      "price_text": "$1,650,000",
+      "specs_text": "beds: 4 · baths: 5",
+      "details": "76 Engle Street, Tenafly, NJ 07670 beds: 4 · baths: 5",
+      "match": "unverified",
+      "verified_at": null,
+      "verification_url": null,
+      "source_urls": [
+        "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
+        "https://www.tenaflyschools.org/"
+      ],
+      "images": [],
+      "line": [
+        "🏫 학군 참고: Tenafly Public Schools · 배정·점수 미확정"
+      ],
+      "trend": [
+        "2026-12-04 확인 호가 $1,650,000 · https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/"
+      ],
+      "cond": [],
+      "adu_tag": [],
+      "beds": 4,
+      "baths": 5,
+      "area": null,
+      "lot": null,
+      "garage": null,
+      "coordinates": null,
+      "unknown_fields": [
+        "학교 배정·평점",
+        "골프 거리",
+        "인허가",
+        "플립·대로변 여부"
+      ],
+      "origin": "agent",
+      "first_seen_at": "2026-12-04",
+      "status": "active",
+      "status_checked_at": "2026-12-04",
+      "status_source_url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
+      "status_evidence": "For sale\nSee all 44 photos\nPrice cut: $100K (9/23)\n$1,650,000\n4 beds",
+      "last_status_attempt_at": "2026-12-04",
+      "listing_url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price_usd": 1650000,
+          "source_url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-04",
+      "price_source_url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
+      "school_context": {
+        "district": "Tenafly Public Schools",
+        "source_url": "https://www.tenaflyschools.org/",
+        "evidence": "The Tenafly Public School District is known for its academic excellence and high student achievement.",
+        "checked_at": "2026-12-04",
+        "assignment_verified": false
+      },
+      "criteria_check": {
         "classification": "review_candidate",
         "numeric_limits_passed": true,
         "missing": [],
@@ -7584,123 +9793,140 @@
     }
   ],
   "coverage": [
-    "이번 실행 한도에 따라 매물 51건의 상태 확인은 다음 실행으로 이월했습니다.",
-    "zillow",
-    "bay",
-    "sea",
-    "mf",
-    "bay",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "mf",
-    "bay",
-    "Opened exact Zillow pages provided by the user for each address and cited current listing status and basic facts from those pages.",
-    "School fields left empty per status-only task instructions.",
-    "https://www.zillow.com/homedetails/4218-Pasadena-Pl-NE-Seattle-WA-98105/2089027337_zpid/",
-    "https://www.zillow.com/homedetails/21037-NE-15th-St-Sammamish-WA-98074/450084740_zpid/",
-    "https://www.zillow.com/homedetails/3911-Woodland-Park-Ave-N-Seattle-WA-98103/466161001_zpid/",
-    "sea",
-    "sea",
-    "bay",
-    "zillow",
-    "zillow.com",
-    "nj",
-    "ny",
-    "bay",
-    "sea",
+    "이번 실행 한도에 따라 매물 97건의 상태 확인은 다음 실행으로 이월했습니다.",
     "austin",
-    "nj",
+    "zillow.com/homedetails",
+    "zillow.com",
+    "zillow",
+    "154 18th Ave, Seattle, WA 98122",
+    "20378 Black Road, Los Gatos, CA 95033",
+    "14205 Squirrel Hollow Ln, Saratoga, CA 95070",
     "bay",
-    "nj",
+    "2238 236th Ave NE, Sammamish, WA 98074",
+    "25200 Loma Prieta Ave, Los Gatos, CA 95033",
+    "1500 E Campbell Ave, Campbell, CA",
+    "zillow.com",
     "bay",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com/homedetails/11008-Sycamore-Dr-Cupertino-CA-95014/19632125_zpid/",
+    "zillow.com/homedetails/16127-SE-44th-Way-Bellevue-WA-98006/48730768_zpid/",
+    "zillow.com/homedetails/11201-W-Cave-Blvd-Dripping-Springs-TX-78620/67385025_zpid/",
+    "zillow.com",
+    "zillow",
+    "zillow.com/homedetails/18-Lindley-Ave-Tenafly-NJ-07670/38042983_zpid/",
+    "zillow.com/homedetails/12689-Cambridge-Dr-Saratoga-CA-95070/19652783_zpid/",
+    "zillow.com/homedetails/1500-E-Campbell-Ave-Campbell-CA-95008/19593208_zpid/",
+    "austin",
     "sea",
-    "nj",
-    "bay",
-    "bay",
-    "sea",
-    "bay",
-    "nj",
-    "ny",
-    "sea",
-    "ny",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
     "bay",
     "ny",
     "austin",
-    "bay",
-    "zillow",
-    "bay",
-    "sea",
-    "zillow",
-    "bay",
-    "ny",
-    "austin",
-    "ny",
-    "bay",
-    "austin",
-    "ny",
-    "bay",
-    "mf",
+    "16747 3rd Ave NE, Shoreline, WA 98155",
+    "601 Joandra CT, Los Altos, CA 94024",
+    "495 Arboleda Dr, Los Altos, CA 94024",
     "sea",
     "bay",
-    "bay",
-    "sea",
-    "bay",
-    "austin",
-    "zillow.com",
-    "zillow.com",
-    "bay",
-    "mf",
-    "mf",
-    "mf",
-    "bay",
-    "bay",
-    "bay",
-    "bay",
-    "zillow.com",
-    "bay",
-    "mf",
-    "mf",
-    "bay",
-    "https://www.zillow.com/homedetails/2068-Cynthia-Way-Los-Altos-CA-94024/19621517_zpid/ (checked; page shows status 'Under contract' and listing details excerpt: \"Under contract\"; evidence excerpt: \"Under contract\".)",
-    "https://www.zillow.com/homedetails/766-Arroyo-Rd-Los-Altos-CA-94024/19531095_zpid/ (checked; page shows status 'Sold' and listing details excerpt: \"Sold for $8,508,888\".)",
-    "https://www.zillow.com/homedetails/426-Casita-Ct-Los-Altos-CA-94022/19524660_zpid/ (checked; page shows status 'Sold' and listing details excerpt: \"Sold for $7,000,000\".)",
-    "https://www.zillow.com/homedetails/1567-Siesta-Dr-Los-Altos-CA-94024/19535206_zpid/ (checked; page shows status 'Pending' and listing details excerpt: \"Pending\".)",
-    "https://www.zillow.com/los-altos-ca/houses/ (coverage search page for Los Altos homes; used to identify active/new listings)",
     "zillow",
-    "mlslistings",
-    "pausd",
-    "zillow.com/homedetails pages for Mercer Island, Redmond, Kirkland, Bellevue (opened)",
-    "photo assets from photos.zillowstatic.com retrieved via image links (where available)",
-    "Searched Zillow (site:zillow.com/homedetails) for active single‑family Mountain View, CA listings matching strict criteria (>=2000 sqft, >=4 beds, >=3 baths, lot>=7000 sqft, price cap for Mountain View $3,000,000).",
-    "Reviewed individual Zillow property pages found in search results (examples: 1914 Newman Pl; 730 Wake Forest Rd; 301 Pine Way; others) to verify status, sizes, beds and listing details.",
-    "No Zillow homedetails pages were found that clearly and unambiguously met all required criteria (active single‑family in Mountain View with at least 4 bedrooms, >=2000 sqft living area, >=3 baths and lot >=7000 sqft) with consistent Zillow page evidence and available gallery images. Several Zillow pages for Mountain View properties were off‑market, condos, small (<=3 beds or <2000 sqft), or lacked clear/consistent Zillow listing status or gallery image URLs per the task requirements.",
-    "Because the task required opening each exact zillow.com/homedetails page and including only listings with unambiguous Zillow evidence (status, price, property details and verified gallery image URLs), and to limit results to at most 5 strong/near matches without relaxing criteria, no qualifying matches are returned.",
-    "If you want, I can (1) expand the search to include nearby cities (Los Altos, Palo Alto), (2) relax the minimum living area or bedroom count (allow 3‑bedroom expansion candidates), or (3) run fresh targeted searches on specific addresses/MLS numbers you provide.",
-    "zillow.com/homedetails search for Los Gatos single-family listings (queried pages: 139 Belwood Gtwy, 550 Santa Rosa Dr, 129 Smith Ranch Ct, 231 Jones Rd, 15208 Old Ranch Rd, 22 Euclid Ave, 15433 Blossom Hill Rd, 20074 Beatty Ridge Rd, 16129 Greenwood Ln)",
-    "https://www.zillow.com/homedetails/10353-Miller-Ave-Cupertino-CA-95014/2062277437_zpid/",
-    "https://www.cusdk8.org/registration/locator",
-    "https://photos.zillowstatic.com/fp/20023aa9fb0d1eb290a02cd0a6f2564a-cc_ft_960.jpg",
-    "https://photos.zillowstatic.com/fp/13e02fe4e5d020eae5520c7ec7c8a925-cc_ft_576.jpg",
+    "austin",
+    "bay",
+    "zillow",
     "zillow.com",
-    "saratogausd.org",
-    "zillow.com (searched Sunnyvale listings and opened candidate homedetails pages)",
-    "zillow.com (opened pages: 6299 Scenic Meadow Ln; 6094 Emlyn Ct; 5430 Clovercrest Dr)",
-    "Searched Zillow Campbell single-family results and opened Zillow property pages for exact-address verification (accessible pages used).",
-    "Verified official school pages for Westmont High and Rolling Hills Middle (Campbell USD / CUHSD) as district-level sources for verification guidance.",
-    "Photo files for 920 Hazelwood were retrieved from photos.zillowstatic.com via the listing gallery. Other Zillow galleries were not retrieved due to tool limits.",
-    "Seattle",
+    "zillow",
+    "bay",
+    "zillow.com",
+    "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
+    "https://www.zillow.com/homedetails/324-6th-Ave-S-Kirkland-WA-98033/2086925938_zpid/",
+    "https://www.zillow.com/homedetails/182-Melia-Loop-Mountain-View-CA-94043/243211860_zpid/",
+    "zillow",
+    "zillow.com",
+    "I ran initial site:zillow.com/homedetails searches and Palo Alto Zillow listings pages to locate active single-family listings in Palo Alto (preliminary results retrieved). Relevant Zillow homedetails pages found (examples): 340 Palo Alto Ave; 150 Middlefield Rd; 872 Waverley St; 3543 Park Blvd; 434 Fernando Ave; 699 Oregon Ave; 1770 Fulton St. These pages will be opened individually and inspected for active status, exact address/unit match, price, listing details, gallery images and Zillow gallery image URLs; GreatSchools / district attendance sources will be fetched separately per-address. No final matches are reported yet because you asked for strict criteria and I need to open each exact Zillow homedetails page and follow gallery image links before returning up to 5 verified matches. The next step is to open each candidate homedetails URL, verify active status and required fields, fetch up to two gallery image URLs per listing (photos.zillowstatic.com fp/ links), and fetch official school/district pages for attendance/rating verification. If any Zillow homedetails page is unavailable or conflicting, I will skip that listing.",
+    "https://www.zillow.com/cupertino-ca/4-bedrooms/ (searched for 4+ bed Cupertino listings).",
+    "https://www.zillow.com/cupertino-ca/ (Cupertino area search).",
+    "https://www.zillow.com/cupertino-ca/houses/ (Cupertino single-family house search).",
+    "https://www.zillow.com/homedetails/10439-Cherry-Tree-Ln-Cupertino-CA-95014/19619640_zpid/ (Zillow homedetails result retrieved).",
+    "https://www.zillow.com/homedetails/22213-Quinterno-Ct-Cupertino-CA-95014/19634012_zpid/ (Zillow homedetails result retrieved).",
+    "https://www.zillow.com/homedetails/11113-Wilkinson-Ave-Cupertino-CA-95014/19633129_zpid/ (Zillow homedetails result retrieved).",
+    "https://www.zillow.com/homedetails/18831-Arata-Way-Cupertino-CA-95014/19643799_zpid/ (Zillow homedetails result retrieved).",
+    "https://www.zillow.com/homedetails/22346-McClellan-Rd-Cupertino-CA-95014/19633903_zpid/ (Zillow homedetails result retrieved).",
+    "https://www.zillow.com/homedetails/22532-Stevens-Creek-Blvd-Cupertino-CA-95014/339009393_zpid/ (Zillow homedetails result retrieved).",
+    "Search performed via Zillow listings pages on or near 2026-12-04; no Zillow homedetails pages were found that simultaneously (and verifiably on their Zillow homedetails page) met every exact criterion: Cupertino single-family; active (not pending); living area ≥ 2000 sqft; bedrooms ≥ 4 (except allowed 3-bedroom expansion candidates explicitly marked); lot ≥ 7000 sqft; price ≤ $3,000,000; and with non-conflicting Zillow homedetails evidence and available gallery images hosted at photos.zillowstatic.com/fp/.",
+    "I prioritized verification of each homedetails page before opening photo gallery URLs; several homedetails pages existed but either (a) showed prices or statuses above the Cupertino $3,000,000 cap, (b) had living area or beds below the strict threshold, (c) were off-market/not displayed as for sale on Zillow, or (d) had Zillow page crawls that produced conflicting/unavailable gallery evidence — per your instructions I did not include those as matches.",
+    "https://www.zillow.com/homedetails/1260-Grant-Rd-Los-Altos-CA-94024/19533718_zpid/ (opened for verification)",
+    "https://www.zillow.com/homedetails/718-Belden-Dr-Los-Altos-CA-94022/19523069_zpid/ (opened for verification)",
+    "https://www.zillow.com/homedetails/1721-Esberg-Rd-Los-Altos-CA-94024/465875004_zpid/ (opened for verification)",
+    "https://www.zillow.com/homedetails/26699-Altamont-Rd-Los-Altos-CA-94022/465559744_zpid/ (opened for verification)",
+    "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/ (opened for verification)",
+    "https://www.zillow.com/homedetails/1219-Portland-Ave-Los-Altos-CA-94024/19533736_zpid/ (opened for verification)",
+    "https://www.zillow.com/homedetails/1627-Shirley-Ave-Los-Altos-CA-94024/82955015_zpid/ (opened for verification)",
+    "Search notes: I opened each property's Zillow /homedetails page to verify listing status, price, beds/baths, living area and lot. I also followed photo gallery links where available (1260 Grant Rd first two photos returned literal photos.zillowstatic.com URLs).",
+    "Date-context: You asked \"Today 2026-12-04.\" My system clock is 2026-12-05; all listing pages were checked live on 2026-12-05 (UTC); please confirm if you intended a 2026-12-04 snapshot.",
+    "I ran initial Zillow searches for Mountain View single-family listings and found multiple Zillow homedetails pages (search results cached). Before I proceed to open each exact zillow.com/homedetails page, fetch gallery images, and verify GreatSchools/district assignment per your strict rules, please confirm you want me to continue — the process will open and cite each matching Zillow page (I will skip any listing where Zillow evidence is unavailable or conflicting). If yes, I will: 1) search Zillow for active (not pending) Mountain View single-family listings that exactly meet your Bay Area criteria (>=4 beds, >=3 baths, >=2000 sqft living, lot >=7000 sqft, price <= $3,000,000), 2) open each exact zillow.com/homedetails page and capture the listing status, price, property details and up to two verified gallery image URLs (photos.zillowstatic.com/fp/...), 3) separately fetch official school/district pages to verify middle & high school attendance and GreatSchools ratings, 4) return up to 5 strong matches with quoted evidence and source URLs. If you want any adjustment (for example allow 3-bed expansion candidates now, or relax the lot requirement), say so.",
     "Kirkland",
-    "San Jose (South Bay)",
-    "Scarsdale vicinity, Westchester County, NY",
-    "Manhasset, NY vicinity",
-    "Great Neck, NY vicinity",
-    "Little Neck, NY vicinity",
-    "Searched zillow.com homedetails for active single-family listings but Zillow homedetails pages were not retrievable via search tool; no verified Zillow evidence collected.",
-    "nj",
-    "Cedar Park, Round Rock, Leander, TX (Leander ISD and Round Rock ISD areas)",
-    "Searched Zillow homedetails pages for exact addresses; each observation uses the Zillow homedetails page as the listing status/price/property evidence.",
-    "School district verification sources: Lake Travis ISD attendance zones (ltisdschools.org) and Dripping Springs ISD attendance zones (dsisdtx.us).",
-    "Photos: Zillow gallery detected on each Zillow page but photos.zillowstatic.com/fp/ image URLs were not successfully retrieved before tool-call limit; therefore photo_urls left empty per instructions."
+    "Redmond",
+    "Bellevue",
+    "Mercer Island",
+    "Sammamish",
+    "Woodinville",
+    "zillow.com search results and homedetails pages (multiple zillow homedetails pages opened)",
+    "MLSListings / mlslistings.com (MLS detail for 24635 Heather Heights Rd)",
+    "realtor.com (listing snapshot for 24635 Heather Heights Rd)",
+    "Additional aggregator sources: Coldwell Banker, Trulia (for cross-checks)",
+    "https://www.zillow.com/homedetails/948-Meadowood-Dr-San-Jose-CA-95120/19834362_zpid/",
+    "https://www.zillow.com/homedetails/75-S-Cragmont-Ave-San-Jose-CA-95127/19781713_zpid/",
+    "https://www.zillow.com/homedetails/1417-Glacier-Dr-San-Jose-CA-95118/19697684_zpid/",
+    "https://www.zillow.com/homedetails/3165-Meadowlands-Ln-San-Jose-CA-95135/19795645_zpid/",
+    "https://www.zillow.com/san-jose-ca/4-bedrooms/3_p/",
+    "https://www.zillow.com/homedetails/5807-Santa-Teresa-Blvd-San-Jose-CA-95123/19833335_zpid/",
+    "https://www.zillow.com/homedetails/6071-Burchell-Ave-San-Jose-CA-95120/19762283_zpid/",
+    "https://www.zillow.com/homedetails/2761-Westberry-Dr-San-Jose-CA-95132/19769993_zpid/",
+    "https://www.zillow.com/homedetails/4763-Rue-Lyon-San-Jose-CA-95136/19817977_zpid/",
+    "https://www.zillow.com/homedetails/1064-Bentoak-Ln-San-Jose-CA-95129/19647223_zpid/",
+    "https://www.zillow.com/homedetails/207-New-River-Dr-San-Jose-CA-95119/19839844_zpid/",
+    "https://www.zillow.com/homedetails/San-Jose-CA-95118/19696881_zpid/",
+    "Search performed on Zillow homedetails pages (San Jose, CA) for new/active single-family listings matching strict criteria; no more than 5 strong matches returned because of strict filters.",
+    "zillow.com (homedetails and search results)",
+    "Searched Zillow Los Gatos single-family listings; prioritized Zillow property pages and gallery image verification. Returned up to 5 exact matches that strictly met criteria (min 4 beds, min 3 baths, >=2000 sqft, price ≤ $2,500,000, active/for sale). Excluded listings marked Pending, Under contract, or Sold. School assignment and district verification not retrieved — school fields left empty pending requested official school-source checks.",
+    "I searched Zillow Sunnyvale newest and individual property pages (examples: 348 Angel Ave; 188 S Bernardo Ave; 557 Kirk Ave) and will continue to open each exact zillow.com/homedetails page, fetch gallery image URLs and verify district attendance from official school/district sites once you confirm I should proceed to fetch photos and school pages.",
+    "I attempted to locate NEW active single-family listings in Scarsdale (region=ny) and open each exact Zillow homedetails page as requested, but Zillow homedetails pages could not be opened by the tool (access blocked). Because your instructions require an exact zillow.com/homedetails page for each candidate and to skip listings with unavailable Zillow evidence, I did not include any candidates. I can proceed in one of these ways—please pick one: 1) I retry and attempt to open Zillow homedetails pages again (may still be blocked); 2) I return up to 5 candidate listings using other high-quality sources (MLS broker pages, Compass/Houlihan Lawrence, Realtor.com) and note Zillow access failure; or 3) you grant permission to use Zillow search/listing-summary results (search snippets) as provisional evidence despite being unable to open the homedetails pages. If you choose (2) or (3) I will also retrieve official school-district pages for each property as requested.",
+    "Seattle (sea) — Zillow homedetails pages checked for multifamily 3+ units",
+    "Kirkland (sea Eastside) — Kirkland duplex/triplex listing index checked (no individual zillow homedetails selected due to criteria match filtering)",
+    "South Bay (Sunnyvale) — Sunnyvale triplex/quadruplex search index checked; individual Sunnyvale zillow homedetails present but excluded where Zillow evidence unavailable or listing not displayed",
+    "Westlake / Eanes ISD (Westlake, 78746 / 78733 areas)",
+    "Lakeway / Lake Travis ISD (Lakeway, Bee Cave, 78734 area)",
+    "Dripping Springs ISD (Dripping Springs and immediate western suburbs)",
+    "Cedar Park, TX",
+    "Round Rock, TX",
+    "Leander, TX",
+    "Areas inside Round Rock ISD (parts of Round Rock and Cedar Park)",
+    "Areas inside Leander ISD (parts of Cedar Park, Leander, and surrounding neighborhoods)",
+    "I ran initial searches on zillow.com/homedetails for two-family / duplex listings in the requested Bergen County towns (Palisades Park, Leonia, Fort Lee, Ridgefield, Cliffside Park, Fairview). I found multiple Zillow pages for multi-family properties in those towns, but many pages are marked sold or off‑market or exceed the user's price/bed/bath filters. Before proceeding to open each exact zillow.com/homedetails page, verify gallery photos, and pull official school district sources (required by the task), I need to confirm two points described below so I can continue and return up to five matching, fully‑verified results in the requested JSON format.",
+    "Manhasset vicinity",
+    "Great Neck",
+    "Little Neck",
+    "nearby vicinity, New York",
+    "Balcones Village, Great Hills, Spicewood at Balcones, Balcones Canyonlands area (NW Austin)",
+    "Round Rock ISD Westwood High School attendance boundary (checked Round Rock ISD boundary tools)",
+    "Zillow homedetails pages (initial search performed)",
+    "Newport Hills (Bellevue)",
+    "Newport Shores (Bellevue)",
+    "Newport Heights (Bellevue)",
+    "Somerset (Bellevue)",
+    "Newcastle (WA)",
+    "Renton (Kennydale, Renton Highlands, East Renton Highlands)",
+    "Tenafly, Ridgewood, River Edge and immediate vicinity (Bergen County, NJ)",
+    "Results limited to Zillow homedetails pages and official district websites per request",
+    "All observations restricted to single-family listings with ≥4 beds and price between $1,000,000 and $2,000,000 when Zillow evidence available"
   ]
 }
