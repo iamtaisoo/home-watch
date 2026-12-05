@@ -121,6 +121,13 @@
   },
   "discovery_markets": [
     {
+      "id": "sea_south_eastside",
+      "region": "sea",
+      "label": "Seattle Eastside · Newport / Somerset / Newcastle / Renton",
+      "scope": "Bellevue's Newport Hills, Newport Shores, Newport Heights and Somerset neighborhoods; Newcastle; Renton including Kennydale, Renton Highlands and East Renton Highlands, Washington",
+      "enabled": true
+    },
+    {
       "id": "ny_scarsdale",
       "region": "ny",
       "label": "NY · Scarsdale vicinity",

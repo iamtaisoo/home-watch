@@ -21,12 +21,20 @@ def observation(region='austin',address='123 Main St, Austin, TX 78701',**values
 
 
 class ExpandedMarketTests(unittest.TestCase):
-    def test_existing_markets_retained_and_four_profiles_added_once(self):
+    def test_existing_markets_and_explicit_profiles_are_retained_once(self):
         legacy=['Seattle Eastside single-family','South Bay single-family','Seattle/South Bay multifamily']
         jobs=weekly_markets(legacy,CRITERIA)
         self.assertEqual(jobs[:3],legacy)
-        self.assertEqual([p['id'] for p in jobs[3:]],['ny_scarsdale','ny_north_shore','nj_bergen','nj_palisades_duplex','austin_metro','austin_north'])
-        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),9)
+        self.assertEqual([p['id'] for p in jobs[3:]],['sea_south_eastside','ny_scarsdale','ny_north_shore','nj_bergen','nj_palisades_duplex','austin_metro','austin_north'])
+        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),10)
+
+    def test_seattle_discovery_searches_all_requested_areas_with_existing_criteria(self):
+        market=next(row for row in CRITERIA['discovery_markets'] if row['id']=='sea_south_eastside')
+        task=discovery_task(market,{**CRITERIA,'listing_source':'zillow'},'2026-12-11')
+        for text in ('Newport Hills','Somerset','Newcastle','Renton','Kennydale','exact street address',
+                     'elementary, middle and high','"min_living_sqft": 3000','"min_lot_sqft": 7000','"min_garage_spaces": 3'):
+            self.assertIn(text,task)
+        self.assertNotIn('For New Jersey',task)
 
     def test_new_schema_regions_do_not_remove_original_regions(self):
         self.assertEqual(set(OBSERVATION['properties']['region']['enum']),{'sea','bay','mf','ny','nj','austin'})
@@ -151,7 +159,7 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
             config={'state_dir':str(state),'listings_path':str(state/'rows.json'),
                     'criteria_path':str(state/'criteria.json'),'public_repository':'/unused',
                     'site_url':'https://example.com','feed_readback_url':'https://example.com/main/feed.json',
-                    'markets':['Seattle existing scope'],'max_requests_per_run':7,'recipients':['test@example.com']}
+                    'markets':['Seattle existing scope'],'max_requests_per_run':8,'recipients':['test@example.com']}
             with patch('agent.run.today',return_value='2026-12-02'), \
                  patch('agent.run.Researcher') as researcher,patch('agent.run.publish'), \
                  patch('agent.run.subprocess.check_output',return_value='a'*40), \
@@ -160,13 +168,14 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
                 researcher.return_value.ask.return_value=({'observations':[],'coverage':['searched; no verified observations']},set())
                 result=run(config,'weekly')
                 tasks=[call.args[0] for call in researcher.return_value.ask.call_args_list]
-                self.assertEqual(result['markets_total'],7)
-                self.assertEqual(result['markets_completed'],7)
+                self.assertEqual(result['markets_total'],8)
+                self.assertEqual(result['markets_completed'],8)
                 self.assertTrue(any('Seattle existing scope' in t for t in tasks))
+                self.assertEqual(sum('region=sea' in t for t in tasks),1)
                 self.assertEqual(sum('region=ny' in t for t in tasks),2)
                 self.assertEqual(sum('region=nj' in t for t in tasks),2)
                 self.assertEqual(sum('region=austin' in t for t in tasks),2)
-                self.assertEqual(len(tasks),7)
+                self.assertEqual(len(tasks),8)
                 self.assertTrue(any('이월' in line for line in result['coverage']))
                 self.assertFalse(result['errors'])
 

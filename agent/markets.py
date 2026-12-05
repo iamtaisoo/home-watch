@@ -95,6 +95,23 @@ def discovery_task(market, criteria, run_date):
                 'Return at most 5 strong/near matches; do not relax criteria. Include 3-bedroom expansion '
                 'exceptions distinctly.' + source + photos + '\nCriteria: ' + json.dumps(criteria, ensure_ascii=False))
     region = market['region']
+    if region == 'sea':
+        single_family = criteria.get('single_family', {})
+        bounds = {key: single_family[key] for key in (
+            'min_lot_sqft', 'min_middle_school_rating', 'min_high_school_rating',
+        ) if key in single_family}
+        bounds.update(single_family.get('seattle', {}))
+        return (f'Today {run_date}. Search NEW active single-family listings in {market["scope"]}. '
+                'Run distinct searches for Newport, Somerset, Newcastle and Renton. Return up to eight '
+                'sourced candidates, including a strong match from each requested area when evidence supports it. '
+                'Use region=sea and only exact active Zillow property pages. Do not invent inventory '
+                'or relax house criteria. Separate near matches and missing evidence. '
+                'Check the public school district by the exact street address against district boundaries. '
+                'City, ZIP, a nearby campus and a Zillow nearby-schools panel do not establish assignment. '
+                'Where district evidence allows, check zoned elementary, middle and high schools and '
+                'look up GreatSchools overall ratings separately. Prioritize strong school evidence, '
+                'price and investment value, and preserve the light-rail and Newport-specific preferences. '
+                + source + photos + '\nMarket limits: ' + json.dumps(bounds, ensure_ascii=False))
     if market.get('property_type') == 'duplex':
         bounds = {**DEFAULT_EXPANDED_LIMITS['nj'], **criteria.get('single_family', {}).get('nj', {})}
         return (f'Today {run_date}. Find active whole-building two-family properties in {market["scope"]}. '
