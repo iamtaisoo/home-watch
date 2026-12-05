@@ -25,8 +25,8 @@ class ExpandedMarketTests(unittest.TestCase):
         legacy=['Seattle Eastside single-family','South Bay single-family','Seattle/South Bay multifamily']
         jobs=weekly_markets(legacy,CRITERIA)
         self.assertEqual(jobs[:3],legacy)
-        self.assertEqual([p['id'] for p in jobs[3:]],['sea_south_eastside','ny_scarsdale','ny_north_shore','nj_bergen','nj_palisades_duplex','austin_metro','austin_north'])
-        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),10)
+        self.assertEqual([p['id'] for p in jobs[3:]],['sea_south_eastside','ny_scarsdale','ny_north_shore','nj_bergen','nj_palisades_duplex','austin_metro','austin_north','austin_westwood'])
+        self.assertEqual(len(weekly_markets(jobs,CRITERIA)),11)
 
     def test_seattle_discovery_searches_all_requested_areas_with_existing_criteria(self):
         market=next(row for row in CRITERIA['discovery_markets'] if row['id']=='sea_south_eastside')
@@ -52,7 +52,13 @@ class ExpandedMarketTests(unittest.TestCase):
 
     def test_austin_uses_living_not_lot_and_boundary_values(self):
         base={'region':'austin','address':'1 Main St, Austin, TX 78701','price_usd':1500000,'area':2500,'lot':10000}
+        self.assertFalse(can_recommend(base,CRITERIA))
+        base['school_context']={'assignment_verified':True,'assignments':{
+            'elementary':{'rating':8},'middle':{'rating':8},'high':{'rating':9}}}
         self.assertTrue(can_recommend(base,CRITERIA))
+        failed={**base,'school_context':{'assignment_verified':True,'assignments':{
+            'elementary':{'rating':10},'middle':{'rating':10},'high':{'rating':8}}}}
+        self.assertFalse(can_recommend(failed,CRITERIA))
         for patch in [{'area':2499},{'area':None},{'price_usd':1500001},{'price_usd':None}]:
             candidate={**base,**patch};self.assertFalse(can_recommend(candidate,CRITERIA))
         self.assertEqual(assess_candidate({**base,'area':None},CRITERIA)['classification'],'unverified')
@@ -85,7 +91,7 @@ class ExpandedMarketTests(unittest.TestCase):
             fetched=({'observations':[observation(source_url=other)]},{other}),criteria=CRITERIA)
         self.assertEqual(rows,[])
         rows,_,_,_=research_listings(None,[],[],'','2026-12-02',True,
-            fetched=({'observations':[observation()]},{URL,SCHOOL}),criteria=CRITERIA)
+            fetched=({'observations':[observation('ny','1 Main St, Scarsdale, NY 10583')]},{URL,SCHOOL}),criteria=CRITERIA)
         self.assertEqual(rows[0]['listing_url'],URL)
         self.assertEqual(public_feed(rows,'2026-12-02',[])['listings'][0]['listing_url'],URL)
 
@@ -94,9 +100,7 @@ class ExpandedMarketTests(unittest.TestCase):
         rows,_,_,_=research_listings(None,[],[],'','2026-12-02',True,
             fetched=({'observations':[row]},{URL,SCHOOL}),criteria=CRITERIA,
             market_profile=CRITERIA['discovery_markets'][-1])
-        self.assertIsNone(rows[0]['price_usd']);self.assertIsNone(rows[0]['area'])
-        self.assertFalse(rows[0]['criteria_check']['numeric_limits_passed'])
-        self.assertFalse(can_recommend(rows[0],CRITERIA))
+        self.assertFalse(rows)
 
     def test_school_context_requires_retrieved_source_and_never_confirms_assignment(self):
         rows,_,_=apply_observations([], [observation()], {URL}, '2026-12-02',True,True)
@@ -116,12 +120,45 @@ class ExpandedMarketTests(unittest.TestCase):
         self.assertEqual(rows[0]['status'],'pending');self.assertFalse(can_recommend({**rows[0],'area':None},CRITERIA))
 
     def test_austin_prompt_has_explicit_limits_no_bay_expansion_exception(self):
-        task=discovery_task(CRITERIA['discovery_markets'][-2],CRITERIA,'2026-12-02')
+        task=discovery_task(CRITERIA['discovery_markets'][-3],CRITERIA,'2026-12-02')
         self.assertIn('region=austin',task);self.assertIn('2500',task);self.assertIn('1500000',task);self.assertIn('Eanes ISD',task)
-        north=discovery_task(CRITERIA['discovery_markets'][-1],CRITERIA,'2026-12-02')
+        north=discovery_task(CRITERIA['discovery_markets'][-2],CRITERIA,'2026-12-02')
         self.assertIn('Cedar Park',north);self.assertIn('Round Rock',north)
         self.assertIn('No expansion or budget exceptions',task);self.assertNotIn('three_bedroom',task)
-        self.assertIn('attendance remains unverified',task)
+        self.assertIn('8, 8 and 9',task)
+        westwood=discovery_task(CRITERIA['discovery_markets'][-1],CRITERIA,'2026-12-04')
+        self.assertIn('zoned to Westwood High School',westwood)
+
+
+    def test_westwood_discovery_exports_only_address_verified_passing_schools(self):
+        from unittest.mock import patch
+        address='9200 Ashton Rdg, Austin, TX 78750'
+        district='https://www.roundrockisd.org/page/school-boundaries-and-maps'
+        ratings=[('elementary','Laurel Mountain Elementary School',10,'5887-Laurel-Mountain-Elementary-School'),
+                 ('middle','Canyon Vista Middle School',10,'5885-Canyon-Vista-Middle-School'),
+                 ('high','Westwood High School',9,'5884-Westwood-High-School')]
+        schools=[{'level':level,'name':name,'rating':score,'rating_evidence':f'{score}/10',
+                  'rating_url':f'https://www.greatschools.org/texas/austin/{slug}/'}
+                 for level,name,score,slug in ratings]
+        row=observation(address=address,school_district='Round Rock ISD',school_source_url=district,
+                        school_evidence='Laurel Mountain, Canyon Vista, Westwood',school_address=address,
+                        assigned_schools=schools)
+        sources={URL,district,*(s['rating_url'] for s in schools)}
+        westwood=CRITERIA['discovery_markets'][-1]
+        with patch('agent.austin_schools.westwood_boundary', return_value=True):
+            rows,_,errors,_=research_listings(None,[],[],'','2026-12-04',True,
+                fetched=({'observations':[row]},sources),criteria=CRITERIA,market_profile=westwood)
+        self.assertFalse(errors)
+        self.assertTrue(can_recommend(rows[0],CRITERIA))
+        context=public_feed(rows,'2026-12-04',[])['listings'][0]['school_context']
+        self.assertTrue(context['assignment_verified'])
+        self.assertEqual(context['assignments']['high']['rating'],9)
+        for changed in ({'school_address': '9201 Ashton Rdg, Austin, TX 78750'},
+                        {'assigned_schools': schools[:-1]+[{**schools[-1], 'rating':8, 'rating_evidence':'8/10'}]}):
+            with patch('agent.austin_schools.westwood_boundary',return_value=True):
+                rows,_,_,_=research_listings(None,[],[],'','2026-12-04',True,
+                    fetched=({'observations':[{**row,**changed}]},sources),criteria=CRITERIA,market_profile=westwood)
+                self.assertFalse(rows)
 
 class DuplexDiscoveryTests(unittest.TestCase):
     def test_only_whole_buildings_in_the_requested_towns_are_published(self):
@@ -159,7 +196,7 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
             config={'state_dir':str(state),'listings_path':str(state/'rows.json'),
                     'criteria_path':str(state/'criteria.json'),'public_repository':'/unused',
                     'site_url':'https://example.com','feed_readback_url':'https://example.com/main/feed.json',
-                    'markets':['Seattle existing scope'],'max_requests_per_run':8,'recipients':['test@example.com']}
+                    'markets':['Seattle existing scope'],'max_requests_per_run':9,'recipients':['test@example.com']}
             with patch('agent.run.today',return_value='2026-12-02'), \
                  patch('agent.run.Researcher') as researcher,patch('agent.run.publish'), \
                  patch('agent.run.subprocess.check_output',return_value='a'*40), \
@@ -168,14 +205,14 @@ class ExpandedWeeklyFlowTests(unittest.TestCase):
                 researcher.return_value.ask.return_value=({'observations':[],'coverage':['searched; no verified observations']},set())
                 result=run(config,'weekly')
                 tasks=[call.args[0] for call in researcher.return_value.ask.call_args_list]
-                self.assertEqual(result['markets_total'],8)
-                self.assertEqual(result['markets_completed'],8)
+                self.assertEqual(result['markets_total'],9)
+                self.assertEqual(result['markets_completed'],9)
                 self.assertTrue(any('Seattle existing scope' in t for t in tasks))
                 self.assertEqual(sum('region=sea' in t for t in tasks),1)
                 self.assertEqual(sum('region=ny' in t for t in tasks),2)
                 self.assertEqual(sum('region=nj' in t for t in tasks),2)
-                self.assertEqual(sum('region=austin' in t for t in tasks),2)
-                self.assertEqual(len(tasks),8)
+                self.assertEqual(sum('region=austin' in t for t in tasks),3)
+                self.assertEqual(len(tasks),9)
                 self.assertTrue(any('이월' in line for line in result['coverage']))
                 self.assertFalse(result['errors'])
 

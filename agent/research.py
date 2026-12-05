@@ -41,6 +41,10 @@ def schema(properties):
 STR = {'type': 'string'}
 NUM = {'type': ['number', 'null']}
 PHOTO_ITEMS = {'type': 'array', 'items': schema({'url': STR, 'caption': STR})}
+SCHOOL_ITEMS = {'type': 'array', 'items': schema({
+    'level': {'type': 'string', 'enum': ['elementary', 'middle', 'high']},
+    'name': STR, 'rating': NUM, 'rating_url': STR, 'rating_evidence': STR,
+})}
 OBSERVATION = schema({
     'address': STR, 'region': {'type': 'string', 'enum': list(REGIONS)},
     'status': {'type': 'string', 'enum': ['active', 'pending', 'sold', 'off_market', 'unknown']},
@@ -48,6 +52,7 @@ OBSERVATION = schema({
     'price_usd': NUM, 'price_evidence': STR, 'beds': NUM, 'baths': NUM, 'area': NUM,
     'lot': NUM, 'garage': NUM, 'property_evidence': STR, 'condition_note': STR,
     'school_district': STR, 'school_source_url': STR, 'school_evidence': STR,
+    'school_address': STR, 'assigned_schools': SCHOOL_ITEMS,
 })
 LISTING_SCHEMA = schema({'observations': {'type': 'array', 'items': OBSERVATION},
                          'coverage': {'type': 'array', 'items': STR}})
@@ -68,7 +73,7 @@ Unknown required fields remain null/empty. Lot is not living area. Total multifa
 unit beds. Lot size or ADU marketing text is not permit approval. Never invent photos, grades, school
 assignment, travel time, golf results, construction budget or expected investment return.
 For new properties use condition_note for sourced fixer/teardown/expansion remarks only. A status check
-alone does not verify prices; price changes need independent price_evidence. School district context needs a separately retrieved school_source_url and short school_evidence. A district name, listing nearby-school panel or area rating never proves exact attendance assignment. In status-only tasks leave school fields, photo_urls and duplex_evidence empty. In discovery, use duplex_evidence only for exact two-family whole-building searches. Return the required JSON.'''
+alone does not verify prices; price changes need independent price_evidence. School district context needs a separately retrieved school_source_url and short school_evidence. A district name, listing nearby-school panel or area rating never proves exact attendance assignment. Leave school_address and assigned_schools empty unless the discovery task requests exact assignment evidence. In status-only tasks leave school fields, photo_urls and duplex_evidence empty. In discovery, use duplex_evidence only for exact two-family whole-building searches. Return the required JSON.'''
 
 
 class Researcher:

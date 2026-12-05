@@ -75,6 +75,11 @@
       "min_price_usd": null,
       "max_price_usd": 1500000,
       "min_living_sqft": 2500,
+      "school_rating_minimums": {
+        "elementary": 8,
+        "middle": 8,
+        "high": 9
+      },
       "school_priority": true,
       "school_assignment_requires_district_verification": true,
       "scope": "Austin metropolitan area, Texas"
@@ -168,6 +173,13 @@
       "region": "austin",
       "label": "Austin · Cedar Park / Round Rock / Leander",
       "scope": "Cedar Park, Round Rock and Leander, Texas, and nearby neighborhoods in Leander ISD and Round Rock ISD; cover both Cedar Park and Round Rock, verify the named district and zoned campuses by address",
+      "enabled": true
+    },
+    {
+      "id": "austin_westwood",
+      "region": "austin",
+      "label": "Austin · Westwood High 배정권",
+      "scope": "Northwest Austin, including Balcones Village, Great Hills, Spicewood at Balcones and nearby streets in the Round Rock ISD Westwood High School attendance zone",
       "enabled": true
     }
   ],

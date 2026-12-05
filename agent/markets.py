@@ -6,7 +6,7 @@ from urllib.parse import quote, urlsplit
 DEFAULT_EXPANDED_LIMITS = {
     'ny': {'min_price_usd': 1000000, 'max_price_usd': 2500000},
     'nj': {'min_price_usd': 1000000, 'max_price_usd': 2000000, 'min_bedrooms': 4, 'min_bathrooms': 2},
-    'austin': {'max_price_usd': 1500000, 'min_living_sqft': 2500},
+    'austin': {'max_price_usd': 1500000, 'min_living_sqft': 2500, 'school_rating_minimums': {'elementary': 8, 'middle': 8, 'high': 9}},
 }
 REGIONS = ('sea', 'bay', 'mf', 'ny', 'nj', 'austin')
 REGION_STATES = {'sea': {'WA'}, 'bay': {'CA'}, 'mf': {'WA', 'CA'},
@@ -122,6 +122,21 @@ def discovery_task(market, criteria, run_date):
                 'duplex_evidence. Check current price and total bedrooms/bathrooms; there is no minimum sqft. '
                 + source + photos + '\nMarket limits: ' + json.dumps(bounds, ensure_ascii=False))
     bounds = criteria.get('single_family', {}).get(region, {})
+    if region == 'austin':
+        bounds = {**DEFAULT_EXPANDED_LIMITS['austin'], **bounds}
+        focus = ' Verify that the address is zoned to Westwood High School in Round Rock ISD.' if market.get('id') == 'austin_westwood' else ''
+        return (f'Today {run_date}. Search NEW active single-family Zillow listings in {market["scope"]}. '
+                'Use region=austin. Return up to five homes with asking price at most $1,500,000 and at least '
+                '2,500 sqft of interior living area. Require assigned public elementary, middle and high '
+                'school GreatSchools overall scores of at least 8, 8 and 9 respectively. '
+                'Use the exact street address in a district locator or match its point to all three official attendance boundaries. '
+                'Do not infer assignment from a ZIP code, nearby schools, a marketing description or a rating for a similarly named campus. '
+                'In school_address, copy the exact address checked. In school_source_url and school_evidence, cite '
+                'the district lookup result and quote the campus results. For each of the three assigned_schools, '
+                'provide level, full school name, the literal overall GreatSchools score in rating_evidence, '
+                'its numeric value, and its direct GreatSchools campus page. Omit candidates missing any evidence. '
+                'No expansion or budget exceptions. If no verified match, report the areas checked in coverage.'
+                + focus + source + photos + '\nMarket limits: ' + json.dumps(bounds, ensure_ascii=False))
     return (f'Today {run_date}. Search NEW active single-family listings only in {market["scope"]}. '
             f'Every result must have region={region}. Return at most 5 sourced candidates. ' + source + photos +
             'Rank school-district evidence before price/investment potential. Do not invent school '
@@ -177,11 +192,27 @@ def assess_candidate(record, criteria):
             missing.append(label + ' 수 미확인')
         elif value < minimum:
             failed.append(f'{label} {minimum:g}개 미달')
-    # The new requests specify school priority but no new numeric school cutoff.
-    # A listing/city rating can never establish exact attendance eligibility.
+    school_verified = False
+    if region == 'austin':
+        context = record.get('school_context') or {}
+        assignments = (context.get('assignments') or {}) if context.get('assignment_verified') is True else {}
+        if not assignments and record.get('schoolAudit'):
+            assignments = {
+                school['level']: {'rating': (school.get('rating') or {}).get('value')}
+                for school in record['schoolAudit'].get('schools', [])
+                if school.get('basis') in {'boundary', 'district'}
+            }
+        school_verified = True
+        for level, minimum in limits['school_rating_minimums'].items():
+            score = (assignments.get(level) or {}).get('rating')
+            if not positive_number(score) or score > 10:
+                missing.append(f'{level} 배정 학교·GreatSchools 평점')
+                school_verified = False
+            elif score < minimum:
+                failed.append(f'{level} GreatSchools {score:g}점 · 최소 {minimum}점')
     return {'classification': 'near_match' if failed else 'unverified' if missing else 'review_candidate',
             'numeric_limits_passed': not missing and not failed,
-            'missing': missing, 'failed': failed, 'school_assignment_verified': False,
+            'missing': missing, 'failed': failed, 'school_assignment_verified': school_verified,
             'scope_verified': False}
 
 

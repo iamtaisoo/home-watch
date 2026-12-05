@@ -16,6 +16,7 @@ from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
 from .mail import send_report
 from .markets import weekly_markets, market_label, discovery_task, nj_duplex_evidence, assess_candidate, can_recommend, listing_source_prompt, zillow_link, zillow_listing_url
+from .austin_schools import verified_context
 from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
 
 
@@ -125,13 +126,43 @@ def research_listings(researcher, records, batch, task, run_date, allow_new=Fals
         tracked_addresses = {normalized_address(x['address']) for x in records}
         inactive_discoveries = [o for o in observations if normalized_address(o.get('address', '')) not in tracked_addresses and o.get('status') != 'active']
         observations = [o for o in observations if normalized_address(o.get('address', '')) in tracked_addresses or o.get('status') == 'active']
+    school_contexts, austin_excluded = {}, []
+    if allow_new:
+        accepted = []
+        for observation in observations:
+            if observation.get('region') != 'austin':
+                accepted.append(observation)
+                continue
+            address = observation.get('address', '')
+            key = normalized_address(address)
+            focus = isinstance(market_profile, dict) and market_profile.get('id') == 'austin_westwood'
+            context = verified_context(observation, sources, run_date, westwood_only=focus)
+            candidate = {**observation, 'school_context': context}
+            url = observation.get('source_url', '')
+            if context and can_recommend(candidate, criteria or {}) and zillow_listing_url(url) and all(
+                    grounded(url, observation.get(field, ''), sources) for field in ('price_evidence', 'property_evidence')):
+                school_contexts[key] = context
+                accepted.append(observation)
+            elif key in tracked_addresses and observation.get('status') != 'active':
+                accepted.append(observation)
+            else:
+                austin_excluded.append({'address': address, 'reason': '오스틴 필수 학군·가격·실내면적 또는 출처 기준 미충족'})
+        observations = accepted
     updated, changes, errors = apply_observations(records, observations, sources, run_date,
                                                 allow_new=allow_new, price_updates=allow_new)
+    errors.extend(austin_excluded)
     errors.extend({'address':o.get('address',''),'reason':'Whole-property duplex type or NJ limits not verified'} for o in wrong_duplexes)
     errors.extend({'address': o.get('address', ''), 'reason': 'Observation region differs from requested market'} for o in wrong_regions)
     errors.extend({'address': o.get('address', ''), 'reason': 'New discovery is not verified active; excluded from new candidates'} for o in inactive_discoveries)
     if allow_new and criteria:
         for item in updated:
+            context = school_contexts.get(normalized_address(item['address']))
+            if context and item.get('status_checked_at') == run_date and not item.get('status_check_error'):
+                item['school_context'] = context
+                schools = context['assignments']
+                school_line = '🏫 ' + context['district'] + ' · ' + ' / '.join(
+                    f'{schools[level]["name"]} {schools[level]["rating"]}/10' for level in ('elementary', 'middle', 'high'))
+                item['line'] = [line for line in item.get('line', []) if not line.startswith('🏫')] + [school_line]
             assessment = assess_candidate(item, criteria)
             if assessment is not None:
                 item['criteria_check'] = assessment
@@ -301,6 +332,7 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
     changes = status_changes + changes
     coverage = status_coverage + coverage
     ranked = []
+    austin_ranked = []
     publication = '미반영'
     try:
         if not any(x.get('status_checked_at') == run_date for x in records):
@@ -331,12 +363,22 @@ def run_locked(config, mode, state, run_date, run_id=None, recheck_all=False):
         publication = '사이트·공개 피드 반영 확인 완료'
         valid_ids = {x['id'] for x in records if not x.get('status_check_error') and x.get('status_checked_at') == run_date
                      and (criteria.get('listing_source') != 'zillow' or zillow_listing_url(x.get('status_source_url')))}
-        ranked = [x for x in live['listings'] if x.get('status') == 'active' and x['id'] in valid_ids and can_recommend(x, criteria)][:3]
+        qualified = [x for x in live['listings'] if x.get('status') == 'active' and x['id'] in valid_ids and can_recommend(x, criteria)]
+        ranked = qualified[:3]
+        austin_ranked = [x for x in qualified if x.get('region') == 'austin'][:5]
     except Exception as e:
         errors.append({'reason': 'Publication/readback incomplete: ' + type(e).__name__ +
                        (f' HTTP {e.code}' if isinstance(e, urllib.error.HTTPError) else '')})
         publication += ' · 사이트 반영 검증 미완료'
     report = render_report(config, records, changes, errors, coverage, briefs, run_date, publication)
+    if mode == 'weekly':
+        report += '\n오스틴 · GreatSchools 초·중·고 8·8·9 이상 · $150만 이하 · 실내 2,500 sqft 이상\n'
+        for row in austin_ranked:
+            schools = (row.get('schoolAudit') or {}).get('schools', [])
+            detail = ' / '.join(f'{s["name"]} {s["rating"]["value"]}/10' for s in schools if s.get('rating'))
+            report += f'- {row["address"]} · ${row["price_usd"]:,.0f} · {row["area"]:,.0f} sqft · {detail}\n{row["url"]}\n'
+        if not austin_ranked:
+            report += '이번 실행에서 모든 조건을 확인한 판매 중 후보가 없습니다.\n'
     summary_report = report
     if ranked:
         report += '\n현재 추천 우선 후보 (학군·가격 기준 · 완전한 조건 충족 확정 아님)\n'

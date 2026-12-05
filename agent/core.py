@@ -142,7 +142,8 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
             x['details'] = address + ' ' + x['specs_text']
             if o.get('condition_note'):
                 x['cond'] = [o['condition_note'] + ' (매물 설명 기반 · 인허가 미확인)']
-        if allow_new and x.get('origin') == 'agent' and o.get('school_district') and grounded(o.get('school_source_url', ''), o.get('school_evidence', ''), sources):
+        if (allow_new and x.get('origin') == 'agent' and not x.get('school_context', {}).get('assignment_verified')
+                and o.get('school_district') and grounded(o.get('school_source_url', ''), o.get('school_evidence', ''), sources)):
             x['school_context'] = {'district': o['school_district'], 'source_url': o['school_source_url'],
                 'evidence': o['school_evidence'][:240], 'checked_at': date, 'assignment_verified': False}
             school_line = '🏫 학군 참고: ' + o['school_district'] + ' · 배정·점수 미확정'
