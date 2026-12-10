@@ -2,6 +2,7 @@
 import hashlib
 import ipaddress
 import json
+import math
 import os
 import re
 import tempfile
@@ -92,7 +93,14 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
                 x.update(last_status_attempt_at=date, status_check_error=reason)
             errors.append({'address': address, 'reason': reason})
             continue
+        price = o.get('price_usd')
+        verified_price = (price_updates and isinstance(price, (int, float)) and not isinstance(price, bool)
+                          and math.isfinite(price) and price > 0 and grounded(
+                              o['source_url'], o.get('price_evidence', ''), sources))
         if x is None:
+            if price_updates and o['status'] == 'active' and not verified_price:
+                errors.append({'address': address, 'reason': 'New active listing has no verified asking price'})
+                continue
             if o.get('region') not in REGIONS or (o.get('region') in {'ny', 'nj', 'austin'} and not address_in_region(address, o.get('region'))):
                 errors.append({'address': address, 'reason': 'Invalid region'})
                 continue
@@ -122,9 +130,7 @@ def apply_observations(records, observations, sources, date, allow_new=False, pr
             verified_photos = photo_context(o, sources, date, normalized_address)
             if verified_photos:
                 x['photo_context'] = verified_photos
-        price = o.get('price_usd')
-        if price_updates and isinstance(price, (int, float)) and not isinstance(price, bool) and price > 0 and grounded(
-                o['source_url'], o.get('price_evidence', ''), sources):
+        if verified_price:
             prior = x.get('price_usd')
             if prior != price:
                 changes.append({'id': x['id'], 'address': address, 'kind': 'price', 'before': prior, 'after': price})
