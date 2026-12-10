@@ -53,6 +53,18 @@ are billed by the API provider, separately from the VPS. The runner bounds reque
 counts/output/tool calls and records token usage; this is not a guaranteed dollar
 spend cap. Review your provider's billing settings and actual first-run usage.
 
+## Publication checks
+
+The daily and weekly runs validate the proposed feed against the current public
+snapshot before staging or pushing it. A refresh cannot remove a tracked record,
+erase a known price, regress a confirmation date, or drop existing photos, school
+evidence or coordinates. A newly discovered active listing stays out of the feed
+until its asking price has evidence. Legacy records with unknown values remain
+visible while those fields are independently investigated.
+
+The pull request checks run the same Python regression suite without credentials.
+The regular research and publication jobs remain on Lightsail.
+
 ## Shared server
 
 Install under `/opt/home-watch`, keep private configuration under `/etc/home-watch`

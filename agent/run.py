@@ -15,6 +15,7 @@ from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 from .core import apply_observations, atomic_json, grounded, public_feed, today
 from .mail import send_report
+from .feed_quality import validate_public_feed
 from .markets import weekly_markets, market_label, discovery_task, nj_duplex_evidence, assess_candidate, can_recommend, listing_source_prompt, zillow_link, zillow_listing_url
 from .austin_schools import verified_context
 from .research import BRIEF_SCHEMA, LISTING_SCHEMA, Researcher
@@ -62,7 +63,11 @@ def publish(config, records, run_date, coverage):
     repo = Path(config['public_repository'])
     relative = 'data/feed.json'
     subprocess.run(['git', '-C', str(repo), 'pull', '--ff-only', 'origin', 'main'], check=True)
-    atomic_json(repo / relative, public_feed(records, run_date, coverage))
+    published_path = repo / relative
+    next_feed = public_feed(records, run_date, coverage)
+    previous_feed = load(published_path) if published_path.exists() else {'listings': []}
+    validate_public_feed(previous_feed, next_feed)
+    atomic_json(published_path, next_feed)
     subprocess.run(['git', '-C', str(repo), 'add', '--', relative], check=True)
     diff = subprocess.run(['git', '-C', str(repo), 'diff', '--cached', '--quiet', '--', relative])
     if diff.returncode == 1:
