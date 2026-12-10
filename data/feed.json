@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "listings": [
     {
       "id": "zillow:49037370",
@@ -34,7 +34,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.zillow.com/homedetails/25917-NE-25th-St-Redmond-WA-98053/48658891_zpid/",
       "status_evidence": "Active; $1,399,900",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/25917-NE-25th-St-Redmond-WA-98053/48658891_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -56,12 +56,11 @@
       "price_usd": 1850000,
       "status": "active",
       "price_text": "$1,850,000",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/21037-NE-15th-St-Sammamish-WA-98074/450084740_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/21037-NE-15th-St-Sammamish-WA-98074/450084740_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/21037-NE-15th-St-Sammamish-WA-98074/450084740_zpid/"
     },
     {
       "id": "zillow:49094618",
@@ -84,7 +83,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/2521-227th-Pl-NE-Sammamish-WA-98074/49040074_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/2521-227th-Pl-NE-Sammamish-WA-98074/49040074_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -130,12 +129,11 @@
       "price_usd": 1570000,
       "status": "off_market",
       "price_text": "11월 22일 투어 당시 $1,570,000 · Zestimate $1,501,100",
-      "last_status_attempt_at": "2026-12-09",
-      "status_checked_at": "2026-12-07",
+      "last_status_attempt_at": "2026-12-10",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/5807-142nd-Pl-SE-Bellevue-WA-98006/48814976_zpid/",
-      "status_evidence": "Off market",
-      "listing_url": "https://www.zillow.com/homedetails/5807-142nd-Pl-SE-Bellevue-WA-98006/48814976_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_evidence": "Off market.",
+      "listing_url": "https://www.zillow.com/homedetails/5807-142nd-Pl-SE-Bellevue-WA-98006/48814976_zpid/"
     },
     {
       "id": "zillow:49113601",
@@ -155,12 +153,11 @@
       "price_usd": 1470000,
       "status": "active",
       "price_text": "$1,470,000",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/21229-NE-14th-Pl-Sammamish-WA-98074/48881199_zpid/",
-      "status_evidence": "Active Price cut: $25K (11/26) $1,470,000.",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/21229-NE-14th-Pl-Sammamish-WA-98074/48881199_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_evidence": "Active Price cut: $25K (12/8) $1,445,000 4 beds 3 baths 2,590 sqft",
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/21229-NE-14th-Pl-Sammamish-WA-98074/48881199_zpid/"
     },
     {
       "id": "zillow:48814767",
@@ -171,9 +168,9 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/",
       "status_evidence": "Active • $2,690,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/",
-      "status_check_error": "Zillow page indicates off-market / not displayed as for sale; no active listing price available."
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:48813285",
@@ -205,12 +202,11 @@
       "price_usd": 2465000,
       "status": "active",
       "price_text": "$2,465,000",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/4360-Somerset-Blvd-SE-Bellevue-WA-98006/49061927_zpid/",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/4360-Somerset-Blvd-SE-Bellevue-WA-98006/49061927_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_evidence": "Active. $2,465,000.",
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/4360-Somerset-Blvd-SE-Bellevue-WA-98006/49061927_zpid/"
     },
     {
       "id": "zillow:48940189",
@@ -221,7 +217,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/3621-81st-Ave-SE-Mercer-Island-WA-98040/48940189_zpid/",
       "status_evidence": "\"Off market\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/3621-81st-Ave-SE-Mercer-Island-WA-98040/48940189_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -246,7 +242,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/5537-163rd-Ct-NE-Redmond-WA-98052/96689716_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/5537-163rd-Ct-NE-Redmond-WA-98052/96689716_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -259,7 +255,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/4935-116th-Pl-SE-Bellevue-WA-98006/48978802_zpid/",
       "status_evidence": "Active Price cut: $27K (10/1) $1,748,000.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/4935-116th-Pl-SE-Bellevue-WA-98006/48978802_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -284,7 +280,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/3718-130th-Ave-NE-Bellevue-WA-98005/48752915_zpid/",
       "status_evidence": "Active • $1,990,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/3718-130th-Ave-NE-Bellevue-WA-98005/48752915_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -297,7 +293,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/901-129th-Pl-NE-Bellevue-WA-98005/2068053778_zpid/",
       "status_evidence": "Active. $1,700,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/901-129th-Pl-NE-Bellevue-WA-98005/2068053778_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -322,7 +318,7 @@
       "status_checked_at": "2026-12-05",
       "status_source_url": "https://www.zillow.com/homedetails/11022-SE-61st-Pl-Bellevue-WA-98006/80109986_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/11022-SE-61st-Pl-Bellevue-WA-98006/80109986_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -335,7 +331,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/3493-Alma-Village-Cir-Palo-Alto-CA-94306/122246636_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/3493-Alma-Village-Cir-Palo-Alto-CA-94306/122246636_zpid/",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/3493-Alma-Village-Cir-Palo-Alto-CA-94306/122246636_zpid/",
@@ -346,7 +342,8 @@
           "https://photos.zillowstatic.com/fp/34abbbddd307cf05b10c1d9d8c32c79a-cc_ft_576.jpg"
         ],
         "checked_at": "2026-12-04"
-      }
+      },
+      "status_check_error": "Zillow property page shows current status text 'For sale'."
     },
     {
       "id": "zillow:19501904",
@@ -354,12 +351,11 @@
       "price_usd": 2650000,
       "status": "pending",
       "price_text": "$2,650,000 판매 중",
-      "status_checked_at": "2026-12-06",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/2931-Kipling-St-Palo-Alto-CA-94306/19501904_zpid/",
       "status_evidence": "Pending",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/2931-Kipling-St-Palo-Alto-CA-94306/19501904_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/2931-Kipling-St-Palo-Alto-CA-94306/19501904_zpid/"
     },
     {
       "id": "zillow:19506243",
@@ -382,7 +378,7 @@
       "status_checked_at": "2026-12-06",
       "status_source_url": "https://www.zillow.com/homedetails/2310-Friars-Ln-Los-Altos-CA-94024/19631687_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.redfin.com/CA/Los-Altos/2310-Friars-Ln-94024/home/781479",
       "listing_url": "https://www.zillow.com/homedetails/2310-Friars-Ln-Los-Altos-CA-94024/19631687_zpid/",
@@ -397,7 +393,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/24-Bay-Tree-Ln-Los-Altos-CA-94022/19528159_zpid/",
       "status_evidence": "This property is not currently displayed as for sale or rent on Zillow.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/24-Bay-Tree-Ln-Los-Altos-CA-94022/19528159_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -436,7 +432,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/11167-Linda-Vista-Dr-Cupertino-CA-95014/19633572_zpid/",
       "status_evidence": "Pending",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.mlslistings.com/Search/Result/cupertino/1?criteria=...",
       "listing_url": "https://www.zillow.com/homedetails/11167-Linda-Vista-Dr-Cupertino-CA-95014/19633572_zpid/",
@@ -448,14 +444,13 @@
       "price_usd": 1750000,
       "status": "off_market",
       "price_text": "$1,750,000",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/16505-Sanborn-Rd-Saratoga-CA-95070/19745261_zpid/",
       "status_evidence": "Off market",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/16505-Sanborn-Rd-Saratoga-CA-95070/19745261_zpid/",
       "price_checked_at": "2026-12-02",
-      "price_source_url": "https://www.zillow.com/homedetails/16505-Sanborn-Rd-Saratoga-CA-95070/19745261_zpid/",
-      "status_check_error": "Zillow property page was inaccessible via the requested URL when opened; unable to retrieve current Zillow evidence."
+      "price_source_url": "https://www.zillow.com/homedetails/16505-Sanborn-Rd-Saratoga-CA-95070/19745261_zpid/"
     },
     {
       "id": "zillow:19745262",
@@ -480,7 +475,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/14120-Alta-Vista-Ave-Saratoga-CA-95070/19658337_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/14120-Alta-Vista-Ave-Saratoga-CA-95070/19658337_zpid/",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/14120-Alta-Vista-Ave-Saratoga-CA-95070/19658337_zpid/",
@@ -515,7 +510,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/19975-Skyline-Blvd-Los-Gatos-CA-95033/299229794_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/19975-Skyline-Blvd-Los-Gatos-CA-95033/299229794_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -552,7 +547,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/1104-Lillick-Dr-Sunnyvale-CA-94087/19616453_zpid/",
       "status_evidence": "\"For sale\".",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1104-Lillick-Dr-Sunnyvale-CA-94087/19616453_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -565,7 +560,7 @@
       "status_checked_at": "2026-12-05",
       "status_source_url": "https://www.zillow.com/homedetails/348-Angel-Ave-Sunnyvale-CA-94086/19543759_zpid/",
       "status_evidence": "Price increase: $511K (11/6) $2,499,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -599,7 +594,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/918-San-Rafael-Ave-Mountain-View-CA-94043/465106133_zpid/",
       "status_evidence": "This property is not currently displayed as for sale or rent on Zillow.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/918-San-Rafael-Ave-Mountain-View-CA-94043/465106133_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -612,7 +607,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/1411-San-Ramon-Ave-Mountain-View-CA-94043/464594860_zpid/",
       "status_evidence": "$2,688,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1411-San-Ramon-Ave-Mountain-View-CA-94043/464594860_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -637,7 +632,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/920-Hazelwood-Ave-Campbell-CA-95008/19664344_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/920-Hazelwood-Ave-Campbell-CA-95008/19664344_zpid/",
       "listing_url": "https://www.zillow.com/homedetails/920-Hazelwood-Ave-Campbell-CA-95008/19664344_zpid/",
@@ -660,7 +655,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/1131-Shamrock-Dr-Campbell-CA-95008/19670687_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1131-Shamrock-Dr-Campbell-CA-95008/19670687_zpid/",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/1131-Shamrock-Dr-Campbell-CA-95008/19670687_zpid/",
@@ -737,7 +732,7 @@
       "status_checked_at": "2026-12-03",
       "status_source_url": "https://www.zillow.com/homedetails/620-Ardis-Ave-San-Jose-CA-95117/19605988_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/620-Ardis-Ave-San-Jose-CA-95117/19605988_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -750,7 +745,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/1417-Willowtree-Ct-San-Jose-CA-95118/19696314_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1417-Willowtree-Ct-San-Jose-CA-95118/19696314_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -782,14 +777,13 @@
       "id": "zillow:19819180",
       "address": "5950 Jacques Dr, San Jose, CA 95123",
       "price_usd": 1380525,
-      "status": "active",
+      "status": "pending",
       "price_text": "$1,380,525 판매 중",
-      "status_checked_at": "2026-12-04",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_evidence": "Under contract",
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/"
     },
     {
       "id": "zillow:19702637",
@@ -800,7 +794,7 @@
       "status_checked_at": "2026-12-06",
       "status_source_url": "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
       "status_evidence": "Pending",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -825,7 +819,7 @@
       "status_checked_at": "2026-12-05",
       "status_source_url": "https://www.zillow.com/homedetails/15720-Simoni-Dr-San-Jose-CA-95127/19783897_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/15720-Simoni-Dr-San-Jose-CA-95127/19783897_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -835,12 +829,11 @@
       "price_usd": 990000,
       "status": "active",
       "price_text": "$990,000 판매 중",
-      "status_checked_at": "2026-12-07",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/10831-Ridgeview-Way-San-Jose-CA-95127/19784064_zpid/",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/10831-Ridgeview-Way-San-Jose-CA-95127/19784064_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_evidence": "For sale\n$990,000",
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/10831-Ridgeview-Way-San-Jose-CA-95127/19784064_zpid/"
     },
     {
       "id": "zillow:19776454",
@@ -863,9 +856,9 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/220-Loreto-St-Mountain-View-CA-94041/153172788_zpid/",
       "status_evidence": "For sale\n$3,445,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/220-Loreto-St-Mountain-View-CA-94041/153172788_zpid/",
-      "status_check_error": "Zillow property page shows listed For sale."
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:2053275457",
@@ -888,11 +881,11 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/686-Reseda-Dr-Sunnyvale-CA-94087/153198955_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/686-Reseda-Dr-Sunnyvale-CA-94087/153198955_zpid/",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/686-Reseda-Dr-Sunnyvale-CA-94087/153198955_zpid/",
-      "status_check_error": "Zillow property page shows listed For sale."
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:153354197",
@@ -912,12 +905,11 @@
       "price_usd": 2250000,
       "status": "active",
       "price_text": "$2,250,000 판매 중",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/632-E-Olive-Ave-Sunnyvale-CA-94086/153206535_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/632-E-Olive-Ave-Sunnyvale-CA-94086/153206535_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/632-E-Olive-Ave-Sunnyvale-CA-94086/153206535_zpid/"
     },
     {
       "id": "zillow:153339188",
@@ -928,7 +920,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/1664-Whitwood-Ln-Campbell-CA-95008/153339188_zpid/",
       "status_evidence": "\"For sale\"; \"$2,300,000\".",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1664-Whitwood-Ln-Campbell-CA-95008/153339188_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -941,8 +933,9 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/2571-Alma-St-Palo-Alto-CA-94301/153158387_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/2571-Alma-St-Palo-Alto-CA-94301/153158387_zpid/"
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/2571-Alma-St-Palo-Alto-CA-94301/153158387_zpid/",
+      "status_check_error": "Zillow property page shows current status text 'For sale'."
     },
     {
       "id": "zillow:153341155",
@@ -989,7 +982,7 @@
       "status_checked_at": "2026-12-06",
       "status_source_url": "https://www.zillow.com/homedetails/607-Timberpine-Ave-Sunnyvale-CA-94086/153209654_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/607-Timberpine-Ave-Sunnyvale-CA-94086/153209654_zpid/",
       "status_check_error": "No unambiguous cited current-status evidence"
     },
@@ -999,12 +992,11 @@
       "price_usd": 2000000,
       "status": "off_market",
       "price_text": "$2,000,000 판매 중",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/2060-Kim-Louise-Dr-Campbell-CA-95008/19662466_zpid/",
-      "status_evidence": "\"Off market\".",
-      "last_status_attempt_at": "2026-12-09",
-      "listing_url": "https://www.zillow.com/homedetails/2060-Kim-Louise-Dr-Campbell-CA-95008/19662466_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "status_evidence": "Off market",
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/2060-Kim-Louise-Dr-Campbell-CA-95008/19662466_zpid/"
     },
     {
       "id": "zillow:466161001",
@@ -1027,7 +1019,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/5211-Phinney-Ave-N-Seattle-WA-98103/335587916_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/5211-Phinney-Ave-N-Seattle-WA-98103/335587916_zpid/",
       "listing_url": "https://www.zillow.com/homedetails/5211-Phinney-Ave-N-Seattle-WA-98103/335587916_zpid/",
@@ -1050,8 +1042,8 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Seattle/816-N-38th-St-98103/home/2078141",
       "status_evidence": "Jun 17, 2026  Listed (Active).",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지"
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence"
     },
     {
       "id": "zillow:2086925938",
@@ -1117,8 +1109,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md",
       "status_evidence": "4 Bd • 3 Ba • 1,700 sq ft • 6,400 sq ft lot.",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1162,7 +1154,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
       "status_evidence": "House for sale $2,498,000 * 4 bed * 2.5 bath * 2,608 sqft * 0.24 acre lot",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1172,7 +1164,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1216,7 +1208,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/15-Colleen-Way_Campbell_CA_95008_M18265-15290",
       "status_evidence": "Pending",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1270,7 +1262,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
       "status_evidence": "House for sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1280,7 +1272,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Campbell_CA/type-single-family-home",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1324,7 +1316,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.coldwellbankerhomes.com/ca/campbell/574-harrison-ave/pid_74116717/",
       "status_evidence": "\"574 Harrison Avenue, Campbell, CA 95008 (MLS# 426163260) is a Single Family property\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1334,7 +1326,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/95008/type-single-family-home/beds-2-5/baths-2-3",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -1380,7 +1372,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/1044-Audrey-Ave-Campbell-CA-95008/19665436_zpid/",
       "status_evidence": "Sold for $2,800,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1391,6 +1383,7 @@
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/1044-Audrey-Ave_Campbell_CA_95008_M14090-67156",
       "listing_url": "https://www.zillow.com/homedetails/1044-Audrey-Ave-Campbell-CA-95008/19665436_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1434,7 +1427,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/816-Pear-Ave-94087/home/880187",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1488,7 +1481,7 @@
       "status_checked_at": "2026-12-01",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/458-Pin-Oak-Dr-94086/home/743589",
       "status_evidence": "SOLD JUN 12, 2026",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1544,7 +1537,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/12317-35th-Ave-NE_Seattle_WA_98125_M27284-87596",
       "status_evidence": "Each unit has separate laundry, and the property includes seven off-street parking spaces.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1554,7 +1547,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/12317-35th-Ave-NE_Seattle_WA_98125_M27284-87596",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -1600,7 +1593,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/618-Tennyson-Ave_Palo-Alto_CA_94301_M23859-27531",
       "status_evidence": "Off Market",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1656,7 +1649,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1770-Fulton-St_Palo-Alto_CA_94303_M14078-08338",
       "status_evidence": "House for sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1713,7 +1706,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/699-Rosita-Ave-94024/home/1558807",
       "status_evidence": "this 4-bedroom Los Altos home occupies a sprawling lot of just under one-half acre",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1774,7 +1767,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Los-Altos_CA/show-newest-listings",
       "status_evidence": "35 Stuart Ct ... Pending $4,488,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -1826,8 +1819,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.aegishomesre.com/homes/ML82063818/7408-stanford-pl-cupertino-ca-95014/",
       "status_evidence": "Prime Cupertino location near top-rated Monta Vista High School (10/10), Sam H. Lawson Middle School (10/10).",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -1869,7 +1862,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/property/ml82062948/20582-murano-cir-cupertino-ca-95014/17981436",
       "status_evidence": "Set within a highly sought-after Cupertino school district... Kennedy Middle (9/10), and Monta Vista High (10/10).",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -1881,8 +1874,8 @@
       "url": "https://www.zillow.com/homedetails/20696-Hanford-Dr-Cupertino-CA-95014/19626231_zpid/",
       "price_usd": null,
       "price_text": "가격 미확인",
-      "specs_text": "beds: 4",
-      "details": "20696 Hanford Dr, Cupertino, CA 95014 beds: 4",
+      "specs_text": "beds: 4 · baths: 3 · area: 1987 · lot: 4994",
+      "details": "20696 Hanford Dr, Cupertino, CA 95014 beds: 4 · baths: 3 · area: 1987 · lot: 4994",
       "match": "unverified",
       "verified_at": null,
       "verification_url": null,
@@ -1897,10 +1890,10 @@
       ],
       "adu_tag": [],
       "beds": 4,
-      "baths": null,
-      "area": null,
-      "lot": null,
-      "garage": null,
+      "baths": 3,
+      "area": 1987,
+      "lot": 4994,
+      "garage": 1,
       "coordinates": null,
       "unknown_fields": [
         "학교 배정·평점",
@@ -1911,12 +1904,11 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "active",
-      "status_checked_at": "2026-12-07",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/20696-Hanford-Dr-Cupertino-CA-95014/19626231_zpid/",
-      "status_evidence": "PRE-SALE OPPORTUNITY! Discover this brand-new, single-story contemporary residence",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "$4,150,000",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/20696-Hanford-Dr-Cupertino-CA-95014/19626231_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -1958,7 +1950,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/22071-Hibiscus-Dr_Cupertino_CA_95014_M18387-54846",
       "status_evidence": "House for sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2003,7 +1995,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/3695-122nd-Ave-SE-Bellevue-WA-98006/129559684_zpid/",
       "status_evidence": "Active. $2,849,500",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2014,6 +2006,7 @@
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.zillow.com/homedetails/3695-122nd-Ave-SE-Bellevue-WA-98006/129559684_zpid/",
       "listing_url": "https://www.zillow.com/homedetails/3695-122nd-Ave-SE-Bellevue-WA-98006/129559684_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2059,7 +2052,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://permitbulletin.mercerisland.gov/public/ADU25-004/SUB1/5331%20forest%20ave%20se%20profile-maps.pdf",
       "status_evidence": "Site Address: 5331 Forest Ave SE",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2069,7 +2062,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://permitbulletin.mercerisland.gov/public/ADU25-004/SUB1/5331%20forest%20ave%20se%20profile-maps.pdf",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2113,8 +2106,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.youtube.com/watch?v=lEVnCj3Gz04",
       "status_evidence": "4 BED | 3.5 BATH | 8,238 SF LOT ... ✨NEW LISTING✨",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2158,7 +2151,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/2725-Fairbrook-Dr_Mountain-View_CA_94040_M22624-91357",
       "status_evidence": "Sold - Jul 2, 2026",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2168,7 +2161,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/2725-Fairbrook-Dr_Mountain-View_CA_94040_M22624-91357",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2212,7 +2205,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/693-Waltham-St-94040/home/1340279",
       "status_evidence": "SOLD OCT 21, 2026",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2264,7 +2257,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Mountain-View/730-Burgoyne-St-94043/home/612762",
       "status_evidence": "\"Convinient Mountain View 5bed/4bath like-new home! ... EAST FACING large corner lot bigger than average.\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2309,7 +2302,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/12866-Glen-Brae-Dr-95070/home/1838762",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2319,7 +2312,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.redfin.com/CA/Saratoga/12866-Glen-Brae-Dr-95070/home/1838762",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2361,8 +2354,8 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/12689-Cambridge-Dr-95070/home/1688717",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2404,8 +2397,8 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/14205-Squirrel-Hollow-Ln-95070/home/802064",
       "status_evidence": "4 beds 4.5 baths 3,200 sq ft ... 0.24 acre lot",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -2447,7 +2440,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/19175-Monte-Vista-Dr-95070/home/583473",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2490,7 +2483,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/19348-Athos-Pl-95070/home/996783",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2533,7 +2526,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/978-Candlewood-Dr-95014/home/1141302",
       "status_evidence": "Beds: 4 • Baths: 5.0 • Sq. Ft.: 2,909 • Lot Size: 9,000 square feet",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2576,7 +2569,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/10363-Byrne-Ave-95014/home/664422",
       "status_evidence": "5 bd • 4 ba • 3,387 sq ft • 7,200 sq ft Lot Size",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2619,7 +2612,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Cupertino/10351-Byrne-Ave-95014/home/782365",
       "status_evidence": "OFF MARKET",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2666,7 +2659,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
       "status_evidence": "\"Single Family Residence ... 4 Bd 3 Ba 2,276 Sq Ft ... 8,040 Sq Ft Lot\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2722,7 +2715,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
       "status_evidence": "\"MLS # ML82052797, 23758 Hutchinson Road ... 4 Bedrooms ... 3 Bathrooms ... 2,655 Sq Ft ... 21,214 Sq Ft Lot\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2776,7 +2769,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://25200lomaprietaave.isforsale.com/flyer/pdf.ashx?oid=4172393&ot=213&title=25200LomaPrietaAve.IsForSale.com",
       "status_evidence": "\"The 3,096 sq ft 4BD/3BA residence ...\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -2823,7 +2816,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.mlslistings.com/Search/Result/los-gatos/1?criteria=H4sIAAAAAAAACnWPwWrDMAyGX2XounjIie0kvpVulMFuzR5Ac-XWUJISK6Vl7N2HR3bYYUfp0_f_6BMy0xxO75nnPZ85SJrG1wN4rFZSBmAbbTCuU30kVMZGq7oYD8q1pjHaBmO1g19j4JuAh7cpP-xIpvwHDPcLg4dtkjtUIDONmX5KV_CxlP05ZUnjcS8kSwYPmyDpylBBmJmEn0nKbY21U9gqjQPW3jjfmKfGtj323SOiRyxJlOXlxmERLo_8p2i9Gl_fPMv_yBIBAABvSTrBBMONvw6LlrLPcHYJUsKpxQJrv1_GqehP-vniqg",
       "status_evidence": "\"MLS #: ML82050514 ... 5 Bd 5 Ba 4,945 Sq Ft ... 55,060 Sq Ft Lot\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2879,7 +2872,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.c21selectgroup.com/properties/Los%20Gatos-CA-real-estate/CRMLS-source/price-1000000.html",
       "status_evidence": "\"MLS # ML82053525 ... Bedrooms 3 ... Bathrooms 3 ... Area Sqft 3035 ... Lot Size 81,021\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2933,7 +2926,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://aegishomesre.com/homes/ML82063863/1500-e-campbell-ave-campbell-ca-95008/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-11-29",
@@ -2985,7 +2978,7 @@
       "status_checked_at": "2026-11-29",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/154-18th-Ave_Seattle_WA_98122_M27009-45835",
       "status_evidence": "all three townhouse-style residences also feature in-unit laundry, private outdoor spaces",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -3028,7 +3021,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1210-E-Pine-St_Seattle_WA_98122_M11727-75033",
       "status_evidence": "Multi-family home for sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -3069,7 +3062,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/170-Nelson-Rd-Scarsdale-NY-10583/33094636_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/170-Nelson-Rd-Scarsdale-NY-10583/33094636_zpid/",
       "origin": "agent",
@@ -3089,6 +3082,7 @@
         "scope_verified": false
       },
       "listing_url": "https://www.zillow.com/homedetails/170-Nelson-Rd-Scarsdale-NY-10583/33094636_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -3131,7 +3125,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/344-Sprain-Rd-Scarsdale-NY-10583/33034851_zpid/",
       "status_evidence": "Off market",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/344-Sprain-Rd-Scarsdale-NY-10583/33034851_zpid/",
       "origin": "agent",
@@ -3196,7 +3190,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.compass.com/homedetails/8-Embassy-Ct-Great-Neck-NY-11021/18IRAD_pid/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.compass.com/homedetails/8-Embassy-Ct-Great-Neck-NY-11021/18IRAD_pid/",
       "origin": "agent",
@@ -3214,7 +3208,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -3250,7 +3244,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.compass.com/homedetails/161-Engle-St-Tenafly-NJ-07670/14HA2O_pid/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.compass.com/homedetails/161-Engle-St-Tenafly-NJ-07670/14HA2O_pid/",
       "origin": "agent",
@@ -3270,7 +3264,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -3309,7 +3303,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.coldwellbankerhomes.com/ny/manhasset/162-old-mill-rd/pid_74721575/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.coldwellbankerhomes.com/ny/manhasset/162-old-mill-rd/pid_74721575/",
       "origin": "agent",
@@ -3327,7 +3321,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -3366,7 +3360,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.compass.com/homedetails/58-12-264th-St-Queens-NY-11362/20Z69E_pid/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.compass.com/homedetails/58-12-264th-St-Queens-NY-11362/20Z69E_pid/",
       "origin": "agent",
@@ -3423,7 +3417,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.coldwellbankerhomes.com/nj/river-edge/168-wayne-ave/pid_74696894/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.coldwellbankerhomes.com/nj/river-edge/168-wayne-ave/pid_74696894/",
       "origin": "agent",
@@ -3481,7 +3475,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/2706-Palomino-Dr-Austin-TX-78733/29348621_zpid/",
       "status_evidence": "Off market",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/2706-Palomino-Dr-Austin-TX-78733/29348621_zpid/",
       "origin": "agent",
@@ -3543,7 +3537,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/224-Hurst-Creek-Rd-Lakeway-TX-78734/29357844_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/224-Hurst-Creek-Rd-Lakeway-TX-78734/29357844_zpid/",
       "origin": "agent",
@@ -3566,6 +3560,7 @@
         "scope_verified": false
       },
       "listing_url": "https://www.zillow.com/homedetails/224-Hurst-Creek-Rd-Lakeway-TX-78734/29357844_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -3604,7 +3599,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.austinrealestate.com/listing/2469056-22303-honeycomb-lane-leander-tx-78641/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.austinrealestate.com/listing/2469056-22303-honeycomb-lane-leander-tx-78641/",
       "origin": "agent",
@@ -3665,7 +3660,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.austinrealestate.com/listing/3479284-8505-sea-ash-circle-round-rock-tx-78681/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.austinrealestate.com/listing/3479284-8505-sea-ash-circle-round-rock-tx-78681/",
       "origin": "agent",
@@ -3726,7 +3721,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.austinrealestate.com/listing/3086819-229-fireside-road-austin-tx-78737/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.austinrealestate.com/listing/3086819-229-fireside-road-austin-tx-78737/",
       "origin": "agent",
@@ -3787,7 +3782,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.austinrealestate.com/listing/5297445-11201-west-cave-boulevard-dripping-springs-tx-78620/",
       "status_evidence": "공개 중개사 페이지 Active 표기",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.austinrealestate.com/listing/5297445-11201-west-cave-boulevard-dripping-springs-tx-78620/",
       "origin": "agent",
@@ -3851,8 +3846,8 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Kirkland/10927-103rd-Ave-NE-98033/home/206166543",
       "status_evidence": "Crawled: today; Active ... Listing updated: Dec 1, 2026 at 05:01am",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -3891,11 +3886,11 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "active",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/WA/Kirkland/9513-132nd-Ave-NE-98033/home/199593749",
-      "status_evidence": "Crawled: today; Active ... Listing updated: Nov 16, 2026 at 08:02am",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_checked_at": "2026-12-10",
+      "status_source_url": "https://www.zillow.com/homedetails/9513-132nd-Ave-NE-Kirkland-WA-98033/458879146_zpid/",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-10",
+      "listing_url": "https://www.zillow.com/homedetails/9513-132nd-Ave-NE-Kirkland-WA-98033/458879146_zpid/",
       "note": [],
       "verdict": []
     },
@@ -3937,8 +3932,8 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Kirkland/5111-107th-Ln-NE-98033/home/199485320",
       "status_evidence": "Crawled: today; Active ... Listing updated: Nov 26, 2026 at 02:10pm",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -3980,7 +3975,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/2810-127th-Ave-NE-98005/home/508552",
       "status_evidence": "Crawled: yesterday; Active ... Listing updated: Nov 17, 2026 at 07:05pm",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4023,8 +4018,8 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Bellevue/16127-SE-44th-Way-98006/home/238656",
       "status_evidence": "Crawled: today; Active ... Listing updated: Nov 3, 2026 at 10:35am",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -4068,7 +4063,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.letmefindyouahome.com/listing-detail/1177992707/601-Joandra-CT-Los-Altos-CA",
       "status_evidence": "Main House | 5 Beds, 5.5 Baths,  +/− 4,131 SF | ADU 2 beds, 1 bath, +/− 800 sf",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4115,7 +4110,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/",
       "status_evidence": "Sold for $3,800,500",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4126,6 +4121,7 @@
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/",
       "listing_url": "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/",
+      "status_check_error": "Zillow 페이지 상단에 'Sold for $3,800,500'로 명시되어 있어 매각 완료(Sold)로 표기함.",
       "note": [],
       "verdict": []
     },
@@ -4169,7 +4165,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.uptownbrokers.com/homes-for-sale/CA/Los-Altos",
       "status_evidence": "Beds: 3  Baths: 3.00  Sq.Ft.: 3,360  Status: Active  Lot size: 0.25 Acres",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4223,7 +4219,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Los-Altos/495-Arboleda-Dr-94024/home/1273328",
       "status_evidence": "main home with 3 bed, 2 bath +/-1467 sq . ft. ... Set on a generous +/-10,472 sq. ft. lot",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4268,7 +4264,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Cupertino_CA/type-single-family-home",
       "status_evidence": "\"11008 Sycamore Dr Cupertino, CA 95014 $5,800,000 4 bed 3.5 bath 3,245 sqft 0.41 acre lot\".",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4322,7 +4318,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-search/Cupertino_CA/type-single-family-home",
       "status_evidence": "\"17599 Montebello Rd, Cupertino, CA 95014 House for sale $3,750,000 4 bed 3 bath 2,867 sqft 9.97 acre lot\".",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4332,7 +4328,7 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Cupertino_CA/type-single-family-home",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -4376,8 +4372,8 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/10417-Ann-Arbor-Ave_Cupertino_CA_95014_M18572-76019",
       "status_evidence": "\"Set on an expansive 10,000 square-foot lot ... exceptional canvas for building a custom residence\".",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "last_status_attempt_at": "2026-12-10",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -4421,7 +4417,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.c21selectgroup.com/properties/Saratoga-CA-real-estate/CRMLS-source/price-1000000.html",
       "status_evidence": "Price$2,850,000 · Bedrooms 4 · Area Sqft 1906 · Lot Size 9583",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4477,7 +4473,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Saratoga/15499-Bohlman-Rd-95070/home/1016825",
       "status_evidence": "Beds/Baths: 2 / 3 · Lot Size 1.46 acres · Sq Ft 1,576",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4531,7 +4527,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.realtor.com/realestateandhomes-detail/19743-Yuba-Ct_Saratoga_CA_95070_M28674-43922",
       "status_evidence": "$3,988,888 · 6 beds · 3 baths · 2,826 sqft · 0.52 acre",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4587,7 +4583,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Los-Gatos/26756-Adams-Rd-95033/home/2406977",
       "status_evidence": "For sale $2,250,000 • 5 bd • 4.5 ba • 3,798 sq ft.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4650,7 +4646,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/298-W-Duane-Ave-94085/home/1174764",
       "status_evidence": "5 bd • 4 ba • 2,447 sq ft\nLot size 5,825 sq ft\nListing updated: Sep 17, 2026",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4706,7 +4702,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/831-S-Wolfe-Rd-94086/home/1592553",
       "status_evidence": "5 beds • 3 baths • Lot Size 6,442 sq ft\nListing updated: Nov 30, 2026",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4760,7 +4756,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/WA/Shoreline/16747-3rd-Ave-NE-98155/home/85183",
       "status_evidence": "\"Well maintained 3-unit located in Shoreline ... Diverse mix of 3 bed (Unit A), 2 bed (Unit B) and 1 bed (Unit C).\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4807,7 +4803,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/neighborhood/496901/CA/Santa-Clara/Santa-Clara-West-Central/multi-family-homes-for-sale",
       "status_evidence": "\"Presenting 1210 Halford Avenue, a four-unit multifamily ... three two-bedroom, one-bath units and one oversized three-bedroom, two-bath residence.\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -4861,7 +4857,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/San-Jose/1281-Saratoga-Ave-95129/home/1793118",
       "status_evidence": "\"versatile unit mix featuring a spacious 3-bedroom, 2-bath owners unit, (2) 2-bedroom...\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4906,7 +4902,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/CA/Sunnyvale/426-Hawthorn-Ave-94086/home/1247357/",
       "status_evidence": "\"Outstanding unit mix - (1) 3+1, (1) 2+2, (2) 2+1, (1) 1+1.\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4951,7 +4947,7 @@
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://www.redfin.com/city/17675/CA/Santa-Clara/multi-family-homes-for-sale",
       "status_evidence": "\"1622 Pomeroy Avenue, an 8-unit multifamily asset ... features a spacious ground-floor 3-bedroom, 2-bathroom with primary ensuite.\"",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -4999,7 +4995,7 @@
       "status_checked_at": "2026-12-05",
       "status_source_url": "https://www.zillow.com/homedetails/280-Sprain-Rd-Scarsdale-NY-10583/33034688_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -5072,7 +5068,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/3-Baldwin-Ln-Scarsdale-NY-10583/62879232_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -5106,6 +5102,7 @@
         ],
         "checked_at": "2026-12-04"
       },
+      "status_check_error": "Zillow 페이지에 'For sale'로 표기되어 있어 현재 판매중(Active)으로 표기함.",
       "note": [],
       "verdict": []
     },
@@ -5152,7 +5149,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/42-Stratford-Rd-Scarsdale-NY-10583/33014682_zpid/",
       "status_evidence": "For sale\n$1,090,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-02",
@@ -5178,6 +5175,7 @@
         "scope_verified": false
       },
       "listing_url": "https://www.zillow.com/homedetails/42-Stratford-Rd-Scarsdale-NY-10583/33014682_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5213,10 +5211,10 @@
       "status_source_url": "https://www.zillow.com/homedetails/4-Marconi-St-Tenafly-NJ-07670/38041912_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/4-Marconi-St-Tenafly-NJ-07670/38041912_zpid/",
       "status": "active",
-      "status_checked_at": "2026-12-03",
+      "status_checked_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
-      "last_status_attempt_at": "2026-12-09",
-      "status_evidence": "\"For sale\"; \"$1,395,000\"",
+      "last_status_attempt_at": "2026-12-10",
+      "status_evidence": "For sale",
       "verified_at": "2026-12-02",
       "criteria_check": {
         "classification": "review_candidate",
@@ -5226,7 +5224,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5264,7 +5261,7 @@
       "status": "active",
       "status_checked_at": "2026-12-08",
       "price_checked_at": "2026-12-02",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_evidence": "For sale",
       "verified_at": "2026-12-02",
       "criteria_check": {
@@ -5314,9 +5311,9 @@
       "status_source_url": "https://www.zillow.com/homedetails/29-Richard-St-Tenafly-NJ-07670/38042150_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/29-Richard-St-Tenafly-NJ-07670/38042150_zpid/",
       "status": "off_market",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "price_checked_at": "2026-12-04",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_evidence": "Off market",
       "verified_at": "2026-12-02",
       "criteria_check": {
@@ -5382,10 +5379,10 @@
       "status_source_url": "https://www.zillow.com/homedetails/292-Wales-Ave-River-Edge-NJ-07661/38015003_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/292-Wales-Ave-River-Edge-NJ-07661/38015003_zpid/",
       "status": "active",
-      "status_checked_at": "2026-12-07",
+      "status_checked_at": "2026-12-10",
       "price_checked_at": "2026-12-04",
-      "last_status_attempt_at": "2026-12-09",
-      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-10",
+      "status_evidence": "For sale ... $1,399,000",
       "verified_at": "2026-12-02",
       "criteria_check": {
         "classification": "review_candidate",
@@ -5402,7 +5399,6 @@
         "checked_at": "2026-12-04",
         "assignment_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5446,7 +5442,7 @@
       "status_checked_at": "2026-12-06",
       "status_source_url": "https://www.zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
       "status_evidence": "Active.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
       "price_history": [
         {
@@ -5501,7 +5497,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/12311-87th-Ct-NE-Kirkland-WA-98034/48842657_zpid/",
       "status_evidence": "Sold",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/12311-87th-Ct-NE-Kirkland-WA-98034/48842657_zpid/",
       "price_history": [
         {
@@ -5512,6 +5508,7 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/12311-87th-Ct-NE-Kirkland-WA-98034/48842657_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5555,8 +5552,9 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/340-Palo-Alto-Ave-Palo-Alto-CA-94301/19495086_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/340-Palo-Alto-Ave-Palo-Alto-CA-94301/19495086_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5597,10 +5595,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "active",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/14434-Oak-St-Saratoga-CA-95070/464585816_zpid/",
-      "status_evidence": "For sale ... $2,988,000",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/14434-Oak-St-Saratoga-CA-95070/464585816_zpid/",
       "price_history": [
         {
@@ -5611,7 +5609,6 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/14434-Oak-St-Saratoga-CA-95070/464585816_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5658,7 +5655,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/3020-Three-Springs-Rd-San-Jose-CA-95140/19792348_zpid/",
       "status_evidence": "Sold for $2,000,000.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/3020-Three-Springs-Rd-San-Jose-CA-95140/19792348_zpid/",
       "price_history": [
         {
@@ -5722,7 +5719,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/6620-Carleton-Ave-S-Seattle-WA-98108/48822192_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/6620-Carleton-Ave-S-Seattle-WA-98108/48822192_zpid/",
       "price_history": [
         {
@@ -5733,6 +5730,7 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/6620-Carleton-Ave-S-Seattle-WA-98108/48822192_zpid/",
+      "status_check_error": "Zillow page could not be opened by the tool (access error). Status cannot be verified — returning unknown as instructed.",
       "note": [],
       "verdict": []
     },
@@ -5776,7 +5774,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/1241-Coronado-Dr-Sunnyvale-CA-94086/153177376_zpid/",
       "status_evidence": "Sold for $2,070,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1241-Coronado-Dr-Sunnyvale-CA-94086/153177376_zpid/",
       "price_history": [
         {
@@ -5787,6 +5785,7 @@
       ],
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/1241-Coronado-Dr-Sunnyvale-CA-94086/153177376_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5833,7 +5832,7 @@
       "status_checked_at": "2026-12-05",
       "status_source_url": "https://www.zillow.com/homedetails/11-Fraydun-Ln-Scarsdale-NY-10583/131514132_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/11-Fraydun-Ln-Scarsdale-NY-10583/131514132_zpid/",
       "price_history": [
         {
@@ -5911,7 +5910,7 @@
       "status_checked_at": "2026-12-06",
       "status_source_url": "https://www.zillow.com/homedetails/24-Cayuga-Rd-Scarsdale-NY-10583/62872887_zpid/",
       "status_evidence": "\"For sale\"; \"$4,950,000\".",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/24-Cayuga-Rd-Scarsdale-NY-10583/62872887_zpid/",
       "price_history": [
         {
@@ -5932,7 +5931,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Zillow property page was not accessible via the search tool (page open failed); skipped per instructions.",
       "note": [],
       "verdict": []
     },
@@ -5976,10 +5975,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/51-Bayview-Ave-Great-Neck-NY-11021/31066438_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/51-Bayview-Ave-Great-Neck-NY-11021/31066438_zpid/",
       "price_history": [
         {
@@ -6051,7 +6050,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/262-23-60th-Ave-Little-Neck-NY-11362/2056808845_zpid/",
       "status_evidence": "Sold for $1,170,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/262-23-60th-Ave-Little-Neck-NY-11362/2056808845_zpid/",
       "price_history": [
         {
@@ -6121,10 +6120,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "active",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
-      "status_evidence": "For sale\nPrice cut: $25K (11/22)\n$1,075,000",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
       "price_history": [
         {
@@ -6150,7 +6149,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6197,7 +6195,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/318-Beechwood-Rd-Ridgewood-NJ-07450/38010155_zpid/",
       "status_evidence": "Sold for $1,410,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/318-Beechwood-Rd-Ridgewood-NJ-07450/38010155_zpid/",
       "price_history": [
         {
@@ -6223,6 +6221,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6269,11 +6268,11 @@
       "status": "active",
       "status_source_url": "https://www.zillow.com/homedetails/178-Dally-Ct-Dripping-Springs-TX-78620/250406980_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/178-Dally-Ct-Dripping-Springs-TX-78620/250406980_zpid/",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "verified_at": "2026-12-02",
-      "status_evidence": "Active Price cut: $21K (12/2) $1,199,000",
+      "status_evidence": "Active Price cut: $21K (12/2).",
       "criteria_check": {
         "classification": "unverified",
         "numeric_limits_passed": false,
@@ -6286,7 +6285,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6333,11 +6331,11 @@
       "status": "active",
       "status_source_url": "https://www.zillow.com/homedetails/810-Crestone-Stream-Dr-Austin-TX-78738/119627396_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/810-Crestone-Stream-Dr-Austin-TX-78738/119627396_zpid/",
-      "status_checked_at": "2026-12-07",
+      "status_checked_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "verified_at": "2026-12-02",
-      "status_evidence": "Active",
+      "status_evidence": "Active. $1,149,000. Price cut: $26K (11/18).",
       "criteria_check": {
         "classification": "unverified",
         "numeric_limits_passed": false,
@@ -6350,7 +6348,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6394,12 +6391,12 @@
       "adu_tag": [],
       "listing_url": "https://www.zillow.com/homedetails/1100-Celtic-Cv-Round-Rock-TX-78681/64430204_zpid/",
       "url": "https://www.zillow.com/homedetails/1100-Celtic-Cv-Round-Rock-TX-78681/64430204_zpid/",
-      "status": "active",
+      "status": "pending",
       "status_source_url": "https://www.zillow.com/homedetails/1100-Celtic-Cv-Round-Rock-TX-78681/64430204_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/1100-Celtic-Cv-Round-Rock-TX-78681/64430204_zpid/",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "price_checked_at": "2026-12-02",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "verified_at": "2026-12-02",
       "status_evidence": "Active under contract",
       "criteria_check": {
@@ -6462,7 +6459,7 @@
       "price_source_url": "https://www.zillow.com/homedetails/1014-Bretton-Woods-Dr-Cedar-Park-TX-78613/80110061_zpid/",
       "status_checked_at": "2026-12-08",
       "price_checked_at": "2026-12-02",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "verified_at": "2026-12-02",
       "status_evidence": "Active Price cut: $14K (11/12) $579,000",
       "criteria_check": {
@@ -6520,10 +6517,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/4408-E-Mercer-Way-Mercer-Island-WA-98040/48806857_zpid/",
-      "status_evidence": "Active · $2,845,000 · 5 beds · 4 baths",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/4408-E-Mercer-Way-Mercer-Island-WA-98040/48806857_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/4408-E-Mercer-Way-Mercer-Island-WA-98040/48806857_zpid/",
@@ -6582,10 +6579,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "off_market",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/8337-E-Mercer-Way-Mercer-Island-WA-98040/48666096_zpid/",
-      "status_evidence": "Off market.",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "Off market",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/8337-E-Mercer-Way-Mercer-Island-WA-98040/48666096_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/8337-E-Mercer-Way-Mercer-Island-WA-98040/48666096_zpid/",
@@ -6604,7 +6601,6 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/8337-E-Mercer-Way-Mercer-Island-WA-98040/48666096_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6645,10 +6641,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/11321-165th-Ct-NE-Redmond-WA-98052/48794673_zpid/",
-      "status_evidence": "Active Price cut: $257K (11/6).",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "Active Price cut: $257K (11/6) $1,993,000 4 beds 3 baths 3,460 sqft",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/11321-165th-Ct-NE-Redmond-WA-98052/48794673_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/11321-165th-Ct-NE-Redmond-WA-98052/48794673_zpid/",
@@ -6707,10 +6703,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "pending",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/26345-NE-34th-St-Redmond-WA-98053/48795042_zpid/",
       "status_evidence": "Contingent",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/26345-NE-34th-St-Redmond-WA-98053/48795042_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/26345-NE-34th-St-Redmond-WA-98053/48795042_zpid/",
@@ -6768,10 +6764,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/208-107th-Pl-SE-Bellevue-WA-98004/48853168_zpid/",
-      "status_evidence": "Active\n$2,650,000",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/208-107th-Pl-SE-Bellevue-WA-98004/48853168_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/208-107th-Pl-SE-Bellevue-WA-98004/48853168_zpid/",
@@ -6790,7 +6786,6 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/208-107th-Pl-SE-Bellevue-WA-98004/48853168_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6837,7 +6832,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/10353-Miller-Ave-Cupertino-CA-95014/2062277437_zpid/",
       "status_evidence": "This property is not currently displayed as for sale or rent on Zillow.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/10353-Miller-Ave-Cupertino-CA-95014/2062277437_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/10353-Miller-Ave-Cupertino-CA-95014/2062277437_zpid/",
@@ -6863,6 +6858,7 @@
         "checked_at": "2026-12-04",
         "assignment_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -6909,7 +6905,7 @@
       "status_checked_at": "2026-12-05",
       "status_source_url": "https://www.zillow.com/homedetails/19752-Minocqua-Ct-Saratoga-CA-95070/19657794_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/19752-Minocqua-Ct-Saratoga-CA-95070/19657794_zpid/",
       "price_history": [
         {
@@ -6927,7 +6923,7 @@
         "checked_at": "2026-12-04",
         "assignment_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Zillow homedetails page was not accessible via the search tool; skipped per instructions.",
       "note": [],
       "verdict": []
     },
@@ -6976,7 +6972,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/18501-Aquino-Way-Saratoga-CA-95070/19657458_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/18501-Aquino-Way-Saratoga-CA-95070/19657458_zpid/",
       "price_history": [
         {
@@ -6994,6 +6990,7 @@
         "checked_at": "2026-12-04",
         "assignment_verified": false
       },
+      "status_check_error": "Zillow homedetails page not accessible / retrieval error.",
       "note": [],
       "verdict": []
     },
@@ -7034,10 +7031,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/6299-Scenic-Meadow-Ln-San-Jose-CA-95135/19797322_zpid/",
-      "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "For sale\n$2,625,000\n4 beds\n3 baths",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/6299-Scenic-Meadow-Ln-San-Jose-CA-95135/19797322_zpid/",
       "price_history": [
         {
@@ -7093,7 +7090,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
       "status_evidence": "Pending inspection",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
@@ -7112,6 +7109,7 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7154,10 +7152,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/9265-57th-Ave-S-Seattle-WA-98118/2070802596_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/9265-57th-Ave-S-Seattle-WA-98118/2070802596_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/9265-57th-Ave-S-Seattle-WA-98118/2070802596_zpid/",
@@ -7218,10 +7216,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-08",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "Active.",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
@@ -7240,7 +7238,6 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7286,7 +7283,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/1133-Carlsbad-Dr-San-Jose-CA-95118/153444091_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1133-Carlsbad-Dr-San-Jose-CA-95118/153444091_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/1133-Carlsbad-Dr-San-Jose-CA-95118/153444091_zpid/",
@@ -7305,7 +7302,7 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/1133-Carlsbad-Dr-San-Jose-CA-95118/153444091_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Zillow property page was not accessible when retrieved; cannot verify current listing status on Zillow.",
       "note": [],
       "verdict": []
     },
@@ -7349,10 +7346,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/17229-Rossignol-Cv-Austin-TX-78738/458234552_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/17229-Rossignol-Cv-Austin-TX-78738/458234552_zpid/",
       "price_history": [
         {
@@ -7428,7 +7425,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/15407A-Fitzhugh-Rd-Dripping-Springs-TX-78620/461625630_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/15407A-Fitzhugh-Rd-Dripping-Springs-TX-78620/461625630_zpid/",
       "price_history": [
         {
@@ -7458,6 +7455,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7501,10 +7499,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-07",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/251-Seth-Hvn-Dripping-Springs-TX-78620/125251441_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/251-Seth-Hvn-Dripping-Springs-TX-78620/125251441_zpid/",
       "price_history": [
         {
@@ -7534,7 +7532,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7583,7 +7580,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/298-Smoke-Tree-Cir-Dripping-Springs-TX-78620/336748815_zpid/",
       "status_evidence": "Active. Exemplary award- winning & top-ranking Dripping Springs ISD.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/298-Smoke-Tree-Cir-Dripping-Springs-TX-78620/336748815_zpid/",
       "price_history": [
         {
@@ -7613,7 +7610,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_check_error": "Zillow property page was not accessible when opened; skipped per instructions.",
       "note": [],
       "verdict": []
     },
@@ -7660,7 +7657,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/1211-Quail-Ridge-Dr-Dripping-Springs-TX-78620/28599720_zpid/",
       "status_evidence": "Off market",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1211-Quail-Ridge-Dr-Dripping-Springs-TX-78620/28599720_zpid/",
       "price_history": [
         {
@@ -7690,6 +7687,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7710,7 +7708,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/511-4th-St-Palisades-Park-NJ-07650/37987818_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "2가구 전체 · 침실 8 · 욕실 8 (Zillow 제원)",
       "details": "511 4th Street, Palisades Park, NJ 07650 · 2가구 전체 · 침실 8 · 욕실 8 (Zillow 제원) · 좌우로 나란한 2가구. 원문 설명은 각 가구 침실 4개·욕실 2.5개. Zillow 제원과 설명의 욕실 수가 달라 재확인 필요. 원형 상태로 리모델링 검토.",
       "match": "unverified",
@@ -7776,7 +7774,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/72-Brinkerhoff-Ter-Palisades-Park-NJ-07650/37987026_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 6 · baths: 5",
       "details": "72 Brinkerhoff Terrace, Palisades Park, NJ 07650 beds: 6 · baths: 5",
       "match": "unverified",
@@ -7842,7 +7840,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/538-4th-St-Palisades-Park-NJ-07650/37987894_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 6 · baths: 6",
       "details": "538 4th Street, Palisades Park, NJ 07650 beds: 6 · baths: 6",
       "match": "unverified",
@@ -7887,6 +7885,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7904,10 +7903,10 @@
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
       "status": "off_market",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/535-Hillside-Ave-Palisades-Park-NJ-07650/37987149_zpid/",
-      "status_evidence": "Off market",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "\"Off market\"",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 6 · baths: 5 · area: 4336",
       "details": "535 Hillside Avenue, Palisades Park, NJ 07650 beds: 6 · baths: 5 · area: 4336",
       "match": "unverified",
@@ -7972,7 +7971,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/479-Broad-Ave-Leonia-NJ-07605/37940886_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 7 · baths: 3",
       "details": "479 Broad Avenue, Leonia, NJ 07605 beds: 7 · baths: 3",
       "match": "unverified",
@@ -8037,7 +8036,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/796-Anderson-Ave-Cliffside-Park-NJ-07010/37862559_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 5 · baths: 3",
       "details": "796 Anderson Avenue, Cliffside Park, NJ 07010 beds: 5 · baths: 3",
       "match": "unverified",
@@ -8082,6 +8081,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -8099,7 +8099,7 @@
       "status_checked_at": "2026-12-07",
       "status_source_url": "https://www.zillow.com/homedetails/4551-135th-Ave-SE-Bellevue-WA-98006/49062490_zpid/",
       "status_evidence": "Active Price cut: $50K (10/15) $2,499,988",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 4 · baths: 3 · area: 3010 · lot: 0.32",
       "details": "4551 135th Avenue SE, Bellevue, WA 98006 beds: 4 · baths: 3 · area: 3010 · lot: 0.32",
       "match": "unverified",
@@ -8151,7 +8151,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/12406-SE-47th-St-Bellevue-WA-98006/48980387_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "specs_text": "beds: 6 · baths: 5 · area: 3430 · lot: 1.1",
       "details": "12406 SE 47th Street, Bellevue, WA 98006 beds: 6 · baths: 5 · area: 3430 · lot: 1.1",
       "match": "unverified",
@@ -8186,6 +8186,7 @@
           "https://photos.zillowstatic.com/fp/0154143fe4ffd4c92c15859634db58da-d_d.jpg"
         ]
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -8199,13 +8200,13 @@
       "price_text": "$2,400,000",
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
-      "status": "active",
-      "status_checked_at": "2026-12-04",
+      "status": "pending",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
-      "specs_text": "침실 5 · 욕실 5 · 실내 5,830 sqft",
-      "details": "14225 SE 87th Place, Newcastle, WA 98059 · Highlands at Newcastle · 2003년 건축 · 0.31 acres",
+      "status_evidence": "Pending inspection",
+      "last_status_attempt_at": "2026-12-10",
+      "specs_text": "beds: 5 · baths: 5 · area: 5830 · lot: 0.31",
+      "details": "14225 SE 87th Place, Newcastle, WA 98059 beds: 5 · baths: 5 · area: 5830 · lot: 0.31",
       "match": "unverified",
       "verified_at": "2026-12-04",
       "verification_url": "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
@@ -8222,7 +8223,7 @@
       "beds": 5,
       "baths": 5,
       "area": 5830,
-      "lot": 13504,
+      "lot": 0.31,
       "garage": null,
       "coordinates": {
         "lat": 47.5242831,
@@ -8238,7 +8239,6 @@
           "https://photos.zillowstatic.com/fp/1857f45934717744aab8bbfcf0659f6b-d_d.jpg"
         ]
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -8253,12 +8253,12 @@
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
       "status": "active",
-      "status_checked_at": "2026-12-04",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
-      "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
-      "specs_text": "침실 5 · 욕실 3 · 실내 5,189 sqft",
-      "details": "18530 SE 145th Street, Renton, WA 98059 · East Renton Highlands · 약 17.9 acres · 승마 시설 포함",
+      "status_evidence": "Active\n$2,599,950",
+      "last_status_attempt_at": "2026-12-10",
+      "specs_text": "beds: 5 · baths: 3 · area: 5189 · lot: 17.9",
+      "details": "18530 SE 145th Street, Renton, WA 98059 beds: 5 · baths: 3 · area: 5189 · lot: 17.9",
       "match": "unverified",
       "verified_at": "2026-12-04",
       "verification_url": "https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/",
@@ -8275,7 +8275,7 @@
       "beds": 5,
       "baths": 3,
       "area": 5189,
-      "lot": 779724,
+      "lot": 17.9,
       "garage": null,
       "coordinates": {
         "lat": 47.4726428,
@@ -8291,7 +8291,6 @@
           "https://photos.zillowstatic.com/fp/846c36fb9eaf6040ae5bda3d28bc6fd7-d_d.jpg"
         ]
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -8365,9 +8364,10 @@
         "school_assignment_verified": true,
         "scope_verified": false
       },
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/9200-Ashton-Rdg-Austin-TX-78750/29372323_zpid/",
       "status_evidence": "Active\n$750,000\n4 beds\n3 baths\n2,538 sqft",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -8408,7 +8408,7 @@
       },
       "property_type": "single_family",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "school_context": {
         "district": "Round Rock ISD",
         "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
@@ -8443,7 +8443,7 @@
       },
       "status_source_url": "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
       "status_evidence": "Active\nPrice cut: $31K (11/5)\n$799,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "note": [],
       "verdict": []
     },
@@ -8515,7 +8515,7 @@
         "school_assignment_verified": true,
         "scope_verified": false
       },
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/10805-Spicewood-Pkwy-Austin-TX-78750/29374363_zpid/",
       "status_evidence": "Active",
       "status_check_error": "No unambiguous cited current-status evidence",
@@ -8592,7 +8592,7 @@
       },
       "status_source_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
       "status_evidence": "Active\nPrice cut: $45K (11/10)\n$1,250,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
@@ -8632,7 +8632,7 @@
       },
       "property_type": "single_family",
       "status": "off_market",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "school_context": {
         "district": "Round Rock ISD",
         "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
@@ -8665,7 +8665,7 @@
         "school_assignment_verified": true,
         "scope_verified": false
       },
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/6623-Yaupon-Dr-Austin-TX-78759/29364567_zpid/",
       "status_evidence": "Off market",
       "note": [],
@@ -8739,9 +8739,10 @@
         "school_assignment_verified": true,
         "scope_verified": false
       },
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/9442-Spring-Hollow-Dr-Austin-TX-78750/29374110_zpid/",
       "status_evidence": "Active",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -8780,7 +8781,7 @@
       },
       "property_type": "single_family",
       "status": "active",
-      "status_checked_at": "2026-12-06",
+      "status_checked_at": "2026-12-10",
       "school_context": {
         "district": "Round Rock ISD",
         "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
@@ -8814,9 +8815,8 @@
         "scope_verified": false
       },
       "status_source_url": "https://www.zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
-      "status_evidence": "Active\n$1,450,000\n4 beds 4 baths 3,142 sqft.",
-      "last_status_attempt_at": "2026-12-09",
-      "status_check_error": "No unambiguous cited current-status evidence",
+      "status_evidence": "Active",
+      "last_status_attempt_at": "2026-12-10",
       "note": [],
       "verdict": []
     },
@@ -8890,7 +8890,7 @@
         "school_assignment_verified": true,
         "scope_verified": false
       },
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/6804-Rain-Creek-Pkwy-Austin-TX-78759/29366585_zpid/",
       "status_evidence": "Active $775,000 Price cut: $14K (11/20)",
       "status_check_error": "No unambiguous cited current-status evidence",
@@ -8965,9 +8965,10 @@
         "school_assignment_verified": true,
         "scope_verified": false
       },
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/7435-Fireoak-Dr-Austin-TX-78759/29368010_zpid/",
       "status_evidence": "Active. $940,000. 4 beds 2 baths 2,552 sqft.",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -9011,10 +9012,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
       "status_evidence": "Active",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/14805-Old-Redmond-Rd-Redmond-WA-98052/48707677_zpid/",
@@ -9082,7 +9083,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
       "status_evidence": "4 bds • 3 ba • 2,184 sqft",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
       "price_history": [
         {
@@ -9093,7 +9094,7 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/10-Darryl-Dr-Campbell-CA-95008/19612145_zpid/",
-      "status_check_error": "Provided Zillow URL redirected to a different property (1307 Poe Ln, San Jose). Per instructions, skipping because Zillow evidence does not match exact tracked address.",
+      "status_check_error": "Zillow URL redirected to a different address (1307 Poe Ln, San Jose). Zillow page content does not match exact requested address.",
       "note": [],
       "verdict": []
     },
@@ -9137,7 +9138,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
       "status_evidence": "\"For sale\"; \"$1,195,000\".",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/",
@@ -9200,7 +9201,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
@@ -9219,6 +9220,7 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/27255-Loma-Prieta-Way-Los-Gatos-CA-95033/16162392_zpid/",
+      "status_check_error": "Zillow homedetails page opened and shows listing status and price.",
       "note": [],
       "verdict": []
     },
@@ -9259,10 +9261,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "active",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
-      "status_evidence": "For sale\nPrice cut: $203K (10/16)\n$1,495,000",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "For sale",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
@@ -9281,7 +9283,6 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/26175-Pierce-Rd-Los-Gatos-CA-95033/16160836_zpid/",
-      "status_check_error": "Zillow page for this exact address could not be accessed with the tool (internal error).",
       "note": [],
       "verdict": []
     },
@@ -9320,10 +9321,10 @@
       "origin": "agent",
       "first_seen_at": "2026-12-04",
       "status": "sold",
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-10",
       "status_source_url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
-      "status_evidence": "Sold ... $985,000",
-      "last_status_attempt_at": "2026-12-09",
+      "status_evidence": "Sold\n$985,000",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
       "note": [],
       "verdict": []
@@ -9371,7 +9372,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/73-30-244th-St-Little-Neck-NY-11362/457239760_zpid/",
@@ -9405,6 +9406,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "요청한 정확한 번지표기 '73-30 244th Street'과 Zillow 페이지의 표기 '# 7330 244th Street'가 일치하지 않습니다. 정확한 번지 불일치로 상태를 확정할 수 없어 'unknown'으로 표기합니다.",
       "note": [],
       "verdict": []
     },
@@ -9451,7 +9453,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
       "status_evidence": "For sale",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
       "photo_context": {
         "source_url": "https://www.zillow.com/homedetails/240-53-66th-Ave-Little-Neck-NY-11362/2080683287_zpid/",
@@ -9529,8 +9531,9 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
       "status_evidence": "Sold",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -9574,7 +9577,7 @@
       "status_checked_at": "2026-12-08",
       "status_source_url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/",
       "status_evidence": "Sold $2,188,000",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/13610-Somerset-Ln-SE-Bellevue-WA-98006/49061999_zpid/",
       "price_history": [
         {
@@ -9629,7 +9632,7 @@
       "status_checked_at": "2026-12-04",
       "status_source_url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/",
       "status_evidence": "Custom-built home in coveted Lower Kennydale, just one block from Lake Washington.",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/1018-N-37th-St-Renton-WA-98056/96649209_zpid/",
       "price_history": [
         {
@@ -9687,7 +9690,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
       "status_evidence": "Off market",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
       "price_history": [
         {
@@ -9713,6 +9716,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -9759,7 +9763,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
       "status_evidence": "Under contract",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/64-Day-Ave-Tenafly-NJ-07670/38041720_zpid/",
       "price_history": [
         {
@@ -9785,6 +9789,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -9831,7 +9836,7 @@
       "status_checked_at": "2026-12-09",
       "status_source_url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
       "status_evidence": "Under contract",
-      "last_status_attempt_at": "2026-12-09",
+      "last_status_attempt_at": "2026-12-10",
       "listing_url": "https://www.zillow.com/homedetails/76-Engle-St-Tenafly-NJ-07670/38044873_zpid/",
       "price_history": [
         {
@@ -9857,90 +9862,111 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
+      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     }
   ],
   "coverage": [
+    "이번 실행 한도에 따라 매물 39건의 상태 확인은 다음 실행으로 이월했습니다.",
+    "zillow.com (access attempted but pages inaccessible via tool)",
+    "bay",
+    "Opened and cited the exact Zillow homedetails page specified for each address.",
+    "Left school assignment fields empty per status-only task instructions.",
+    "Photo URLs and duplex_evidence left empty per status-only task instructions.",
+    "zillow",
+    "https://www.zillow.com/homedetails/2238-236th-Ave-NE-Sammamish-WA-98074/119638247_zpid/",
+    "https://www.zillow.com/homedetails/25200-Loma-Prieta-Ave-Los-Gatos-CA-95033/124745127_zpid/",
+    "https://www.zillow.com/homedetails/1500-E-Campbell-Ave-Campbell-CA-95008/19593208_zpid/",
+    "bay",
+    "816 N 38th St, Seattle, WA 98103",
+    "26756 Adams Rd, Los Gatos, CA 95033",
+    "2725 Fairbrook Dr, Mountain View, CA 94040",
+    "zillow",
+    "bay",
+    "ny",
+    "bay",
+    "zillow",
+    "Opened each provided Zillow URL; used Zillow homedetails pages where available.",
+    "For 58-12 264th Street the provided Zillow URL returned a search/results page, not a specific homedetails page—per instructions that listing was skipped and set unknown with conflict.",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow",
+    "ny",
+    "bay",
+    "austin",
+    "zillow.com",
     "zillow.com",
     "sea",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "4331 136th Pl SE, Bellevue, WA 98006",
-    "4360 Somerset Blvd SE, Bellevue, WA 98006",
-    "3621 81st Ave SE, Mercer Island, WA 98040",
-    "zillow.com",
-    "Opened each exact Zillow homedetails page provided and used those pages as the source for status, price, and basic property details.",
-    "School fields and photo URLs left empty per status-only task instructions.",
-    "zillow",
-    "16500 Sanborn Rd, Saratoga, CA 95070",
-    "14120 Alta Vista Ave, Saratoga, CA 95070",
-    "19975 Skyline Blvd, Los Gatos, CA 95033",
     "bay",
-    "zillow.com",
-    "zillow",
-    "zillow.com",
-    "zillow",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "zillow",
-    "zillow",
-    "zillow",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "bay",
-    "zillow.com",
-    "zillow",
-    "zillow",
-    "zillow",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com (attempted access; pages inaccessible via tool)",
-    "Zillow pages opened for each exact address as requested.",
-    "https://www.zillow.com/homedetails/8505-Sea-Ash-Cir-Round-Rock-TX-78681/52831379_zpid/",
-    "https://www.zillow.com/homedetails/229-Fireside-Rd-Austin-TX-78737/347380576_zpid/",
-    "https://www.zillow.com/homedetails/11201-W-Cave-Blvd-Dripping-Springs-TX-78620/67385025_zpid/",
-    "zillow",
-    "sea",
-    "bay",
-    "zillow.com",
-    "zillow.com",
-    "zillow.com",
-    "zillow",
-    "Opened and cited each exact Zillow homedetails page provided by the user.",
-    "Status and short literal excerpts taken from each Zillow page (evidence fields).",
-    "zillow.com",
-    "zillow",
-    "zillow.com",
-    "zillow.com",
-    "https://www.zillow.com",
-    "https://www.zillow.com/homedetails/51-Bayview-Ave-Great-Neck-NY-11021/31066438_zpid/",
-    "https://www.zillow.com/homedetails/262-23-60th-Ave-Little-Neck-NY-11362/2056808845_zpid/",
-    "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
-    "zillow.com/homedetails (opened each provided URL)",
-    "zillow",
-    "zillow",
-    "1100 Celtic Cv, Round Rock, TX 78681",
-    "1014 Bretton Woods Dr, Cedar Park, TX 78613",
-    "8337 E Mercer Way, Mercer Island, WA 98040",
     "zillow",
     "zillow.com",
     "zillow.com",
     "zillow",
     "zillow",
-    "zillow",
-    "14805 Old Redmond Road, Redmond, WA 98052",
-    "10 Darryl Dr, Campbell, CA 95008",
-    "16855 Redwood Lodge Rd, Los Gatos, CA 95033",
+    "https://www.zillow.com/homedetails/14225-SE-87th-Pl-Newcastle-WA-98059/60972166_zpid/",
+    "https://www.zillow.com/homedetails/1104-Lillick-Dr-Sunnyvale-CA-94087/19616453_zpid/",
+    "https://www.zillow.com/homedetails/1417-Willowtree-Ct-San-Jose-CA-95118/19696314_zpid/",
+    "5950 Jacques Dr, San Jose, CA 95123",
+    "3718 130th Ave NE, Bellevue, WA 98005",
+    "280 Sprain Road, Scarsdale, NY 10583",
     "bay",
     "ny",
     "zillow.com",
+    "sea",
+    "ny",
+    "zillow.com/homedetails/7221-Ellaview-Ln-Austin-TX-78759/29366651_zpid/",
+    "zillow.com/homedetails/4856-167th-Ave-SE-Bellevue-WA-98006/48797953_zpid/",
+    "zillow.com/homedetails/607-Timberpine-Ave-Sunnyvale-CA-94086/153209654_zpid/",
+    "bay",
+    "zillow.com",
+    "20696 Hanford Dr, Cupertino, CA 95014",
+    "4551 135th Avenue SE, Bellevue, WA 98006",
+    "262-23 60th Ave, Little Neck, NY 11362",
+    "zillow.com/homedetails",
+    "zillow",
+    "zillow",
+    "zillow.com",
+    "zillow",
+    "zillow.com",
+    "zillow.com/homedetails for each exact address opened today (2026-12-10)",
+    "nj",
+    "sea",
+    "bay",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "21037 NE 15th St, Sammamish, WA 98074",
+    "1411 San Ramon Ave, Mountain View, CA 94043",
+    "918 San Rafael Ave, Mountain View, CA 94043",
+    "zillow",
+    "austin",
+    "nj",
+    "bay",
+    "nj",
+    "austin",
+    "sea",
+    "nj",
+    "sea",
+    "zillow.com",
+    "zillow.com",
+    "zillow.com",
+    "sea",
+    "bay",
+    "zillow",
+    "zillow.com",
+    "zillow.com/homedetails (opened each provided URL today)",
+    "sea",
+    "austin",
+    "zillow.com",
+    "ny",
+    "austin",
+    "nj",
+    "austin",
+    "ny",
     "zillow.com"
   ]
 }
