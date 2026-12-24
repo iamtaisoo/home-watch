@@ -382,10 +382,11 @@
       "price_text": "$1,600,000",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/3244-106th-Ave-SE-Bellevue-WA-98004/48794141_zpid/",
-      "status_evidence": "\"Active\"",
+      "status_evidence": "Active",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/3244-106th-Ave-SE-Bellevue-WA-98004/48794141_zpid/",
-      "status_check_error": "Zillow 페이지 제목에는 ‘3244 SE 106th Ave’로 표시되어, 요청 주소 ‘3244 106th Ave SE’와 방향 표기의 위치가 다릅니다. 정확히 같은 주소로 확인할 수 없어 상태와 호가를 제외했습니다. ([zillow.com](https://www.zillow.com/homedetails/3244-106th-Ave-SE-Bellevue-WA-98004/48794141_zpid/))"
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/3244-106th-Ave-SE-Bellevue-WA-98004/48794141_zpid/"
     },
     {
       "id": "zillow:80109986",
@@ -833,10 +834,9 @@
       "price_text": "$1,798,888 판매 중 (재등록)",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/4198-Hamilton-Park-Dr-San-Jose-CA-95130/19611791_zpid/",
-      "status_evidence": "Sold for",
+      "status_evidence": "Sold",
       "last_status_attempt_at": "2026-12-24",
-      "listing_url": "https://www.zillow.com/homedetails/4198-Hamilton-Park-Dr-San-Jose-CA-95130/19611791_zpid/",
-      "status_check_error": "Zillow 상세 페이지 상단의 매각 표시는 2026년 6월 15일 거래를 가리키지만, 같은 주소의 Zillow 매물 기록에는 그 이후인 2026년 9월 30일 재등록이 표시됩니다. 재등록 이후의 현재 상태를 확인할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/4198-Hamilton-Park-Dr-San-Jose-CA-95130/19611791_zpid/))"
+      "listing_url": "https://www.zillow.com/homedetails/4198-Hamilton-Park-Dr-San-Jose-CA-95130/19611791_zpid/"
     },
     {
       "id": "zillow:19605988",
@@ -902,13 +902,14 @@
       "address": "5950 Jacques Dr, San Jose, CA 95123",
       "price_usd": 1380525,
       "status": "pending",
-      "price_text": "$1,380,525 판매 중",
+      "price_text": "$1,380,525",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
       "status_evidence": "Under contract",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/",
-      "status_check_error": "Zillow의 현재 상태가 계약 진행 중이며, 같은 페이지 상단의 현재 호가를 기록했습니다."
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/5950-Jacques-Dr-San-Jose-CA-95123/19819180_zpid/"
     },
     {
       "id": "zillow:19702637",
@@ -918,10 +919,9 @@
       "price_text": "$1,500,000 판매 중",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
-      "status_evidence": "Sold",
+      "status_evidence": "Sold for",
       "last_status_attempt_at": "2026-12-24",
-      "listing_url": "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/",
-      "status_check_error": "Zillow 페이지 상단에 매각 완료로 표시되어 거래가는 기록하지 않았습니다."
+      "listing_url": "https://www.zillow.com/homedetails/988-Scotsglen-Ct-San-Jose-CA-95136/19702637_zpid/"
     },
     {
       "id": "zillow:19701738",
@@ -940,26 +940,28 @@
       "address": "15720 Simoni Dr, San Jose, CA 95127",
       "price_usd": 1499900,
       "status": "pending",
-      "price_text": "$1,499,900 판매 중",
+      "price_text": "$1,499,900",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/15720-Simoni-Dr-San-Jose-CA-95127/19783897_zpid/",
       "status_evidence": "Under contract",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/15720-Simoni-Dr-San-Jose-CA-95127/19783897_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/15720-Simoni-Dr-San-Jose-CA-95127/19783897_zpid/"
     },
     {
       "id": "zillow:19784064",
       "address": "10831 Ridgeview Way, San Jose, CA 95127",
       "price_usd": 990000,
       "status": "active",
-      "price_text": "$990,000 판매 중",
+      "price_text": "$990,000",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/10831-Ridgeview-Way-San-Jose-CA-95127/19784064_zpid/",
       "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/10831-Ridgeview-Way-San-Jose-CA-95127/19784064_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/10831-Ridgeview-Way-San-Jose-CA-95127/19784064_zpid/"
     },
     {
       "id": "zillow:19776454",
@@ -980,26 +982,35 @@
       "address": "220 Loreto St, Mountain View, CA 94041",
       "price_usd": 3445000,
       "status": "active",
-      "price_text": "$3,445,000 판매 중",
+      "price_text": "$3,445,000",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/220-Loreto-St-Mountain-View-CA-94041/153172788_zpid/",
       "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/220-Loreto-St-Mountain-View-CA-94041/153172788_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence"
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/220-Loreto-St-Mountain-View-CA-94041/153172788_zpid/"
     },
     {
       "id": "zillow:2053275457",
       "address": "2220 Shamrock Dr, Campbell, CA 95008",
-      "price_usd": 1775000,
+      "price_usd": 1695000,
       "status": "pending",
-      "price_text": "$1,775,000 판매 중",
+      "price_text": "$1,695,000",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/2220-Shamrock-Dr-Campbell-CA-95008/2053275457_zpid/",
       "status_evidence": "Under contract",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/2220-Shamrock-Dr-Campbell-CA-95008/2053275457_zpid/",
-      "status_check_error": "계약이 체결되었으나 거래가 완료되지 않은 상태로 분류했습니다."
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price_usd": 1695000,
+          "source_url": "https://www.zillow.com/homedetails/2220-Shamrock-Dr-Campbell-CA-95008/2053275457_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/2220-Shamrock-Dr-Campbell-CA-95008/2053275457_zpid/"
     },
     {
       "id": "zillow:153198955",
@@ -1257,7 +1268,7 @@
       "status_source_url": "https://www.mlslistings.com/Property/ML82052032/3920-park-blvd-palo-alto-ca-94306?view=md",
       "status_evidence": "4 Bd • 3 Ba • 1,700 sq ft • 6,400 sq ft lot.",
       "last_status_attempt_at": "2026-12-24",
-      "status_check_error": "Zillow의 해당 주소 페이지에는 2024년 거래 이력만 표시되고, 별도 중개사 페이지에는 2026년 매물 정보가 표시됩니다. Zillow에서 현재 판매 상태와 호가를 확인할 수 없어 미확인으로 처리했습니다. ([zillow.com](https://www.zillow.com/homedetails/3920-Park-Blvd-Palo-Alto-CA-94306/19503735_zpid/))",
+      "status_check_error": "Zillow에서 같은 주소의 신축 매물 카드가 연결되는 상세 페이지에는 과거 거래의 판매 완료 배너가 표시됩니다. 현재 상태와 호가를 확정할 수 없습니다. ([zillow.com](https://www.zillow.com/palo-alto-ca/new-homes/))",
       "note": [],
       "verdict": []
     },
@@ -1748,9 +1759,9 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "off_market",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.realtor.com/realestateandhomes-detail/618-Tennyson-Ave_Palo-Alto_CA_94301_M23859-27531",
-      "status_evidence": "Off Market",
+      "status_checked_at": "2026-12-24",
+      "status_source_url": "https://www.zillow.com/homedetails/618-Tennyson-Ave-Palo-Alto-CA-94301/19496240_zpid/",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
       "price_history": [
         {
@@ -1761,7 +1772,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/618-Tennyson-Ave_Palo-Alto_CA_94301_M23859-27531",
-      "status_check_error": "직접 연 Zillow 상세 페이지와 검색에 남아 있는 동일 주소의 Zillow 매매 리스팅이 일치하지 않아 현재 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/618-Tennyson-Ave-Palo-Alto-CA-94301/19496240_zpid/))",
+      "listing_url": "https://www.zillow.com/homedetails/618-Tennyson-Ave-Palo-Alto-CA-94301/19496240_zpid/",
       "note": [],
       "verdict": []
     },
@@ -1803,10 +1814,10 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.realtor.com/realestateandhomes-detail/1770-Fulton-St_Palo-Alto_CA_94303_M14078-08338",
-      "status_evidence": "House for sale",
+      "status": "off_market",
+      "status_checked_at": "2026-12-24",
+      "status_source_url": "https://www.zillow.com/homedetails/1770-Fulton-St-Palo-Alto-CA-94303/19469961_zpid/",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
       "price_history": [
         {
@@ -1817,7 +1828,7 @@
       ],
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-detail/1770-Fulton-St_Palo-Alto_CA_94303_M14078-08338",
-      "status_check_error": "직접 연 Zillow 상세 페이지는 매물 미등록으로 표시되지만, 동일 주소의 Zillow 검색 결과는 판매 중으로 표시되어 현재 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/1770-Fulton-St-Palo-Alto-CA-94303/19469961_zpid/))",
+      "listing_url": "https://www.zillow.com/homedetails/1770-Fulton-St-Palo-Alto-CA-94303/19469961_zpid/",
       "note": [],
       "verdict": []
     },
@@ -1936,7 +1947,6 @@
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://www.realtor.com/realestateandhomes-search/Los-Altos_CA/show-newest-listings",
       "listing_url": "https://www.zillow.com/homedetails/35-Stuart-Ct-Los-Altos-CA-94022/19525372_zpid/",
-      "status_check_error": "Zillow는 판매 중으로 표시하지만, 2026년 12월 22일 갱신된 중개사 MLS 자료는 거래 완료로 표시합니다. 상태가 상충해 현재 호가는 기록하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/35-Stuart-Ct-Los-Altos-CA-94022/19525372_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -2116,12 +2126,12 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.realtor.com/realestateandhomes-detail/22071-Hibiscus-Dr_Cupertino_CA_95014_M18387-54846",
-      "status_evidence": "House for sale",
+      "status": "sold",
+      "status_checked_at": "2026-12-24",
+      "status_source_url": "https://www.zillow.com/homedetails/22071-Hibiscus-Dr-Cupertino-CA-95014/19625022_zpid/",
+      "status_evidence": "Sold for",
       "last_status_attempt_at": "2026-12-24",
-      "status_check_error": "Zillow 상세 페이지 상단에는 과거 매각이 표시되지만, 동일 주소의 Zillow 검색 자료에는 그 이후인 2026년 9월 9일 매물 등록이 표시됩니다. 현재 상태와 호가는 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/22071-Hibiscus-Dr-Cupertino-CA-95014/19625022_zpid/))",
+      "listing_url": "https://www.zillow.com/homedetails/22071-Hibiscus-Dr-Cupertino-CA-95014/19625022_zpid/",
       "note": [],
       "verdict": []
     },
@@ -2238,7 +2248,6 @@
       "price_checked_at": "2026-11-29",
       "price_source_url": "https://permitbulletin.mercerisland.gov/public/ADU25-004/SUB1/5331%20forest%20ave%20se%20profile-maps.pdf",
       "listing_url": "https://www.zillow.com/homedetails/5331-Forest-Ave-SE-Mercer-Island-WA-98040/48839112_zpid/",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -2575,12 +2584,12 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-11-29",
-      "status": "active",
-      "status_checked_at": "2026-11-29",
-      "status_source_url": "https://www.redfin.com/CA/Saratoga/14205-Squirrel-Hollow-Ln-95070/home/802064",
-      "status_evidence": "4 beds 4.5 baths 3,200 sq ft ... 0.24 acre lot",
+      "status": "off_market",
+      "status_checked_at": "2026-12-24",
+      "status_source_url": "https://www.zillow.com/homedetails/14205-Squirrel-Hollow-Ln-Saratoga-CA-95070/19658289_zpid/",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
-      "status_check_error": "정확한 주소의 Zillow 상세 페이지를 열었으나, 약 1.7년 전에 수집된 사본만 확인되어 현재 매매 상태를 검증할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/14205-Squirrel-Hollow-Ln-Saratoga-CA-95070/19658289_zpid/))",
+      "listing_url": "https://www.zillow.com/homedetails/14205-Squirrel-Hollow-Ln-Saratoga-CA-95070/19658289_zpid/",
       "note": [],
       "verdict": []
     },
@@ -2662,11 +2671,11 @@
       "origin": "agent",
       "first_seen_at": "2026-11-29",
       "status": "off_market",
-      "status_checked_at": "2026-12-02",
-      "status_source_url": "https://www.redfin.com/CA/Saratoga/19348-Athos-Pl-95070/home/996783",
-      "status_evidence": "OFF MARKET",
+      "status_checked_at": "2026-12-24",
+      "status_source_url": "https://www.zillow.com/homedetails/19348-Athos-Pl-Saratoga-CA-95070/19655158_zpid/",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
+      "listing_url": "https://www.zillow.com/homedetails/19348-Athos-Pl-Saratoga-CA-95070/19655158_zpid/",
       "note": [],
       "verdict": []
     },
@@ -3353,7 +3362,7 @@
       },
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/344-Sprain-Rd-Scarsdale-NY-10583/33034851_zpid/",
-      "status_evidence": "\"This property is not currently displayed as for sale\"",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/344-Sprain-Rd-Scarsdale-NY-10583/33034851_zpid/",
@@ -3381,7 +3390,6 @@
         }
       ],
       "listing_url": "https://www.zillow.com/homedetails/344-Sprain-Rd-Scarsdale-NY-10583/33034851_zpid/",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -3503,7 +3511,7 @@
       "region": "ny",
       "url": "https://www.coldwellbankerhomes.com/ny/manhasset/162-old-mill-rd/pid_74721575/",
       "price_usd": 1975000,
-      "status": "off_market",
+      "status": "pending",
       "price_text": "$1,975,000",
       "specs_text": "4 침실 · 3.5 욕실 · 2,379 sqft",
       "details": "162 Old Mill Rd, Manhasset, NY 11030\n🏫 Manhasset Union Free School District (매물 표기 · 주소별 배정 미확인)\nUS$1,975,000 · 2,379 sqft · 중개사별 실내 면적 표기 차이 있음 (2,342 또는 2,379 sqft)",
@@ -3531,10 +3539,10 @@
       },
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/162-Old-Mill-Rd-Manhasset-NY-11030/31073835_zpid/",
-      "status_evidence": "\"This property is not currently displayed as for sale or rent on Zillow.\"",
+      "status_evidence": "Pending",
       "last_status_attempt_at": "2026-12-24",
-      "price_checked_at": "2026-12-02",
-      "price_source_url": "https://www.coldwellbankerhomes.com/ny/manhasset/162-old-mill-rd/pid_74721575/",
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/162-Old-Mill-Rd-Manhasset-NY-11030/31073835_zpid/",
       "origin": "agent",
       "school_context": {
         "district": "Manhasset Union Free School District",
@@ -3551,7 +3559,6 @@
         "scope_verified": false
       },
       "listing_url": "https://www.zillow.com/homedetails/162-Old-Mill-Rd-Manhasset-NY-11030/31073835_zpid/",
-      "status_check_error": "조회된 Zillow 페이지는 약 2주 전 수집본이므로 2026년 12월 24일 현재 매매 상태와 호가를 확인할 수 없습니다.",
       "note": [],
       "verdict": []
     },
@@ -4389,7 +4396,7 @@
       "status": "sold",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/",
-      "status_evidence": "Sold for $3,800,500",
+      "status_evidence": "Sold for",
       "last_status_attempt_at": "2026-12-24",
       "price_history": [
         {
@@ -4401,7 +4408,6 @@
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/",
       "listing_url": "https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/",
-      "status_check_error": "Zillow 매물 페이지 상단에 판매 완료로 표시됩니다.",
       "note": [],
       "verdict": []
     },
@@ -4456,7 +4462,7 @@
       "price_checked_at": "2026-12-02",
       "price_source_url": "https://www.uptownbrokers.com/homes-for-sale/CA/Los-Altos",
       "listing_url": "https://www.zillow.com/homedetails/1021-Alegre-Ave-Los-Altos-CA-94024/19533641_zpid/",
-      "status_check_error": "Zillow 매물 페이지 상단에 판매 완료로 표시됩니다.",
+      "status_check_error": "Zillow 상단 배너에 매각 완료로 표시되어 있으며, 현재 매도 호가는 확인되지 않습니다.",
       "note": [],
       "verdict": []
     },
@@ -4883,7 +4889,7 @@
         "checked_at": "2026-12-02",
         "assignment_verified": false
       },
-      "status_check_error": "리디렉션으로 열린 Zillow 페이지는 ‘Off market’, 검색 사본은 ‘For sale’로 표시했습니다. 상세 페이지 직접 재조회에도 오류가 발생해 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/26756-Adams-Rd-Los-Gatos-CA-95033/16162220_zpid/))",
+      "status_check_error": "직접 연 Zillow 페이지의 상단 배너는 ‘Off market’이지만, 동일 페이지의 검색 색인에는 ‘For sale’로 표시되어 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/26756-Adams-Rd-Los-Gatos-CA-95033/16162220_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -5360,7 +5366,7 @@
       "status": "pending",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/3-Baldwin-Ln-Scarsdale-NY-10583/62879232_zpid/",
-      "status_evidence": "\"Pending\"",
+      "status_evidence": "Pending",
       "last_status_attempt_at": "2026-12-24",
       "price_history": [
         {
@@ -5369,7 +5375,7 @@
           "source_url": "https://www.coldwellbanker.com/ny/scarsdale/3-baldwin-ln/lid-P00800000HBLIAOkspCif7kjkHQ3yjmeXShXtCrz"
         }
       ],
-      "price_checked_at": "2026-12-11",
+      "price_checked_at": "2026-12-24",
       "price_source_url": "https://www.zillow.com/homedetails/3-Baldwin-Ln-Scarsdale-NY-10583/62879232_zpid/",
       "school_context": {
         "district": "Scarsdale Union Free School District",
@@ -5395,7 +5401,6 @@
         ],
         "checked_at": "2026-12-11"
       },
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -5441,7 +5446,7 @@
       "status": "sold",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/42-Stratford-Rd-Scarsdale-NY-10583/33014682_zpid/",
-      "status_evidence": "\"Sold for $670,000\"",
+      "status_evidence": "Sold for",
       "last_status_attempt_at": "2026-12-24",
       "price_history": [
         {
@@ -5476,7 +5481,6 @@
         ],
         "checked_at": "2026-12-11"
       },
-      "status_check_error": "Zillow 페이지 상단에 매각 완료로 표시되어 있으며, 현재 호가는 기록하지 않았습니다.",
       "note": [],
       "verdict": []
     },
@@ -5578,8 +5582,8 @@
       "status_source_url": "https://www.zillow.com/homedetails/18-Lindley-Ave-Tenafly-NJ-07670/38042983_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/18-Lindley-Ave-Tenafly-NJ-07670/38042983_zpid/",
       "status": "active",
-      "status_checked_at": "2026-12-08",
-      "price_checked_at": "2026-12-02",
+      "status_checked_at": "2026-12-24",
+      "price_checked_at": "2026-12-24",
       "last_status_attempt_at": "2026-12-24",
       "status_evidence": "For sale",
       "verified_at": "2026-12-02",
@@ -5591,7 +5595,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -6382,9 +6385,9 @@
       "origin": "agent",
       "first_seen_at": "2026-12-02",
       "status": "sold",
-      "status_checked_at": "2026-12-11",
+      "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/262-23-60th-Ave-Little-Neck-NY-11362/2056808845_zpid/",
-      "status_evidence": "Sold for $1,170,000. See all 9 photos.",
+      "status_evidence": "Sold",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/262-23-60th-Ave-Little-Neck-NY-11362/2056808845_zpid/",
       "price_history": [
@@ -6424,7 +6427,6 @@
         ],
         "checked_at": "2026-12-11"
       },
-      "status_check_error": "직접 연 Zillow 상세 페이지의 ‘Sold’와 같은 페이지의 검색 색인에 표시된 ‘Under contract’가 달라 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/262-23-60th-Ave-Little-Neck-NY-11362/2056808845_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -6433,8 +6435,8 @@
       "address": "778 Oak Ave, River Edge, NJ 07661",
       "region": "nj",
       "url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
-      "price_usd": 1100000,
-      "price_text": "$1,100,000",
+      "price_usd": 1075000,
+      "price_text": "$1,075,000",
       "specs_text": "beds: 4 · baths: 2",
       "details": "778 Oak Ave, River Edge, NJ 07661 beds: 4 · baths: 2",
       "match": "unverified",
@@ -6449,7 +6451,8 @@
         "🏫 학군 참고: River Dell Regional School District · 배정·점수 미확정"
       ],
       "trend": [
-        "2026-12-02 확인 호가 $1,100,000 · https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/"
+        "2026-12-02 확인 호가 $1,100,000 · https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
+        "2026-12-24 확인 호가 $1,075,000 · https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/"
       ],
       "cond": [],
       "adu_tag": [],
@@ -6470,7 +6473,7 @@
       "status": "active",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
-      "status_evidence": "“For sale”",
+      "status_evidence": "For sale",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
       "price_history": [
@@ -6478,9 +6481,14 @@
           "date": "2026-12-02",
           "price_usd": 1100000,
           "source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/"
+        },
+        {
+          "date": "2026-12-24",
+          "price_usd": 1075000,
+          "source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/"
         }
       ],
-      "price_checked_at": "2026-12-04",
+      "price_checked_at": "2026-12-24",
       "price_source_url": "https://www.zillow.com/homedetails/778-Oak-Ave-River-Edge-NJ-07661/38015550_zpid/",
       "school_context": {
         "district": "River Dell Regional School District",
@@ -6497,7 +6505,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "Zillow 상세 페이지를 직접 열 수 없었습니다. 인용문은 지난달에 수집된 검색 사본에서 가져온 것으로, 현재 매매 상태나 호가를 확인하는 근거로 사용하지 않았습니다. ([]())",
       "note": [],
       "verdict": []
     },
@@ -6647,7 +6654,7 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "Zillow 상세 페이지를 직접 열 수 없었습니다. 인용문은 지난달에 수집된 검색 사본에서 가져온 것으로, 현재 매매 상태나 호가를 확인하는 근거로 사용하지 않았습니다. ([]())",
+      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -6783,7 +6790,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "Zillow 상세 페이지에는 ‘Closed’, 같은 페이지의 이전 검색 스냅샷에는 ‘Active’로 표시되어, 요청대로 상태를 미확인으로 처리하고 호가를 기록하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/1100-Celtic-Cv-Round-Rock-TX-78681/64430204_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -6973,7 +6979,6 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/8337-E-Mercer-Way-Mercer-Island-WA-98040/48666096_zpid/",
-      "status_check_error": "Zillow에 현재 매매 호가가 표시되지 않습니다.",
       "note": [],
       "verdict": []
     },
@@ -7034,9 +7039,8 @@
           "source_url": "https://www.zillow.com/homedetails/11321-165th-Ct-NE-Redmond-WA-98052/48794673_zpid/"
         }
       ],
-      "price_checked_at": "2026-12-04",
+      "price_checked_at": "2026-12-24",
       "price_source_url": "https://www.zillow.com/homedetails/11321-165th-Ct-NE-Redmond-WA-98052/48794673_zpid/",
-      "status_check_error": "No unambiguous cited current-status evidence",
       "note": [],
       "verdict": []
     },
@@ -7474,7 +7478,7 @@
       "status": "pending",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
-      "status_evidence": "\"Pending inspection\"",
+      "status_evidence": "Pending inspection",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
       "photo_context": {
@@ -7492,9 +7496,8 @@
           "source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/"
         }
       ],
-      "price_checked_at": "2026-12-04",
+      "price_checked_at": "2026-12-24",
       "price_source_url": "https://www.zillow.com/homedetails/2657-Thorndyke-Ave-W-Seattle-WA-98199/48825347_zpid/",
-      "status_check_error": "정확한 주소의 Zillow 검색 사본은 찾았지만, 상세 페이지를 직접 열 수 없어 현재 상태와 호가를 확인하지 못했습니다. ([]())",
       "note": [],
       "verdict": []
     },
@@ -7600,10 +7603,10 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-12-04",
-      "status": "active",
-      "status_checked_at": "2026-12-10",
+      "status": "sold",
+      "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
-      "status_evidence": "Active.",
+      "status_evidence": "Sold",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
       "photo_context": {
@@ -7623,7 +7626,6 @@
       ],
       "price_checked_at": "2026-12-04",
       "price_source_url": "https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/",
-      "status_check_error": "Zillow 상단에는 매각 완료로 표시되지만, 최신 이력에는 2026년 12월 10일 매물 등록이 삭제된 것으로 표시됩니다. 최신 매물의 매각 완료 여부를 확인할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -8766,7 +8768,6 @@
       "last_status_attempt_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/9200-Ashton-Rdg-Austin-TX-78750/29372323_zpid/",
       "status_evidence": "Off market",
-      "status_check_error": "Zillow의 해당 주소 페이지에 현재 매물로 등록되어 있지 않다고 표시됩니다.",
       "note": [],
       "verdict": []
     },
@@ -8843,7 +8844,7 @@
       "status_source_url": "https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/",
       "status_evidence": "Active\nPrice cut: $31K (11/5)\n$799,000",
       "last_status_attempt_at": "2026-12-24",
-      "status_check_error": "Zillow의 해당 주소 페이지에 현재 판매 상태나 호가가 표시되지 않아 확인할 수 없습니다.",
+      "status_check_error": "Zillow 공개 페이지 상단에서 현재 매물 상태와 호가를 확인할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/11306-Pickfair-Dr-Austin-TX-78750/29376291_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -8927,9 +8928,9 @@
       "region": "austin",
       "url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
       "listing_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
-      "price_usd": 1250000,
-      "price_text": "$1,250,000",
-      "price_checked_at": "2026-12-04",
+      "price_usd": 1275000,
+      "price_text": "$1,275,000",
+      "price_checked_at": "2026-12-24",
       "price_source_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
       "specs_text": "beds: 5 · baths: 4 · area: 3418 · lot: 13504",
       "details": "9401 Topridge Dr, Austin, TX 78750 beds: 5 · baths: 4 · area: 3418 · lot: 13504",
@@ -8941,7 +8942,9 @@
       "line": [
         "🏫 Round Rock ISD · Spicewood Elementary School 10/10 / Canyon Vista Middle School 10/10 / Westwood High School 9/10"
       ],
-      "trend": [],
+      "trend": [
+        "2026-12-24 확인 호가 $1,275,000 · https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/"
+      ],
       "cond": [],
       "adu_tag": [],
       "verified_at": "2026-12-04",
@@ -8956,7 +8959,7 @@
       },
       "property_type": "single_family",
       "status": "active",
-      "status_checked_at": "2026-12-04",
+      "status_checked_at": "2026-12-24",
       "school_context": {
         "district": "Round Rock ISD",
         "source_url": "https://www.roundrockisd.org/page/school-boundaries-and-maps",
@@ -8990,9 +8993,15 @@
         "scope_verified": false
       },
       "status_source_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/",
-      "status_evidence": "Active\nPrice cut: $45K (11/10)\n$1,250,000",
+      "status_evidence": "Active",
       "last_status_attempt_at": "2026-12-24",
-      "status_check_error": "직접 열어 본 Zillow 상세 페이지에는 판매 중으로 표시되지만, 동일 주소의 Zillow 검색본에는 현재 판매 또는 임대 매물로 표시되지 않는다고 나옵니다. 상태가 상충하므로 호가도 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/))",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price_usd": 1275000,
+          "source_url": "https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/"
+        }
+      ],
       "note": [],
       "verdict": []
     },
@@ -9736,10 +9745,9 @@
       "status": "sold",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
-      "status_evidence": "Zillow says “Sold” and “$985,000”.",
+      "status_evidence": "Sold",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/551-S-Sullivan-St-Seattle-WA-98108/49064988_zpid/",
-      "status_check_error": "Zillow 상세 페이지 직접 열기에 실패했습니다. 검색에 남은 과거 거래 기록만으로는 현재 매매 상태를 확인할 수 없습니다. ([]())",
       "note": [],
       "verdict": []
     },
@@ -9948,10 +9956,9 @@
       "status": "sold",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
-      "status_evidence": "“Sold”",
+      "status_evidence": "Sold",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/4764-119th-Ave-SE-Bellevue-WA-98006/48912375_zpid/",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
       "note": [],
       "verdict": []
     },
@@ -10105,7 +10112,7 @@
       "status": "off_market",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
-      "status_evidence": "“Off market”",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/",
       "price_history": [
@@ -10132,7 +10139,6 @@
         "school_assignment_verified": false,
         "scope_verified": false
       },
-      "status_check_error": "동일한 Zillow 주소의 상세 페이지에는 ‘Off market’, 검색에 저장된 버전에는 ‘For sale’로 표시되어 현재 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -10316,10 +10322,10 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-12-11",
-      "status": "active",
+      "status": "off_market",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/6720-W-Mercer-Way-Mercer-Island-WA-98040/48677133_zpid/",
-      "status_evidence": "\"Active\"",
+      "status_evidence": "Off market",
       "last_status_attempt_at": "2026-12-24",
       "listing_url": "https://www.zillow.com/homedetails/6720-W-Mercer-Way-Mercer-Island-WA-98040/48677133_zpid/",
       "price_history": [
@@ -10331,7 +10337,6 @@
       ],
       "price_checked_at": "2026-12-11",
       "price_source_url": "https://www.zillow.com/homedetails/6720-W-Mercer-Way-Mercer-Island-WA-98040/48677133_zpid/",
-      "status_check_error": "동일한 Zillow 상세 페이지의 직접 열람본은 비매물로 표시되지만, 검색 색인에는 매물 버전이 남아 있어 현재 상태와 호가를 확정하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/6720-W-Mercer-Way-Mercer-Island-WA-98040/48677133_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -10479,12 +10484,12 @@
       ],
       "origin": "agent",
       "first_seen_at": "2026-12-11",
-      "status": "active",
-      "status_checked_at": "2026-12-11",
-      "status_source_url": "https://www.zillow.com/homedetails/15055-Blossom-Hill-Rd-Los-Gatos-CA-95032/19748331_zpid/",
-      "status_evidence": "\"4 bds · 3 ba · 2,211 sqft\"",
+      "status": "sold",
+      "status_checked_at": "2026-12-24",
+      "status_source_url": "https://www.zillow.com/homedetails/15055-Blossom-Hill-Rd-Los-Gatos-CA-95032/19746877_zpid/",
+      "status_evidence": "Sold for",
       "last_status_attempt_at": "2026-12-24",
-      "listing_url": "https://www.zillow.com/homedetails/15055-Blossom-Hill-Rd-Los-Gatos-CA-95032/19748331_zpid/",
+      "listing_url": "https://www.zillow.com/homedetails/15055-Blossom-Hill-Rd-Los-Gatos-CA-95032/19746877_zpid/",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -10494,7 +10499,6 @@
       ],
       "price_checked_at": "2026-12-11",
       "price_source_url": "https://www.zillow.com/homedetails/15055-Blossom-Hill-Rd-Los-Gatos-CA-95032/19748331_zpid/",
-      "status_check_error": "제공된 Zillow 링크가 다른 주소의 매물 페이지로 연결되어 대상 주소의 현재 상태와 호가를 확인할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/209-Kensington-Way-Los-Gatos-CA-95032/19748331_zpid/))",
       "note": [],
       "verdict": []
     },
@@ -12313,14 +12317,21 @@
       "address": "103 Red Oak Ln, Flower Mound, TX 75028",
       "listing_url": "https://www.zillow.com/homedetails/103-Red-Oak-Ln-Flower-Mound-TX-75028/27276990_zpid/",
       "status": "active",
-      "price_usd": 1200000,
-      "status_checked_at": "2026-12-09",
-      "price_checked_at": "2026-12-09",
-      "price_text": "$1,200,000",
+      "price_usd": 990000,
+      "status_checked_at": "2026-12-24",
+      "price_checked_at": "2026-12-24",
+      "price_text": "$990,000",
       "status_source_url": "https://www.zillow.com/homedetails/103-Red-Oak-Ln-Flower-Mound-TX-75028/27276990_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/103-Red-Oak-Ln-Flower-Mound-TX-75028/27276990_zpid/",
-      "status_check_error": "검색 결과 누락 · 이전 상태 유지",
-      "last_status_attempt_at": "2026-12-24"
+      "last_status_attempt_at": "2026-12-24",
+      "status_evidence": "For sale",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price_usd": 990000,
+          "source_url": "https://www.zillow.com/homedetails/103-Red-Oak-Ln-Flower-Mound-TX-75028/27276990_zpid/"
+        }
+      ]
     },
     {
       "id": "address:bfa1c31200a60ae1",
@@ -12410,15 +12421,15 @@
       "id": "address:4f0da69ba0f70e0b",
       "address": "7475 Coulter Lake Rd, Frisco, TX 75034",
       "listing_url": "https://www.zillow.com/homedetails/7475-Coulter-Lake-Rd-Frisco-TX-75034/125695192_zpid/",
-      "status": "active",
+      "status": "off_market",
       "price_usd": 1050000,
-      "status_checked_at": "2026-12-09",
+      "status_checked_at": "2026-12-24",
       "price_checked_at": "2026-12-09",
       "price_text": "$1,050,000",
       "status_source_url": "https://www.zillow.com/homedetails/7475-Coulter-Lake-Rd-Frisco-TX-75034/125695192_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/7475-Coulter-Lake-Rd-Frisco-TX-75034/125695192_zpid/",
-      "status_check_error": "조회된 Zillow 페이지는 약 3주 전 수집본이며, 더 최신 Zillow 근거를 확보하지 못해 2026년 12월 24일 기준 매도 상태와 호가를 확인할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/7475-Coulter-Lake-Rd-Frisco-TX-75034/125695192_zpid/))",
-      "last_status_attempt_at": "2026-12-24"
+      "last_status_attempt_at": "2026-12-24",
+      "status_evidence": "Off market"
     },
     {
       "id": "address:b0cdcb941ce284bd",
@@ -12501,8 +12512,8 @@
       "price_text": "$725,000",
       "status_source_url": "https://www.zillow.com/homedetails/6716-Magnum-Dr-Plano-TX-75024/26652050_zpid/",
       "price_source_url": "https://www.zillow.com/homedetails/6716-Magnum-Dr-Plano-TX-75024/26652050_zpid/",
-      "status_check_error": "정확한 주소의 Zillow 페이지를 열었지만, 확인 가능한 최신 사본이 약 두 달 전 자료여서 현재 매매 상태와 호가를 확인할 수 없습니다. ([zillow.com](https://www.zillow.com/homedetails/6716-Magnum-Dr-Plano-TX-75024/26652050_zpid/))",
-      "last_status_attempt_at": "2026-12-24"
+      "last_status_attempt_at": "2026-12-24",
+      "status_evidence": "For sale"
     },
     {
       "id": "zillow:26652328",
@@ -12534,111 +12545,23 @@
     }
   ],
   "coverage": [
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청된 3개 주소의 Zillow 매물 페이지를 각각 열어 매매 상태와 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳의 정확한 Zillow 매물 페이지를 각각 열어 매매 상태와 현재 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳의 Zillow 개별 매물 페이지를 모두 열어 판매 상태와 미국 달러 호가만 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳의 Zillow 개별 매물 페이지를 모두 열어 현재 상태를 확인했습니다. 판매 중 또는 계약 진행 중인 매물의 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두 Zillow 개별 상세 페이지를 열어 확인했습니다. 현재 판매 상태와 해당되는 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 추적 주소 3곳 모두의 Zillow 상세 페이지를 직접 열어 현재 매매 상태와 미국 달러 기준 호가만 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 요청한 주소 3곳의 Zillow 개별 페이지를 모두 열어 판매 상태를 확인했습니다. 판매 중인 2곳의 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두의 Zillow 개별 페이지를 열어 매매 상태와 현재 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청된 Zillow 페이지 3개를 모두 직접 열었습니다. 주소가 일치한 2건의 상태와 호가만 기록했으며, 다른 매물이나 학교 정보는 조사하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두의 Zillow 상세 페이지를 열어 현재 매매 상태를 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/2931-Kipling-St-Palo-Alto-CA-94306/19501904_zpid/))",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 요청한 3개 주소의 Zillow 개별 페이지를 모두 열어 상단 매매 상태를 확인했습니다.",
-    "계약 진행 중인 매물 1건의 현재 표시 호가만 기록했습니다. 다른 매물이나 주택·학교 세부 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 요청한 3개 주소의 Zillow 상세 페이지를 모두 열어 현재 표시 상태를 확인했습니다. 판매 중 또는 계약 진행 중으로 표시된 매물이 없어 호가는 모두 null입니다. ([zillow.com](https://www.zillow.com/homedetails/11167-Linda-Vista-Dr-Cupertino-CA-95014/19633572_zpid/))",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 지정된 Zillow 상세 페이지 3개를 모두 열어 페이지 상단의 매매 상태와 현재 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두 주소가 일치하는 Zillow 페이지를 직접 열어 상단의 매매 상태를 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/26765-Haven-Hill-Ln-Los-Gatos-CA-95033/16162143_zpid/))",
-    "2026-12-24 (America/Vancouver): 추적 주소 3곳의 정확한 Zillow 페이지를 모두 열어 상단에 표시된 상태를 확인했습니다. 판매 중(active) 또는 계약 진행 중(pending)으로 표시된 매물이 없어 현재 호가는 모두 null입니다. ([zillow.com](https://www.zillow.com/homedetails/348-Angel-Ave-Sunnyvale-CA-94086/19543759_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 요청된 정확한 주소 3곳의 Zillow 상세 페이지를 모두 열어 매물 상태와 해당하는 경우 현재 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 요청한 3개 주소의 Zillow 상세 페이지를 모두 열어 매매 상태와 표시 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 모두 열어 확인했습니다. 매물 상태와 확인 가능한 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 개별 Zillow 페이지를 모두 열어 매매 상태와 해당하는 경우 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 주소 3곳의 Zillow 상세 페이지를 각각 열어 주소 일치 여부와 현재 매매 상태를 확인했습니다. 현재 호가는 계약 진행 중인 1곳에만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 지정된 3개 주소의 Zillow 상세 페이지를 각각 열어 매매 상태와 해당하는 경우 현재 표시 호가만 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/5228-Fell-Ave-San-Jose-CA-95136/19701738_zpid/))",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 요청한 세 주소의 Zillow 매물 페이지를 각각 열어 현재 매매 상태와 표시 호가만 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/1035-Vista-Del-Mar-San-Jose-CA-95132/19776454_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두 Zillow의 해당 주소 상세 페이지를 열어 매매 상태를 확인했습니다. 판매 중으로 표시된 2곳은 같은 페이지의 현재 호가를 기록했습니다. ([zillow.com](https://www.zillow.com/homedetails/686-Reseda-Dr-Sunnyvale-CA-94087/153198955_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두의 Zillow 주소별 상세 페이지를 열어 현재 매매 상태와 상단 표시 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3개 모두 해당 Zillow 상세 페이지를 열어 확인했습니다. 매물 상태와 해당하는 경우의 현재 매도 희망가만 기록했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 요청한 3개 주소의 Zillow 상세 페이지를 모두 열어 현재 매물 상태를 확인했습니다. 판매 중인 2건만 현재 호가를 기록했습니다. ([zillow.com](https://www.zillow.com/homedetails/2060-Kim-Louise-Dr-Campbell-CA-95008/19662466_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두 정확히 일치하는 Zillow 상세 페이지를 열어 매매 상태를 확인했습니다. 매매 중인 1곳의 호가는 같은 페이지에서 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/816-N-38th-St-Seattle-WA-98103/129070033_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 Zillow 개별 페이지를 모두 열었습니다. 판매 상태와 현재 호가만 확인했으며 다른 매물이나 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두 해당 Zillow 상세 페이지를 직접 열어 확인했습니다. 판매 중 또는 계약 진행 중인 매물의 현재 표시 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준으로 요청된 세 주소의 Zillow 개별 매물 페이지를 모두 열어 확인했습니다. 판매 중인 매물의 호가만 기록했으며, 그 외 매물 정보와 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청한 세 주소의 Zillow 상세 페이지를 모두 열어 확인했습니다. 다른 매물, 부동산 세부 정보, 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 3개 주소의 Zillow 상세 페이지를 모두 열었습니다. 매각 완료 1건, 상태 불일치로 확인 불가 2건이며, 확인된 현재 호가는 없습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳 모두의 정확한 Zillow 상세 페이지를 열었습니다. 판매 중 2곳의 호가를 확인했으며, Zillow 근거가 상충하는 1곳은 상태 미확인으로 처리했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두 정확히 일치하는 Zillow 개별 매물 페이지를 열어 확인했습니다. 판매 중 또는 계약 진행 중인 매물에만 현재 호가를 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 Zillow 상세 페이지 3곳에 모두 접속을 시도했습니다. 2곳은 판매 완료로 확인했고, 1곳은 페이지에 접속할 수 없어 상태를 미확인으로 남겼습니다. ([]())",
-    "판매 중 또는 계약 진행 중으로 확인된 주소가 없어 현재 매도 호가는 기록하지 않았습니다. 학교와 기타 매물 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 모두 열었습니다. 2곳은 매물 미등록으로 확인했고, 1곳은 오래된 사본만 있어 현재 상태를 확인하지 못했습니다. ([zillow.com](https://www.zillow.com/homedetails/12689-Cambridge-Dr-Saratoga-CA-95070/19652783_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두 해당 Zillow 상세 페이지를 직접 열어 확인했습니다. 판매 상태와 해당되는 경우의 현재 매도 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 추적 주소 3곳의 Zillow 상세 페이지를 모두 직접 열었습니다. 판매 중이거나 계약 진행 중인 매물이 없어 현재 호가는 모두 null로 남겼습니다. ([zillow.com](https://www.zillow.com/homedetails/10351-Byrne-Ave-Cupertino-CA-95014/19634069_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 지정된 3개 주소의 Zillow 상세 페이지 조회를 시도했습니다. 2개는 매물 미등록으로 확인했고, 1개는 페이지에 접근할 수 없어 상태를 확인하지 못했습니다. 확인된 현재 호가는 없습니다. ([zillow.com](https://www.zillow.com/homedetails/978-Candlewood-Dr-Cupertino-CA-95014/19639365_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청된 세 주소의 Zillow 상세 페이지를 모두 열었습니다.",
-    "161 Engle Street: 매물 상태 및 호가 확인. ([zillow.com](https://www.zillow.com/homedetails/161-Engle-St-Tenafly-NJ-07670/38044544_zpid/))",
-    "162 Old Mill Rd: 약 2주 전 수집본만 조회되어 현재 상태 및 호가 미확인. ([zillow.com](https://www.zillow.com/homedetails/162-Old-Mill-Rd-Manhasset-NY-11030/31073835_zpid/))",
-    "58-12 264th Street: 매물 상태 및 호가 확인. ([zillow.com](https://www.zillow.com/homedetails/5812-264th-St-Little-Neck-NY-11362/32097888_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 지정 Zillow 페이지를 모두 열었습니다. 2곳은 판매 중 상태와 호가를 확인했고, 1곳은 접근 오류로 확인하지 못했습니다.",
-    "판매 상태와 현재 호가만 조회했으며, 추가 매물·주택 세부 정보·학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 모두 열어 매물 상태와 해당되는 경우 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준으로 요청된 3개 주소의 Zillow 매물 페이지를 각각 열어 표시된 판매 상태와 미국 달러 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 기준): 추적 주소 3곳의 정확한 Zillow 페이지에 접근을 시도했습니다. 2곳의 매매 상태와 표시 호가를 확인했고, 접근 오류가 발생한 1곳은 미확인으로 남겼습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 Zillow 개별 페이지를 모두 열어 현재 판매 상태와 해당되는 경우 현재 호가만 확인했습니다.",
-    "2026-12-24(밴쿠버 현지 날짜) 기준으로 지정된 3개 주소의 정확한 Zillow 매물 페이지를 모두 열어 확인했습니다. 세 곳 모두 판매 완료로 표시되어 현재 호가는 기록하지 않았습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 모두 열어 확인했습니다. 판매 중 2곳, 판매 매물로 표시되지 않는 곳 1곳입니다. ([zillow.com](https://www.zillow.com/homedetails/5111-107th-Ln-NE-Kirkland-WA-98033/457687530_zpid/))",
-    "요청 범위에 따라 매물 상태와 현재 호가만 확인했으며, 학교 정보와 기타 주택 세부 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 요청한 3개 주소 모두의 정확한 Zillow 상세 페이지를 열어 확인했습니다. 매물 상태와 해당하는 경우의 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두 정확히 일치하는 Zillow 상세 페이지를 열어 매매 상태를 확인했습니다. 학교 및 기타 부동산 세부 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청한 3개 주소의 Zillow 상세 페이지를 조회했습니다. 추가 매물, 주택 세부 정보, 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청된 3개 주소의 Zillow 링크를 조회했습니다. 정확히 일치하는 상세 페이지 2개에서 상태를 확인했고, 나머지 1개는 확인 불가로 기록했습니다.",
-    "2026-12-24 (America/Vancouver) 기준, 추적 주소 3곳 모두 해당 Zillow 매물 페이지를 직접 열어 확인했습니다. 상태는 각 페이지 상단 표시를 기준으로 했으며, 호가는 거래 진행 중인 2곳에 대해서만 기록했습니다. ([zillow.com](https://www.zillow.com/homedetails/280-Sprain-Rd-Scarsdale-NY-10583/33034688_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳의 Zillow 상세 페이지를 열어 매매 상태와 해당되는 경우 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 기준): 지정된 3개 주소의 Zillow 상세 페이지에 모두 접근을 시도했습니다. 2개 주소는 상태를 확인했고, 1개 주소는 접근 오류로 미확인 처리했습니다. ([zillow.com](https://www.zillow.com/homedetails/4-Marconi-St-Tenafly-NJ-07670/38041912_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준으로 요청된 3개 주소의 Zillow 개별 페이지를 모두 열어 매각 상태를 확인했습니다. 계약 진행 중인 1건의 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 기준), 추적 주소 3곳 모두 정확히 일치하는 Zillow 상세 페이지를 열어 확인했습니다. 판매 중이거나 계약 진행 중으로 표시된 주소가 없어 현재 호가는 모두 null입니다. ([zillow.com](https://www.zillow.com/homedetails/340-Palo-Alto-Ave-Palo-Alto-CA-94301/19495086_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두의 Zillow 개별 매물 페이지를 열어 판매 상태를 확인했습니다. 판매 중인 2곳의 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청된 정확한 주소 3곳의 Zillow 상세 페이지를 모두 열었습니다. 매물 상태와 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 Zillow 상세 페이지 3개에 직접 접근을 시도했습니다. 1건은 매각 완료로 확인했고, 2건은 상세 페이지에 접근할 수 없어 현재 상태와 호가를 확인하지 못했습니다. ([]())",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 각각 열어 매매 상태를 확인했습니다. 매매 중인 2곳의 호가는 각각 해당 페이지에서 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/4408-E-Mercer-Way-Mercer-Island-WA-98040/48806857_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳의 정확한 Zillow 상세 페이지를 모두 열었습니다. 매매 상태와 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두 해당 Zillow 상세 페이지를 열어 매매 상태와 현재 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준으로 추적 주소 3곳 모두의 Zillow 개별 페이지를 직접 열어 현재 매물 상태를 확인했습니다. 매도 호가는 판매 중이거나 계약 진행 중인 매물에 한해 같은 페이지 상단에 표시된 금액만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 세 주소의 Zillow 상세 페이지에 각각 접근을 시도했습니다. 두 페이지를 열었으며 한 페이지는 접근할 수 없었습니다.",
-    "판매 상태와 현재 호가만 조사했으며, 학교 및 기타 부동산 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 모두 열어 매매 상태를 확인했습니다. 매매 등록 중인 2곳의 현재 호가만 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 기준), 추적 주소 3곳 모두 해당 Zillow 페이지를 직접 열어 현재 표시 상태를 확인했습니다. 매도 호가는 판매 중이거나 계약 진행 중인 두 매물에서만 기록했습니다. ([zillow.com](https://www.zillow.com/homedetails/251-Seth-Hvn-Dripping-Springs-TX-78620/125251441_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두의 Zillow 개별 매물 페이지를 열어 현재 판매 상태와 표시 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두의 Zillow 개별 페이지를 열어 매매 상태와 해당되는 경우 표시 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 요청된 주소 3곳의 Zillow 개별 매물 페이지를 모두 열어 판매 상태와 해당되는 경우 현재 호가만 확인했습니다.",
-    "요청한 주소 3곳의 Zillow 상세 페이지를 모두 열었습니다. 판매 중 1곳, 매물 미등록 1곳, 상태 확인 불가 1곳입니다. ([zillow.com](https://www.zillow.com/homedetails/18530-SE-145th-St-Renton-WA-98059/48767611_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준, 요청된 3개 주소의 Zillow 상세 페이지를 각각 열어 판매 상태와 해당되는 경우 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 기준), 요청된 세 주소의 Zillow 상세 페이지를 모두 열어 현재 매물 상태를 확인했습니다. 판매 중인 두 매물의 호가만 기록했습니다. ([zillow.com](https://www.zillow.com/homedetails/9442-Spring-Hollow-Dr-Austin-TX-78750/29374110_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 Zillow 개별 페이지를 확인했습니다.",
-    "판매 중인 매물의 현재 호가만 기록했으며, 기타 매물 정보와 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳 모두의 정확한 Zillow 개별 페이지를 열어 확인했습니다. 판매 중 2곳의 현재 호가만 기록했으며, 매물로 등록되어 있지 않은 1곳은 가격을 비워 두었습니다. ([zillow.com](https://www.zillow.com/homedetails/16855-Redwood-Lodge-Rd-Los-Gatos-CA-95033/16161261_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 Zillow 상세 페이지 3개를 모두 열어 보았습니다. 2개 주소의 매매 상태와 호가를 확인했고, 직접 열기에 실패한 1개 주소는 미확인으로 남겼습니다. ([]())",
-    "2026년 12월 24일(밴쿠버 기준): 추적 주소 3곳의 Zillow 상세 페이지를 각각 열어 2곳의 상태를 확인했습니다. 1곳은 직접 접근 오류로 미확인 처리했습니다. ([]())",
-    "판매 중 또는 계약 진행 중으로 확인된 주소가 없어 현재 호가는 모두 null입니다. 요청 범위에 따라 기타 부동산 정보와 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(북미 밴쿠버 시간) 기준으로 추적 주소 3곳의 정확한 Zillow 상세 페이지를 모두 열었습니다. 요청 범위에 따라 매매 상태와 해당되는 호가만 확인했습니다.",
-    "2026년 12월 24일(미주/밴쿠버) 기준으로 추적 주소 3곳의 Zillow 상세 페이지를 열어 확인했습니다. 비매물 2곳, 상태 미확정 1곳이며, 확인된 현재 매도 호가는 없습니다. ([zillow.com](https://www.zillow.com/homedetails/6720-W-Mercer-Way-Mercer-Island-WA-98040/48677133_zpid/))",
-    "요청 범위에 따라 매물 세부 정보, 사진, 학교 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 지정된 Zillow 링크 3개를 모두 열었습니다. 정확한 주소가 확인된 2건은 상태와 호가를 기록했고, 다른 주소로 연결된 1건은 미확인으로 남겼습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 추적 주소 3곳 모두 해당 Zillow 매물 페이지를 열어 현재 상태를 확인했습니다. 계약 진행 중인 2곳의 호가는 같은 페이지 상단에서 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 요청된 3개 주소의 Zillow 상세 페이지를 각각 열어 현재 매매 상태와 계약 진행 중인 매물의 표시 호가만 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준, 지정된 Zillow 주소 3곳의 페이지를 모두 열어 매매 상태와 판매 중 매물의 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 기준), 요청한 3개 주소의 Zillow 상세 페이지를 모두 직접 열어 현재 판매 상태를 확인했습니다. 판매 중인 매물만 같은 페이지의 호가를 기록했으며, 그 외 정보는 수집하지 않았습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 추적 주소 3곳의 Zillow 페이지를 각각 열어 판매 상태와 현재 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 요청된 3개 주소의 Zillow 상세 페이지를 각각 열어 매도 상태와 해당되는 경우 현재 호가만 확인했습니다.",
-    "2026년 12월 24일(미주/밴쿠버) 기준으로 요청된 3개 주소의 Zillow 개별 매물 페이지를 모두 직접 열어 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/718-Henderson-Ave-Sunnyvale-CA-94086/19548622_zpid/))",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 추적 주소 3곳의 Zillow 개별 매물 페이지를 모두 열어 현재 판매 상태와 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 추적 주소 3곳 모두 정확히 일치하는 Zillow 매물 페이지를 열어 판매 상태와 현재 표시 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 기준), 추적 주소 3곳의 Zillow 개별 매물 페이지를 열어 상단에 표시된 매매 상태와 호가(USD)만 확인했습니다.",
-    "2026년 12월 24일(America/Vancouver) 기준으로 지정된 Zillow 주소 3곳을 모두 열어 보았으며, 2곳에서 매물 상태와 표시 호가를 확인했습니다. 1곳은 접근 오류로 확인하지 못했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청된 3개 주소의 Zillow 상세 페이지를 각각 열었습니다. 상태와 호가는 조회된 각 페이지 상단의 표시를 기준으로 기록했습니다.",
-    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 추적 주소 3곳의 정확한 Zillow 매물 페이지를 모두 열었습니다. 2곳의 매도 상태와 호가를 확인했고, 1곳은 최신 근거 부족으로 미확인 처리했습니다. ([zillow.com](https://www.zillow.com/homedetails/4644-Sundance-Dr-Plano-TX-75024/53092735_zpid/))",
-    "2026년 12월 24일(밴쿠버 기준), 요청한 세 주소의 Zillow 개별 매물 페이지를 모두 열어 매매 상태와 현재 매도 호가만 확인했습니다.",
-    "2026년 12월 24일(밴쿠버 시간) 기준, 두 주소의 Zillow 개별 매물 페이지를 각각 열어 상단의 매매 상태와 현재 호가만 확인했습니다. ([zillow.com](https://www.zillow.com/homedetails/4525-Reunion-Dr-Plano-TX-75024/26652328_zpid/))",
-    "2026년 12월 24일(America/Vancouver) 기준으로 요청된 정확한 주소 3곳의 Zillow 페이지를 모두 열었습니다. 당일 갱신 여부는 확인되지 않았으며, 매매 상태와 호가 외 항목은 수집하지 않았습니다."
+    "2026년 12월 24일(America/Vancouver) 기준, 입력된 Zillow 매물 페이지 3개를 각각 열어 주소와 상단 판매 상태를 확인했습니다. 판매 중 또는 계약 진행 중인 매물에만 같은 페이지 상단의 호가를 기록했습니다.",
+    "2026년 12월 24일(밴쿠버 시간) 기준, 입력된 Zillow 페이지 3개를 각각 열어 해당 매물의 상단 상태와 현재 호가만 확인했습니다. 인근 매물, 가격 이력, 매각가 및 학교 정보는 수집하지 않았습니다.",
+    "2026년 12월 24일(America/Vancouver) 기준, 요청한 3개 주소의 Zillow 상세 페이지를 각각 열었습니다. 2건은 상태와 호가를 확인했고, 1건은 Zillow 표시가 상충해 확인 불가로 남겼습니다.",
+    "2026년 12월 24일(America/Vancouver) 기준, 입력된 Zillow URL 3개를 각각 열고 정확한 주소의 상세 페이지 3개에서 상단 배너를 확인했습니다.",
+    "판매 중이거나 계약 진행 중으로 표시된 매물이 없어 현재 호가는 모두 null로 남겼습니다.",
+    "2026년 12월 24일(America/Vancouver) 기준으로 요청된 주소 3곳의 Zillow 상세 페이지를 각각 열어 상단 상태 배너를 확인했습니다. 판매 중이거나 계약 진행 중으로 표시된 주소가 없어 현재 호가는 모두 null입니다. ([zillow.com](https://www.zillow.com/homedetails/22071-Hibiscus-Dr-Cupertino-CA-95014/19625022_zpid/))",
+    "2026년 12월 24일(America/Vancouver) 기준, 요청한 3개 주소의 Zillow 상세 페이지를 모두 열어 해당 매물의 상단 상태와 해당되는 경우 현재 호가만 확인했습니다.",
+    "2026년 12월 24일(밴쿠버 시간) 기준으로 입력된 Zillow 주소 3개를 각각 열었습니다. 2개는 상단 배너에서 매각 완료를 확인했고, 1개는 접근 오류로 확인하지 못했습니다. ([zillow.com](https://www.zillow.com/homedetails/680-N-San-Antonio-Rd-Los-Altos-CA-94022/2055820927_zpid/))",
+    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 요청한 Zillow 주소 3개를 각각 열어 상단 상태 배너를 확인했습니다. 현재 호가는 판매 중인 매물에만 기록했습니다.",
+    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 입력된 Zillow 링크 3개를 모두 개별 열람했습니다. 대상 주소의 매매 상태와 호가만 확인했으며, 학교 및 기타 매물 정보는 수집하지 않았습니다.",
+    "2026년 12월 24일(밴쿠버 시간) 기준으로 지정된 Zillow URL 3개를 각각 열었습니다. 2개는 해당 매물의 상단 배너를 확인했고 1개는 접근 오류로 확인하지 못했습니다.",
+    "현재 판매 상태와 호가만 확인했으며, 과거 거래 내역·인근 매물·기타 부동산 정보·학교 정보는 수집하지 않았습니다.",
+    "2026년 12월 24일(America/Vancouver) 기준, 입력된 Zillow 주소 3개를 각각 열어 해당 매물의 상단 상태와 호가만 확인했습니다.",
+    "2026년 12월 24일(밴쿠버 기준): 입력된 Zillow 주소 3개를 모두 직접 열어 해당 주소의 페이지 상단만 확인했습니다.",
+    "판매 중 또는 계약 진행 중으로 확인된 매물이 없어 현재 호가는 모두 null로 남겼습니다. ([zillow.com](https://www.zillow.com/homedetails/845-Kirkland-Way-Kirkland-WA-98033/48715425_zpid/))",
+    "2026년 12월 24일(America/Vancouver) 기준, 입력된 Zillow 상세 페이지 3개를 각각 열어 해당 주소의 상단 배너만 확인했습니다. 3건 중 판매 중 1건, 판매 완료 2건입니다. ([zillow.com](https://www.zillow.com/homedetails/9401-Topridge-Dr-Austin-TX-78750/29374223_zpid/))",
+    "2026년 12월 24일(밴쿠버 현지 날짜) 기준으로 입력된 Zillow URL 3개를 각각 열었습니다. 정확한 주소의 상단 배너만 상태 판정에 사용했으며, 판매 중 또는 계약 진행 중으로 표시된 매물이 없어 현재 호가는 모두 null로 남겼습니다. ([zillow.com](https://www.zillow.com/homedetails/157-Sussex-Rd-Tenafly-NJ-07670/38042744_zpid/))",
+    "2026년 12월 24일(밴쿠버 현지 날짜) 기준, 요청한 Zillow 주소 3개를 각각 열어 해당 매물 페이지 상단의 상태와 현재 호가만 확인했습니다."
   ]
 }
