@@ -169,14 +169,31 @@
     {
       "id": "zillow:48814767",
       "address": "4825 134th Pl SE, Bellevue, WA 98006",
-      "price_usd": 2690000,
+      "price_usd": 2549900,
       "status": "active",
-      "price_text": "$2,690,000",
+      "price_text": "$2,549,900",
       "status_checked_at": "2026-12-24",
       "status_source_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/",
-      "status_evidence": "\"Active\"",
+      "status_evidence": "Active",
       "last_status_attempt_at": "2026-12-24",
-      "listing_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/"
+      "listing_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/",
+      "photo_context": {
+        "source_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/",
+        "urls": [
+          "https://photos.zillowstatic.com/fp/e3eecab136b810d3056db984565b5969-d_d.jpg",
+          "https://photos.zillowstatic.com/fp/8ace5628ada0e339afacad1cae4d862b-uncropped_scaled_within_1344_1008.jpg"
+        ],
+        "checked_at": "2026-12-24"
+      },
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price_usd": 2549900,
+          "source_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/"
+        }
+      ],
+      "price_checked_at": "2026-12-24",
+      "price_source_url": "https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/"
     },
     {
       "id": "zillow:48813285",
@@ -11949,5 +11966,39 @@
       "verdict": []
     }
   ],
-  "coverage": []
+  "coverage": [
+    "2026년 12월 24일 기준, 오스틴 서부·남서부의 우선 조사 지역에서 모든 조건을 검증한 Zillow 신규 활성 단독주택은 0건입니다. 검색 범위와 예산은 확대하지 않았습니다.",
+    "Westlake 및 오스틴 서부 — Eanes ISD 권역의 Zillow 매물을 확인했습니다. Westlake High School의 GreatSchools 종합 평점은 8/10으로, 고등학교 기준인 9/10에 미달했습니다. ([zillow.com](https://www.zillow.com/homedetails/802-Alexia-Ln-Austin-TX-78746/465226200_zpid/))",
+    "Lakeway·Bee Cave — Lake Travis ISD 권역의 Zillow 매물과 교육구의 공식 통학구역 자료를 확인했습니다. 교육구의 유일한 고등학교인 Lake Travis High School의 GreatSchools 종합 평점은 8/10입니다. 9/10은 시험 성적과 대학 준비도 항목의 점수이며 종합 평점이 아닙니다. ([zillow.com](https://www.zillow.com/homedetails/416-Maialina-Cv-Lakeway-TX-78738/251027939_zpid/))",
+    "Dripping Springs 및 오스틴 남서부 — Dripping Springs ISD 권역의 Zillow 매물과 교육구의 공식 통학구역 자료를 확인했습니다. 교육구의 유일한 고등학교인 Dripping Springs High School의 GreatSchools 종합 평점은 7/10으로, 고등학교 기준에 미달했습니다. ([zillow.com](https://www.zillow.com/homedetails/290-Sunset-Rdg-Dripping-Springs-TX-78620/28606800_zpid/))",
+    "2026년 12월 24일 기준, Tenafly·Ridgewood·River Edge 및 Bergen County 내 인접 지역을 검색했습니다. 이번 검색에서 Zillow의 정확한 주소별 페이지로 신규 등록, 현재 판매 중, 단독주택, $1,000,000–$2,000,000, 침실 4개 이상, 욕실 2개 이상을 모두 검증한 후보는 없었습니다. 이는 해당 지역에 매물이 없다는 뜻이 아닙니다. 실내면적 미확인은 제외 사유로 사용하지 않았습니다.",
+    "조건 미충족 — 103 Magnolia Avenue, Tenafly: Zillow 거래 이력에 2026년 11월 9일 ‘Pending sale’이 표시되어 활성 후보에서 제외했습니다. ([zillow.com](https://www.zillow.com/homedetails/103-Magnolia-Ave-Tenafly-NJ-07670/38044259_zpid/))",
+    "검증 불가 — 4 Marconi Street, Tenafly: 정확한 Zillow 상세 페이지를 열 수 없어 현재 상태와 호가를 확인하지 못했습니다. 195 Prospect Street, Midland Park: Zillow 신규 목록 검색 결과에는 나타났지만 정확한 주소별 상세 페이지를 확보하지 못했습니다. 두 주소 모두 후보에서 제외했으며, 판매 완료나 시장 철회로 판단하지 않았습니다. ([]())",
+    "학군 참고 — Tenafly Public Schools와 Midland Park Public Schools의 공식 거주 증빙 안내를 별도로 확인했습니다. 이 자료는 등록 요건을 설명할 뿐, 위 주소의 개별 학교 배정을 확인하지는 않습니다. 검증된 후보가 없어 사진과 학교 평점은 포함하지 않았습니다. ([tenaflyschools.org](https://www.tenaflyschools.org/newregistration/online?utm_source=openai))",
+    "2026년 12월 24일 기준, Manhasset·Great Neck·Little Neck 및 인근에서 $1,000,000~$2,500,000의 신규 활성 단독주택 중, 정확한 Zillow 상세 페이지에서 신규 등록·현재 판매 상태·가격·주택 유형을 모두 확인한 후보는 없었습니다. 이는 해당 지역에 매물이 없다는 뜻이 아닙니다. ([zillow.com](https://www.zillow.com/manhasset-ny/houses/))",
+    "검증 보류 — Little Neck: 251-25 Hand Road와 251-15 Cullman Ave는 Zillow 검색 목록과 별도 매물 출처에서 신규 후보로 확인됐지만, 동일 주소의 Zillow 상세 페이지를 열어 필수 항목을 검증하지 못해 제외했습니다. 사진도 포함하지 않았습니다. ([zillow.com](https://www.zillow.com/little-neck-queens-new-york-ny/?utm_source=openai))",
+    "조건 미충족 — Great Neck: 35 Emerson Drive는 Zillow 상세 페이지의 등록일이 2026년 12월 7일이어서 이번 신규 후보에서 제외했습니다. 22 Old Field Lane은 Zillow 표시가 $3,688,000으로 예산 상한을 초과했습니다. ([zillow.com](https://www.zillow.com/homedetails/35-Emerson-Dr-Great-Neck-NY-11023/31070344_zpid/))",
+    "학군 확인 — NYC 공립학교 자료에서 District 26이 Little Neck 일부를 포함하는 지역 맥락을 확인했습니다. Great Neck Public Schools는 주소별 학군은 Nassau County 부동산 조회로, 배정 학교는 교육구 등록 담당자를 통해 확인하도록 안내합니다. 이번 검색에서는 개별 주소의 학군이나 배정 학교를 확인하지 못했습니다. ([pwsblobprd.schools.nyc](https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/district-26-data-summary-2026.pdf?utm_source=openai#page=13))",
+    "2026년 12월 24일 기준, 검색 범위에서 모든 조건을 검증한 신규 활성 단독주택은 0건입니다. 이는 조건에 맞는 매물이 없다는 뜻이 아니라, 요청하신 증거를 모두 확보한 매물이 없다는 뜻입니다.",
+    "Cedar Park: Zillow 매물 목록과 Twin Creeks의 2700 Lothian Dr 상세 페이지를 확인했습니다. 해당 상세 페이지에는 Zillow 게시 기간이 122일로 표시되어 신규 매물로 포함하지 않았습니다. ([zillow.com](https://www.zillow.com/cedar-park-tx/?utm_source=openai))",
+    "Round Rock: Zillow 매물 목록과 최신 등록 목록을 확인하고 Hidden Glen 후보를 검색했습니다. Round Rock ISD의 공식 배정 안내는 확인했지만, 후보의 정확한 주소에 대한 초·중·고 배정 결과는 확보하지 못했습니다. ([zillow.com](https://www.zillow.com/round-rock-tx/))",
+    "Leander 및 인근: Leander 단독주택과 Brushy Creek, Avery Ranch, Steiner Ranch의 Zillow 목록을 확인했습니다. Leander ISD의 공식 주소 조회 안내는 확인했지만, 후보 주소의 공식 초·중·고 배정 결과와 각 캠퍼스의 GreatSchools 종합 점수(초 8/10, 중 8/10, 고 9/10 이상)를 모두 검증하지 못해 제외했습니다. ([zillow.com](https://www.zillow.com/leander-tx/houses/?utm_source=openai))",
+    "2026년 12월 24일 기준, 요청 조건을 모두 검증한 신규 활성 단독주택 매물은 0건입니다. 조건에 맞는 매물이 없다는 뜻이 아니라, 필수 근거를 모두 확보한 매물이 없다는 뜻입니다.",
+    "Balcones Village 및 Spicewood at Balcones: Spicewood Pkwy, Spicewood Club Dr, Weller Dr 일대의 Zillow 검색 결과를 검토했습니다. 확인한 후보 중 신규 활성 상태와 정확한 주소의 공식 초·중·고 배정을 모두 입증한 매물은 없었습니다. ([zillow.com](https://www.zillow.com/homedetails/10805-Spicewood-Pkwy-Austin-TX-78750/29374363_zpid/))",
+    "Great Hills 및 인근: Altus Cv, Knoll Crest Loop, Pilgrims Pl, Henge Dr 일대를 확인했습니다. Altus Cv, Pilgrims Pl, Henge Dr에서 확인한 매물은 실내 면적이 2,500 sqft 미만이었고, Knoll Crest Loop 후보는 정확한 주소의 공식 초·중·고 배정을 확인하지 못해 제외했습니다. ([zillow.com](https://www.zillow.com/homedetails/8605-Altus-Cv-Austin-TX-78759/29362440_zpid/?utm_source=openai))",
+    "Round Rock ISD의 Westwood High School은 GreatSchools 종합 9/10으로 확인했습니다. 다만 학교 자체 평점이나 교육구의 진학 연계표는 개별 주소의 배정 증빙이 아니므로, 세 학교 모두에 대한 공식 주소별 배정 결과를 확보하지 못한 후보는 포함하지 않았습니다. ([greatschools.org](https://www.greatschools.org/texas/austin/5884-Westwood-High-School/))",
+    "2026년 12월 24일 기준: 신규 등록, Zillow의 현재 Active 상태, 주택 조건, 정확한 주소의 학교 배정 및 중·고교 GreatSchools 종합 9점 이상을 모두 검증한 매물은 없었습니다. 이는 해당 조건의 매물이 시장에 없다는 뜻은 아닙니다.",
+    "Newport Hills·Newport Shores·Newport Heights: Somerset과 별도로 검색했습니다. 검토한 결과에서 모든 주택 조건을 충족하는 신규 Active 매물을 확인하지 못했습니다. Newport의 차고 3대 및 학교 10/10/10 선호도 충족 사례도 확인되지 않았습니다. ([zillow.com](https://www.zillow.com/newport-hills-bellevue-wa/?utm_source=openai))",
+    "Somerset: 위 매물은 정확한 Zillow 상세 페이지에서 신규 등록일, 현재 상태, 가격, 주택 규모를 확인했습니다. Bellevue 교육구의 공식 주소 조회 도구는 찾았으나 해당 주소의 결과를 확보하지 못했습니다. GreatSchools의 Somerset Elementary, Tyee Middle, Newport Senior High 개별 페이지는 별도로 조회했지만, 주소 배정이 확인되지 않아 배정 학교로 기재하지 않았습니다. ([zillow.com](https://www.zillow.com/homedetails/4825-134th-Pl-SE-Bellevue-WA-98006/48814767_zpid/))",
+    "Newcastle: 별도 검색에서 8701 113th Avenue SE의 정확한 Zillow 페이지가 Active와 $1,498,000을 표시했으나, 2026년 11월 17일 가격 인하 이력이 있는 기존 매물이므로 신규 후보에서 제외했습니다. ([zillow.com](https://www.zillow.com/homedetails/8701-113th-Ave-SE-Newcastle-WA-98056/49130964_zpid/))",
+    "Renton: Kennydale, Renton Highlands 및 East Renton Highlands를 검색했습니다. 신규 Active 상태, 주택 조건, 정확한 주소의 학교 배정을 모두 확인한 매물은 없었습니다. Renton 교육구는 자체 공개 지도도 배정을 확정하는 공식 조회 도구는 아니라고 명시합니다. ([zillow.com](https://www.zillow.com/kennydale-renton-wa/newest/?utm_source=openai))",
+    "경전철: $2,300,000 이하이면서 역까지 차량 7분 이내라는 조건을 함께 검증한 신규 매물은 없었습니다.",
+    "2026년 12월 24일 기준, 요청에 명시된 6개 자치단체를 우선 검색했습니다. 정확한 Zillow 상세 페이지에서 판매 중 상태, 가격, 침실·욕실 합계 및 두 세대 일괄 매각을 확인한 3건만 포함했습니다. ([zillow.com](https://www.zillow.com/homedetails/290-Columbia-Ave-Fort-Lee-NJ-07024/37905103_zpid/))",
+    "Leonia의 561 Grand Avenue 및 479 Broad Avenue와 Cliffside Park의 97 Riverview Avenue는 정확한 Zillow 상세 페이지를 열 수 없어 제외했습니다. 해당 매물의 판매 상태를 추정하지 않았습니다. ([zillow.com](https://www.zillow.com/leonia-nj/duplex/))",
+    "Ridgefield와 Fairview에서는 확인한 후보 중 모든 조건을 충족한 매물을 찾지 못했습니다. Fairview의 209 8th Street는 한 필지에 별도 건물 두 채가 있어 제외했습니다. ([zillow.com](https://www.zillow.com/ridgefield-nj-07657/duplex/?utm_source=openai))",
+    "교육구 정보는 공식 자료로 별도 확인했습니다. 개별 주소에 배정되는 학교는 교육구 자료로 확인하지 못해 기재하지 않았습니다. ([flboe.com](https://www.flboe.com/administration/about_us?utm_source=openai))",
+    "2026년 12월 24일 기준, 검색에서 확인한 후보 중 Zillow의 현재 매물 정보, 교육구의 주소별 공식 배정, GreatSchools의 초·중·고 종합 평점 기준(8/8/9)을 모두 검증한 매물은 없었습니다. 7개 도시 전체에 적격 매물이 없다는 뜻은 아닙니다.",
+    "Southlake의 1708 Water Lily Dr는 Zillow 상세 페이지에서 2026년 12월 11일 등록, 판매 중, 호가 $1,089,000, 단독주택, 실내면적 3,612 sqft를 확인했습니다. GreatSchools 개별 페이지의 평점은 초·중·고 10/10/9였으나, Carroll ISD 공식 조회 도구에서 해당 주소의 배정 결과를 확인하지 못해 제외했습니다. ([zillow.com](https://www.zillow.com/homedetails/1708-Water-Lily-Dr-Southlake-TX-76092/29305343_zpid/))",
+    "Flower Mound의 6407 Meadowcrest Ln은 검색 결과에는 판매 중으로 표시됐지만, Zillow 상세 페이지에는 ‘Pending’으로 표시되어 제외했습니다. ([zillow.com](https://www.zillow.com/homedetails/6407-Meadowcrest-Ln-Flower-Mound-TX-75022/89506659_zpid/?utm_source=openai))"
+  ]
 }
